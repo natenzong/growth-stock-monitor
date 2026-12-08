@@ -3,7 +3,7 @@ name: Hourly Stock Monitor
 on:
   schedule:
     # UTC windows cover both US daylight and standard time; collector checks NYSE hours.
-    - cron: '35 13-20 * * 1-5'
+    - cron: '37 13-20 * * 1-5'
     - cron: '5 14-20 * * 1-5'
   workflow_dispatch:
 
