@@ -1,0 +1,196 @@
+{
+  "collected_at": "2026-12-08T03:46:16.160248+00:00",
+  "series": {
+    "DFF": {
+      "status": "error",
+      "name": "Fed funds effective rate",
+      "unit": "percent",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF",
+      "errors": [
+        "The read operation timed out",
+        "The read operation timed out"
+      ]
+    },
+    "DGS10": {
+      "status": "error",
+      "name": "10-year Treasury",
+      "unit": "percent",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
+      "errors": [
+        "The read operation timed out",
+        "The read operation timed out"
+      ]
+    },
+    "DFII10": {
+      "status": "error",
+      "name": "10-year real yield",
+      "unit": "percent",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10",
+      "errors": [
+        "The read operation timed out",
+        "The read operation timed out"
+      ]
+    },
+    "T10YIE": {
+      "status": "error",
+      "name": "10-year breakeven",
+      "unit": "percent",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE",
+      "errors": [
+        "The read operation timed out",
+        "The read operation timed out"
+      ]
+    },
+    "DTWEXBGS": {
+      "status": "error",
+      "name": "Broad dollar index",
+      "unit": "index",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS",
+      "errors": [
+        "The read operation timed out",
+        "The read operation timed out"
+      ]
+    },
+    "BAMLH0A0HYM2": {
+      "status": "error",
+      "name": "High yield OAS",
+      "unit": "percent",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
+      "errors": [
+        "The read operation timed out",
+        "The read operation timed out"
+      ]
+    },
+    "VIXCLS": {
+      "status": "error",
+      "name": "VIX",
+      "unit": "index",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS",
+      "errors": [
+        "The read operation timed out",
+        "The read operation timed out"
+      ]
+    },
+    "NASDAQCOM": {
+      "status": "error",
+      "name": "Nasdaq Composite",
+      "unit": "index",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
+      "errors": [
+        "The read operation timed out",
+        "The read operation timed out"
+      ]
+    },
+    "CPIAUCSL": {
+      "status": "error",
+      "name": "CPI",
+      "unit": "index",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL",
+      "errors": [
+        "The read operation timed out",
+        "The read operation timed out"
+      ]
+    },
+    "PCEPI": {
+      "status": "error",
+      "name": "PCE price index",
+      "unit": "index",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPI",
+      "errors": [
+        "The read operation timed out",
+        "The read operation timed out"
+      ]
+    },
+    "UNRATE": {
+      "status": "error",
+      "name": "Unemployment",
+      "unit": "percent",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE",
+      "errors": [
+        "The read operation timed out",
+        "The read operation timed out"
+      ]
+    },
+    "PAYEMS": {
+      "status": "error",
+      "name": "Nonfarm payrolls",
+      "unit": "thousands",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS",
+      "errors": [
+        "The read operation timed out",
+        "The read operation timed out"
+      ]
+    },
+    "WALCL": {
+      "status": "error",
+      "name": "Fed assets",
+      "unit": "million USD",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WALCL",
+      "errors": [
+        "The read operation timed out",
+        "The read operation timed out"
+      ]
+    },
+    "WTREGEN": {
+      "status": "error",
+      "name": "Treasury general account weekly",
+      "unit": "million USD",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WTREGEN",
+      "errors": [
+        "The read operation timed out",
+        "The read operation timed out"
+      ]
+    },
+    "RRPONTSYD": {
+      "status": "error",
+      "name": "Overnight reverse repo",
+      "unit": "billion USD",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RRPONTSYD",
+      "errors": [
+        "The read operation timed out",
+        "The read operation timed out"
+      ]
+    },
+    "M2SL": {
+      "status": "error",
+      "name": "US M2",
+      "unit": "billion USD",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL",
+      "errors": [
+        "The read operation timed out",
+        "The read operation timed out"
+      ]
+    },
+    "ECBASSETSW": {
+      "status": "error",
+      "name": "ECB assets",
+      "unit": "million EUR",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=ECBASSETSW",
+      "errors": [
+        "The read operation timed out",
+        "The read operation timed out"
+      ]
+    },
+    "DEXUSEU": {
+      "status": "error",
+      "name": "USD per EUR",
+      "unit": "USD/EUR",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXUSEU",
+      "errors": [
+        "The read operation timed out",
+        "The read operation timed out"
+      ]
+    },
+    "CBBTCUSD": {
+      "status": "error",
+      "name": "Coinbase BTC USD",
+      "unit": "USD",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CBBTCUSD",
+      "errors": [
+        "The read operation timed out",
+        "The read operation timed out"
+      ]
+    }
+  },
+  "successful_series": 0
+}
