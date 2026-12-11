@@ -1,0 +1,6336 @@
+{
+  "schema_version": 1,
+  "collected_at": "2026-12-11T16:06:32.267408+00:00",
+  "completed_at": "2026-12-11T16:07:12.370411+00:00",
+  "source": "Wikipedia constituent tables; Yahoo Finance via yfinance",
+  "expected_completed_session": "2026-12-10",
+  "universe_counts": {
+    "international_selected": 14,
+    "sp500": 503
+  },
+  "universe_errors": {
+    "nasdaq100": "constituent table not found"
+  },
+  "requested_count": 517,
+  "successful_count": 516,
+  "coverage_pct": 99.81,
+  "group_coverage": {
+    "international_selected": 14,
+    "sp500": 502
+  },
+  "price_errors": {
+    "VYLR": "insufficient history"
+  },
+  "ranking_method": "largest one-year adjusted-close drawdown; not quality ranking or buy recommendation",
+  "prices": [
+    {
+      "ticker": "SNDK",
+      "adjusted_close": 85.24009704589844,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -70.8,
+      "return_20d_pct": -27.26,
+      "return_60d_pct": -57.76,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "FICO",
+      "adjusted_close": 622.5250244140625,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -66.26,
+      "return_20d_pct": -13.22,
+      "return_60d_pct": -35.58,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "FIS",
+      "adjusted_close": 22.940000534057617,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -64.95,
+      "return_20d_pct": -19.11,
+      "return_60d_pct": -37.03,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "RDDT",
+      "adjusted_close": 94.8499984741211,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -63.37,
+      "return_20d_pct": -4.72,
+      "return_60d_pct": -37.94,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "ALB",
+      "adjusted_close": 78.83999633789062,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -63.22,
+      "return_20d_pct": -16.88,
+      "return_60d_pct": -31.47,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "COIN",
+      "adjusted_close": 99.2300033569336,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -63.11,
+      "return_20d_pct": -24.06,
+      "return_60d_pct": -42.96,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "INTC",
+      "adjusted_close": 54.224998474121094,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -61.53,
+      "return_20d_pct": -11.4,
+      "return_60d_pct": -50.16,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "CIEN",
+      "adjusted_close": 241.41000366210938,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -61.5,
+      "return_20d_pct": -17.88,
+      "return_60d_pct": -29.87,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "GLW",
+      "adjusted_close": 100.7300033569336,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -60.44,
+      "return_20d_pct": -15.51,
+      "return_60d_pct": -31.69,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "ORCL",
+      "adjusted_close": 97.81999969482422,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -60.3,
+      "return_20d_pct": -23.04,
+      "return_60d_pct": -34.8,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "WDC",
+      "adjusted_close": 300.8900146484375,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -59.64,
+      "return_20d_pct": -3.26,
+      "return_60d_pct": -28.98,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "APTV",
+      "adjusted_close": 36.68000030517578,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -58.63,
+      "return_20d_pct": -5.49,
+      "return_60d_pct": -15.91,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "LRCX",
+      "adjusted_close": 179.74000549316406,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -58.41,
+      "return_20d_pct": -22.99,
+      "return_60d_pct": -33.08,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "INTU",
+      "adjusted_close": 278.05999755859375,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -58.32,
+      "return_20d_pct": -18.26,
+      "return_60d_pct": -10.79,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "AMAT",
+      "adjusted_close": 305.0150146484375,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -57.7,
+      "return_20d_pct": -19.81,
+      "return_60d_pct": -26.81,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "FLEX",
+      "adjusted_close": 68.9000015258789,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -57.49,
+      "return_20d_pct": -11.8,
+      "return_60d_pct": -36.8,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "SMCI",
+      "adjusted_close": 21.749900817871094,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -56.65,
+      "return_20d_pct": -19.41,
+      "return_60d_pct": -46.1,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "NOW",
+      "adjusted_close": 77.66000366210938,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -55.24,
+      "return_20d_pct": -22.85,
+      "return_60d_pct": -43.92,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "FSLR",
+      "adjusted_close": 143.0800018310547,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -55.04,
+      "return_20d_pct": -16.96,
+      "return_60d_pct": -28.87,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "BSX",
+      "adjusted_close": 44.619998931884766,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -54.77,
+      "return_20d_pct": 0.95,
+      "return_60d_pct": 2.46,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "PODD",
+      "adjusted_close": 135.36000061035156,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -54.75,
+      "return_20d_pct": -9.33,
+      "return_60d_pct": -4.37,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "VRT",
+      "adjusted_close": 170.27000427246094,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -54.7,
+      "return_20d_pct": -18.74,
+      "return_60d_pct": -29.45,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "TER",
+      "adjusted_close": 219.0800018310547,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -54.67,
+      "return_20d_pct": -16.88,
+      "return_60d_pct": -37.92,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "STX",
+      "adjusted_close": 502.7300109863281,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -53.98,
+      "return_20d_pct": -7.78,
+      "return_60d_pct": -37.35,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "LULU",
+      "adjusted_close": 99.55000305175781,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -53.89,
+      "return_20d_pct": -4.7,
+      "return_60d_pct": 0.16,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "KLAC",
+      "adjusted_close": 140.3000030517578,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -53.38,
+      "return_20d_pct": -10.67,
+      "return_60d_pct": -16.85,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "ON",
+      "adjusted_close": 62.529998779296875,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -53.31,
+      "return_20d_pct": -15.19,
+      "return_60d_pct": -8.45,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "MRVL",
+      "adjusted_close": 147.8699951171875,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -53.25,
+      "return_20d_pct": -10.08,
+      "return_60d_pct": -38.57,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "TPL",
+      "adjusted_close": 257.05999755859375,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -52.12,
+      "return_20d_pct": -8.37,
+      "return_60d_pct": -25.8,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "CSGP",
+      "adjusted_close": 32.7400016784668,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -52.02,
+      "return_20d_pct": 8.77,
+      "return_60d_pct": 11.74,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "LITE",
+      "adjusted_close": 565.4949951171875,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -50.11,
+      "return_20d_pct": -9.47,
+      "return_60d_pct": -36.72,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "CAT",
+      "adjusted_close": 531.1400146484375,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -49.91,
+      "return_20d_pct": -12.25,
+      "return_60d_pct": -33.33,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "BABA",
+      "adjusted_close": 87.95999908447266,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -49.9,
+      "return_20d_pct": -6.78,
+      "return_60d_pct": -18.96,
+      "groups": [
+        "international_selected"
+      ]
+    },
+    {
+      "ticker": "SKYD",
+      "adjusted_close": 7.054999828338623,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -49.11,
+      "return_20d_pct": -7.05,
+      "return_60d_pct": -33.57,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "BE",
+      "adjusted_close": 176.27000427246094,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -49.03,
+      "return_20d_pct": -12.71,
+      "return_60d_pct": -37.22,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "DELL",
+      "adjusted_close": 306.44000244140625,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -47.85,
+      "return_20d_pct": -17.44,
+      "return_60d_pct": -47.85,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "SE",
+      "adjusted_close": 74.63500213623047,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -47.77,
+      "return_20d_pct": 0.15,
+      "return_60d_pct": -26.3,
+      "groups": [
+        "international_selected"
+      ]
+    },
+    {
+      "ticker": "FIX",
+      "adjusted_close": 1081.3199462890625,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -47.6,
+      "return_20d_pct": -4.15,
+      "return_60d_pct": -31.24,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "adjusted_close": 125.24500274658203,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -47.57,
+      "return_20d_pct": -24.52,
+      "return_60d_pct": -42.81,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "NKE",
+      "adjusted_close": 34.5099983215332,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -47.14,
+      "return_20d_pct": -7.56,
+      "return_60d_pct": -4.0,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "NRG",
+      "adjusted_close": 98.62000274658203,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -45.79,
+      "return_20d_pct": 0.58,
+      "return_60d_pct": -6.7,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "HOOD",
+      "adjusted_close": 67.9800033569336,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -45.49,
+      "return_20d_pct": -16.44,
+      "return_60d_pct": -38.09,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "TWLO",
+      "adjusted_close": 167.98500061035156,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -44.24,
+      "return_20d_pct": -20.84,
+      "return_60d_pct": -31.78,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "NFLX",
+      "adjusted_close": 60.595001220703125,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -43.78,
+      "return_20d_pct": -3.34,
+      "return_60d_pct": -19.54,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "ADBE",
+      "adjusted_close": 204.35000610351562,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -42.84,
+      "return_20d_pct": -14.33,
+      "return_60d_pct": -19.12,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "MCHP",
+      "adjusted_close": 58.04499816894531,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -42.68,
+      "return_20d_pct": -5.73,
+      "return_60d_pct": -17.36,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "LVS",
+      "adjusted_close": 37.64500045776367,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -42.64,
+      "return_20d_pct": -4.28,
+      "return_60d_pct": -6.68,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "ROL",
+      "adjusted_close": 37.29499816894531,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -42.2,
+      "return_20d_pct": -1.62,
+      "return_60d_pct": 13.6,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "DDOG",
+      "adjusted_close": 170.25,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -41.95,
+      "return_20d_pct": -7.7,
+      "return_60d_pct": -27.86,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "HPE",
+      "adjusted_close": 42.709999084472656,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -41.65,
+      "return_20d_pct": -14.54,
+      "return_60d_pct": -29.78,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "GEV",
+      "adjusted_close": 687.719970703125,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -41.43,
+      "return_20d_pct": -15.98,
+      "return_60d_pct": -25.6,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "CMI",
+      "adjusted_close": 425.2699890136719,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -41.03,
+      "return_20d_pct": -6.13,
+      "return_60d_pct": -18.4,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "COHR",
+      "adjusted_close": 252.91000366210938,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -40.76,
+      "return_20d_pct": 8.98,
+      "return_60d_pct": -14.55,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "JBL",
+      "adjusted_close": 231.08999633789062,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -40.04,
+      "return_20d_pct": -11.08,
+      "return_60d_pct": -21.89,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "Q",
+      "adjusted_close": 106.0999984741211,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -39.51,
+      "return_20d_pct": -13.46,
+      "return_60d_pct": -9.35,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "CEG",
+      "adjusted_close": 228.9499969482422,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -39.17,
+      "return_20d_pct": -18.8,
+      "return_60d_pct": -12.75,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "LYB",
+      "adjusted_close": 48.53499984741211,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -39.13,
+      "return_20d_pct": -23.1,
+      "return_60d_pct": -23.55,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "HONA",
+      "adjusted_close": 164.3300018310547,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -38.98,
+      "return_20d_pct": -0.9,
+      "return_60d_pct": -1.44,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "APP",
+      "adjusted_close": 449.739990234375,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -38.69,
+      "return_20d_pct": 14.24,
+      "return_60d_pct": 39.84,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "FDXF",
+      "adjusted_close": 116.23999786376953,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -38.32,
+      "return_20d_pct": -11.27,
+      "return_60d_pct": -5.01,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "MU",
+      "adjusted_close": 752.1699829101562,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -38.0,
+      "return_20d_pct": -5.8,
+      "return_60d_pct": -23.04,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "AXON",
+      "adjusted_close": 400.3800048828125,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -37.99,
+      "return_20d_pct": 30.37,
+      "return_60d_pct": -11.71,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "QCOM",
+      "adjusted_close": 154.26499938964844,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -37.64,
+      "return_20d_pct": -12.43,
+      "return_60d_pct": -17.8,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "KKR",
+      "adjusted_close": 89.3499984741211,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -36.93,
+      "return_20d_pct": -7.88,
+      "return_60d_pct": -8.81,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "FCX",
+      "adjusted_close": 50.36000061035156,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -36.84,
+      "return_20d_pct": -16.69,
+      "return_60d_pct": -28.77,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "CRM",
+      "adjusted_close": 167.4774932861328,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -36.66,
+      "return_20d_pct": -23.02,
+      "return_60d_pct": -31.04,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "DECK",
+      "adjusted_close": 76.75,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -36.54,
+      "return_20d_pct": -9.2,
+      "return_60d_pct": -3.71,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "BA",
+      "adjusted_close": 160.43499755859375,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -36.37,
+      "return_20d_pct": -6.48,
+      "return_60d_pct": -18.56,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "AMD",
+      "adjusted_close": 414.04998779296875,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -36.24,
+      "return_20d_pct": -29.26,
+      "return_60d_pct": -24.04,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "LII",
+      "adjusted_close": 365.3399963378906,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -35.99,
+      "return_20d_pct": 4.96,
+      "return_60d_pct": 2.13,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "MELI",
+      "adjusted_close": 1474.75,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -35.74,
+      "return_20d_pct": -0.02,
+      "return_60d_pct": -19.2,
+      "groups": [
+        "international_selected"
+      ]
+    },
+    {
+      "ticker": "ZTS",
+      "adjusted_close": 82.83000183105469,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -35.67,
+      "return_20d_pct": -0.16,
+      "return_60d_pct": 14.2,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "TRMB",
+      "adjusted_close": 53.66999816894531,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -35.6,
+      "return_20d_pct": -3.87,
+      "return_60d_pct": -6.38,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "DOW",
+      "adjusted_close": 26.08650016784668,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -35.59,
+      "return_20d_pct": -20.39,
+      "return_60d_pct": -10.5,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "LEN",
+      "adjusted_close": 77.73999786376953,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -35.55,
+      "return_20d_pct": -6.99,
+      "return_60d_pct": -1.83,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "IP",
+      "adjusted_close": 30.43000030517578,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -34.99,
+      "return_20d_pct": -9.12,
+      "return_60d_pct": -13.24,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "INFY",
+      "adjusted_close": 12.909500122070312,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -34.77,
+      "return_20d_pct": 5.04,
+      "return_60d_pct": 16.62,
+      "groups": [
+        "international_selected"
+      ]
+    },
+    {
+      "ticker": "MGM",
+      "adjusted_close": 33.099998474121094,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -34.7,
+      "return_20d_pct": -0.42,
+      "return_60d_pct": -13.6,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "PNR",
+      "adjusted_close": 69.73500061035156,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -34.64,
+      "return_20d_pct": 2.34,
+      "return_60d_pct": 25.77,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "ASML",
+      "adjusted_close": 1298.14990234375,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -34.58,
+      "return_20d_pct": -13.29,
+      "return_60d_pct": -20.24,
+      "groups": [
+        "international_selected"
+      ]
+    },
+    {
+      "ticker": "GOOG",
+      "adjusted_close": 262.98419189453125,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -33.96,
+      "return_20d_pct": -10.89,
+      "return_60d_pct": -23.42,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "GOOGL",
+      "adjusted_close": 266.82000732421875,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -33.6,
+      "return_20d_pct": -10.6,
+      "return_60d_pct": -23.12,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "TSCO",
+      "adjusted_close": 36.09000015258789,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -33.56,
+      "return_20d_pct": -0.86,
+      "return_60d_pct": 10.65,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "ARE",
+      "adjusted_close": 38.0099983215332,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -33.48,
+      "return_20d_pct": -14.2,
+      "return_60d_pct": -31.52,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "BKR",
+      "adjusted_close": 45.959999084472656,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -33.25,
+      "return_20d_pct": -5.94,
+      "return_60d_pct": -18.37,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "ECHO",
+      "adjusted_close": 95.0,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -33.0,
+      "return_20d_pct": -3.19,
+      "return_60d_pct": 0.98,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "RKT",
+      "adjusted_close": 15.704999923706055,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -33.0,
+      "return_20d_pct": 14.55,
+      "return_60d_pct": 24.94,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "DVA",
+      "adjusted_close": 161.94000244140625,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -32.79,
+      "return_20d_pct": -6.97,
+      "return_60d_pct": -11.55,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "WYNN",
+      "adjusted_close": 85.36000061035156,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -32.6,
+      "return_20d_pct": 3.12,
+      "return_60d_pct": 3.2,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "HAL",
+      "adjusted_close": 28.584999084472656,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -32.55,
+      "return_20d_pct": -12.29,
+      "return_60d_pct": -15.57,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "TSM",
+      "adjusted_close": 326.7099914550781,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -32.54,
+      "return_20d_pct": -19.18,
+      "return_60d_pct": -23.83,
+      "groups": [
+        "international_selected"
+      ]
+    },
+    {
+      "ticker": "EME",
+      "adjusted_close": 636.3300170898438,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -32.5,
+      "return_20d_pct": -3.99,
+      "return_60d_pct": -12.7,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "CARR",
+      "adjusted_close": 51.0,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -32.36,
+      "return_20d_pct": -6.2,
+      "return_60d_pct": -5.83,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "NVR",
+      "adjusted_close": 5482.3798828125,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -32.29,
+      "return_20d_pct": -5.71,
+      "return_60d_pct": -12.17,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "P",
+      "adjusted_close": 106.32499694824219,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -32.26,
+      "return_20d_pct": -3.43,
+      "return_60d_pct": 2.25,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "NVO",
+      "adjusted_close": 41.310001373291016,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -32.21,
+      "return_20d_pct": 1.62,
+      "return_60d_pct": -4.35,
+      "groups": [
+        "international_selected"
+      ]
+    },
+    {
+      "ticker": "ODFL",
+      "adjusted_close": 168.1300048828125,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -32.19,
+      "return_20d_pct": -1.9,
+      "return_60d_pct": -3.82,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "BG",
+      "adjusted_close": 87.94000244140625,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -32.16,
+      "return_20d_pct": -11.4,
+      "return_60d_pct": -25.75,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "COF",
+      "adjusted_close": 172.4600067138672,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -32.08,
+      "return_20d_pct": -10.55,
+      "return_60d_pct": -14.29,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "XYL",
+      "adjusted_close": 97.83000183105469,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -32.0,
+      "return_20d_pct": 4.51,
+      "return_60d_pct": -8.67,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "ISRG",
+      "adjusted_close": 403.57000732421875,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -31.93,
+      "return_20d_pct": -8.26,
+      "return_60d_pct": 5.22,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "ILMN",
+      "adjusted_close": 200.6999969482422,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -31.66,
+      "return_20d_pct": -4.22,
+      "return_60d_pct": -18.14,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "F",
+      "adjusted_close": 11.699899673461914,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -31.36,
+      "return_20d_pct": -1.68,
+      "return_60d_pct": -12.99,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "CHRW",
+      "adjusted_close": 142.60499572753906,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -31.31,
+      "return_20d_pct": 6.57,
+      "return_60d_pct": -6.89,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "WSM",
+      "adjusted_close": 185.89999389648438,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -31.17,
+      "return_20d_pct": -25.75,
+      "return_60d_pct": -14.83,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "HII",
+      "adjusted_close": 308.45001220703125,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -31.08,
+      "return_20d_pct": 0.51,
+      "return_60d_pct": 11.82,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "UBER",
+      "adjusted_close": 60.439998626708984,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -31.0,
+      "return_20d_pct": -12.56,
+      "return_60d_pct": -14.72,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "FISV",
+      "adjusted_close": 48.279998779296875,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -30.88,
+      "return_20d_pct": -21.5,
+      "return_60d_pct": -2.07,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "MOS",
+      "adjusted_close": 21.100000381469727,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -30.76,
+      "return_20d_pct": -2.05,
+      "return_60d_pct": -16.05,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "GIS",
+      "adjusted_close": 32.34000015258789,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -30.44,
+      "return_20d_pct": -3.52,
+      "return_60d_pct": -10.11,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "GS",
+      "adjusted_close": 796.9000244140625,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -30.08,
+      "return_20d_pct": -12.26,
+      "return_60d_pct": -15.75,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "AKAM",
+      "adjusted_close": 112.73999786376953,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -30.04,
+      "return_20d_pct": 30.24,
+      "return_60d_pct": 5.29,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "ETN",
+      "adjusted_close": 321.1499938964844,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -29.96,
+      "return_20d_pct": -10.55,
+      "return_60d_pct": -21.33,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "GNRC",
+      "adjusted_close": 207.11000061035156,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -29.92,
+      "return_20d_pct": 7.38,
+      "return_60d_pct": -0.06,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "NTAP",
+      "adjusted_close": 168.2899932861328,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -29.64,
+      "return_20d_pct": -9.56,
+      "return_60d_pct": -14.35,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "TSLA",
+      "adjusted_close": 345.3299865722656,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -29.51,
+      "return_20d_pct": -13.11,
+      "return_60d_pct": -5.7,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "MKC",
+      "adjusted_close": 49.28030014038086,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -29.23,
+      "return_20d_pct": 6.18,
+      "return_60d_pct": 0.21,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "LHX",
+      "adjusted_close": 263.4700012207031,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -29.2,
+      "return_20d_pct": -2.63,
+      "return_60d_pct": 5.68,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "HBAN",
+      "adjusted_close": 13.279999732971191,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -29.06,
+      "return_20d_pct": -15.58,
+      "return_60d_pct": -16.37,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "MPC",
+      "adjusted_close": 343.4700012207031,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -28.97,
+      "return_20d_pct": -16.57,
+      "return_60d_pct": -18.37,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "CRH",
+      "adjusted_close": 91.97000122070312,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -28.92,
+      "return_20d_pct": -1.67,
+      "return_60d_pct": 6.52,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "ADM",
+      "adjusted_close": 62.31999969482422,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -28.72,
+      "return_20d_pct": -11.53,
+      "return_60d_pct": -28.72,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "BAC",
+      "adjusted_close": 45.77000045776367,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -28.54,
+      "return_20d_pct": -8.77,
+      "return_60d_pct": -20.8,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "IT",
+      "adjusted_close": 181.9199981689453,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -28.54,
+      "return_20d_pct": -4.67,
+      "return_60d_pct": -3.13,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "AVGO",
+      "adjusted_close": 343.3999938964844,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -28.45,
+      "return_20d_pct": -5.75,
+      "return_60d_pct": -0.94,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "CDNS",
+      "adjusted_close": 298.9800109863281,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -28.2,
+      "return_20d_pct": -10.3,
+      "return_60d_pct": 6.49,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "MS",
+      "adjusted_close": 162.84010314941406,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -27.92,
+      "return_20d_pct": -13.92,
+      "return_60d_pct": -19.5,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "VLO",
+      "adjusted_close": 330.2900085449219,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -27.9,
+      "return_20d_pct": -11.59,
+      "return_60d_pct": -19.64,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "BKNG",
+      "adjusted_close": 157.31500244140625,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -27.87,
+      "return_20d_pct": -2.41,
+      "return_60d_pct": -7.74,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "CHTR",
+      "adjusted_close": 179.63999938964844,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -27.62,
+      "return_20d_pct": 35.41,
+      "return_60d_pct": 34.69,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "LDOS",
+      "adjusted_close": 142.49000549316406,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -27.49,
+      "return_20d_pct": 8.68,
+      "return_60d_pct": 8.8,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "COO",
+      "adjusted_close": 61.150001525878906,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -27.48,
+      "return_20d_pct": -1.67,
+      "return_60d_pct": 13.7,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "VST",
+      "adjusted_close": 130.14999389648438,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -27.45,
+      "return_20d_pct": -3.24,
+      "return_60d_pct": -9.19,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "CTSH",
+      "adjusted_close": 61.53499984741211,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -27.36,
+      "return_20d_pct": -2.97,
+      "return_60d_pct": -0.04,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "BX",
+      "adjusted_close": 114.18499755859375,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -27.28,
+      "return_20d_pct": -3.67,
+      "return_60d_pct": -8.08,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "DASH",
+      "adjusted_close": 173.21499633789062,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -26.89,
+      "return_20d_pct": 0.37,
+      "return_60d_pct": -10.97,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "SYF",
+      "adjusted_close": 63.720001220703125,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -26.74,
+      "return_20d_pct": -11.08,
+      "return_60d_pct": -13.98,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "PCG",
+      "adjusted_close": 13.925000190734863,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -26.41,
+      "return_20d_pct": 7.36,
+      "return_60d_pct": 4.5,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "WDAY",
+      "adjusted_close": 165.75,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -26.17,
+      "return_20d_pct": -13.06,
+      "return_60d_pct": -16.83,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "CVS",
+      "adjusted_close": 81.01499938964844,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -25.77,
+      "return_20d_pct": -9.77,
+      "return_60d_pct": -9.61,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "EXE",
+      "adjusted_close": 83.1050033569336,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -25.69,
+      "return_20d_pct": -5.35,
+      "return_60d_pct": -5.3,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "HRL",
+      "adjusted_close": 19.174999237060547,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -25.67,
+      "return_20d_pct": -12.16,
+      "return_60d_pct": -6.21,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "TMUS",
+      "adjusted_close": 161.8245391845703,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -25.62,
+      "return_20d_pct": -4.72,
+      "return_60d_pct": -2.09,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "STLD",
+      "adjusted_close": 209.84500122070312,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -25.44,
+      "return_20d_pct": -11.5,
+      "return_60d_pct": -14.27,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "JBHT",
+      "adjusted_close": 222.49000549316406,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -25.16,
+      "return_20d_pct": -2.27,
+      "return_60d_pct": -5.85,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "ALGN",
+      "adjusted_close": 147.8350067138672,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -25.15,
+      "return_20d_pct": -11.46,
+      "return_60d_pct": -1.25,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "EQT",
+      "adjusted_close": 50.40999984741211,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -25.11,
+      "return_20d_pct": -3.72,
+      "return_60d_pct": 0.43,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "CFG",
+      "adjusted_close": 55.58000183105469,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -25.03,
+      "return_20d_pct": -14.31,
+      "return_60d_pct": -16.87,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "NOC",
+      "adjusted_close": 568.6500244140625,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -24.96,
+      "return_20d_pct": 4.01,
+      "return_60d_pct": 9.0,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "C",
+      "adjusted_close": 108.30500030517578,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -24.86,
+      "return_20d_pct": -12.7,
+      "return_60d_pct": -17.94,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "TPR",
+      "adjusted_close": 123.06500244140625,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -24.77,
+      "return_20d_pct": -6.89,
+      "return_60d_pct": 6.43,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "ADI",
+      "adjusted_close": 333.9750061035156,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -24.56,
+      "return_20d_pct": -18.14,
+      "return_60d_pct": -7.62,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "APO",
+      "adjusted_close": 113.29000091552734,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -24.52,
+      "return_20d_pct": -6.19,
+      "return_60d_pct": -9.66,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "EXPE",
+      "adjusted_close": 255.22999572753906,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -24.48,
+      "return_20d_pct": -2.04,
+      "return_60d_pct": -10.13,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "KEYS",
+      "adjusted_close": 293.2850036621094,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -24.42,
+      "return_20d_pct": -3.6,
+      "return_60d_pct": -11.51,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "SLB",
+      "adjusted_close": 44.939998626708984,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -24.39,
+      "return_20d_pct": -11.2,
+      "return_60d_pct": -13.19,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "UHS",
+      "adjusted_close": 178.24000549316406,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -23.9,
+      "return_20d_pct": -7.95,
+      "return_60d_pct": -1.28,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "ADSK",
+      "adjusted_close": 230.08999633789062,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -23.62,
+      "return_20d_pct": -11.33,
+      "return_60d_pct": 5.24,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "PWR",
+      "adjusted_close": 600.3499755859375,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -23.52,
+      "return_20d_pct": -0.96,
+      "return_60d_pct": -2.61,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "NXPI",
+      "adjusted_close": 251.47000122070312,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -23.51,
+      "return_20d_pct": -5.54,
+      "return_60d_pct": 10.76,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "ROST",
+      "adjusted_close": 194.67010498046875,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -23.41,
+      "return_20d_pct": -17.76,
+      "return_60d_pct": -14.98,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "OXY",
+      "adjusted_close": 50.064998626708984,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -23.33,
+      "return_20d_pct": -13.83,
+      "return_60d_pct": -15.12,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "APA",
+      "adjusted_close": 40.51499938964844,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -23.3,
+      "return_20d_pct": -14.99,
+      "return_60d_pct": -10.43,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "ARES",
+      "adjusted_close": 130.55499267578125,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -23.25,
+      "return_20d_pct": -2.05,
+      "return_60d_pct": 4.18,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "HUBB",
+      "adjusted_close": 425.9700012207031,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -22.9,
+      "return_20d_pct": -2.4,
+      "return_60d_pct": -3.56,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "NCLH",
+      "adjusted_close": 19.309999465942383,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -22.82,
+      "return_20d_pct": 6.92,
+      "return_60d_pct": 34.19,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "CPRT",
+      "adjusted_close": 32.07500076293945,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -22.79,
+      "return_20d_pct": 0.23,
+      "return_60d_pct": 8.14,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "KEY",
+      "adjusted_close": 18.200000762939453,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -22.63,
+      "return_20d_pct": -13.81,
+      "return_60d_pct": -12.24,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "MTB",
+      "adjusted_close": 194.47500610351562,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -22.32,
+      "return_20d_pct": -10.76,
+      "return_60d_pct": -13.36,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "ZBRA",
+      "adjusted_close": 304.5299987792969,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -22.12,
+      "return_20d_pct": -4.18,
+      "return_60d_pct": -12.44,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "ROK",
+      "adjusted_close": 383.92999267578125,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -21.93,
+      "return_20d_pct": -4.67,
+      "return_60d_pct": -6.03,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "EIX",
+      "adjusted_close": 61.7599983215332,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -21.9,
+      "return_20d_pct": 2.95,
+      "return_60d_pct": 13.11,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "IBKR",
+      "adjusted_close": 76.7699966430664,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -21.6,
+      "return_20d_pct": -5.43,
+      "return_60d_pct": -12.97,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "OTIS",
+      "adjusted_close": 72.0999984741211,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -21.6,
+      "return_20d_pct": -6.0,
+      "return_60d_pct": 5.55,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "IRM",
+      "adjusted_close": 103.55750274658203,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -21.57,
+      "return_20d_pct": -9.62,
+      "return_60d_pct": -9.16,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "RF",
+      "adjusted_close": 24.885700225830078,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -21.57,
+      "return_20d_pct": -11.76,
+      "return_60d_pct": -11.67,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "HDB",
+      "adjusted_close": 28.68000030517578,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -21.51,
+      "return_20d_pct": 11.55,
+      "return_60d_pct": 26.57,
+      "groups": [
+        "international_selected"
+      ]
+    },
+    {
+      "ticker": "HSY",
+      "adjusted_close": 181.1300048828125,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -21.49,
+      "return_20d_pct": 5.4,
+      "return_60d_pct": 8.51,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "PCAR",
+      "adjusted_close": 108.0999984741211,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -21.32,
+      "return_20d_pct": 1.66,
+      "return_60d_pct": -7.58,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "PNC",
+      "adjusted_close": 200.44000244140625,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -21.28,
+      "return_20d_pct": -13.24,
+      "return_60d_pct": -12.81,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "MPWR",
+      "adjusted_close": 1328.4849853515625,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -21.15,
+      "return_20d_pct": -8.22,
+      "return_60d_pct": 13.75,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "SW",
+      "adjusted_close": 39.6349983215332,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -21.14,
+      "return_20d_pct": -7.24,
+      "return_60d_pct": -11.93,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "SYK",
+      "adjusted_close": 303.40008544921875,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -21.02,
+      "return_20d_pct": -2.88,
+      "return_60d_pct": 8.65,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "PFG",
+      "adjusted_close": 93.04000091552734,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -20.88,
+      "return_20d_pct": -17.0,
+      "return_60d_pct": -19.13,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "PSX",
+      "adjusted_close": 234.02000427246094,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -20.88,
+      "return_20d_pct": -10.53,
+      "return_60d_pct": -14.22,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "EFX",
+      "adjusted_close": 177.5449981689453,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -20.82,
+      "return_20d_pct": -4.65,
+      "return_60d_pct": 10.5,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "HWM",
+      "adjusted_close": 231.80999755859375,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -20.73,
+      "return_20d_pct": 3.9,
+      "return_60d_pct": 2.75,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "WY",
+      "adjusted_close": 20.735000610351562,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -20.64,
+      "return_20d_pct": 2.38,
+      "return_60d_pct": -3.29,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "DVN",
+      "adjusted_close": 41.400001525878906,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -20.61,
+      "return_20d_pct": -10.45,
+      "return_60d_pct": -15.02,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "UNH",
+      "adjusted_close": 342.55499267578125,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -20.5,
+      "return_20d_pct": -14.9,
+      "return_60d_pct": -8.11,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "CBRE",
+      "adjusted_close": 136.52999877929688,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -20.44,
+      "return_20d_pct": 3.01,
+      "return_60d_pct": -2.0,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "MSFT",
+      "adjusted_close": 441.364990234375,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -20.44,
+      "return_20d_pct": -15.45,
+      "return_60d_pct": -11.16,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "MLM",
+      "adjusted_close": 560.6275024414062,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -20.37,
+      "return_20d_pct": 8.54,
+      "return_60d_pct": 13.56,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "GDDY",
+      "adjusted_close": 101.41500091552734,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -20.28,
+      "return_20d_pct": -9.72,
+      "return_60d_pct": 3.33,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "AXP",
+      "adjusted_close": 303.4549865722656,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -20.27,
+      "return_20d_pct": -4.59,
+      "return_60d_pct": -2.18,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "FITB",
+      "adjusted_close": 47.025001525878906,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -20.14,
+      "return_20d_pct": -12.76,
+      "return_60d_pct": -10.99,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "TT",
+      "adjusted_close": 400.2001037597656,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -20.13,
+      "return_20d_pct": -5.4,
+      "return_60d_pct": -5.23,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "NEM",
+      "adjusted_close": 107.48999786376953,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -20.09,
+      "return_20d_pct": -4.32,
+      "return_60d_pct": -13.36,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "TFC",
+      "adjusted_close": 42.91999816894531,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -19.89,
+      "return_20d_pct": -13.06,
+      "return_60d_pct": -10.48,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "GL",
+      "adjusted_close": 148.77749633789062,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -19.86,
+      "return_20d_pct": -7.08,
+      "return_60d_pct": -13.46,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "SAP",
+      "adjusted_close": 196.38999938964844,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -19.71,
+      "return_20d_pct": -16.09,
+      "return_60d_pct": -8.08,
+      "groups": [
+        "international_selected"
+      ]
+    },
+    {
+      "ticker": "STT",
+      "adjusted_close": 155.41000366210938,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -19.58,
+      "return_20d_pct": -10.53,
+      "return_60d_pct": -14.66,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "SCHW",
+      "adjusted_close": 91.1050033569336,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -19.56,
+      "return_20d_pct": -0.32,
+      "return_60d_pct": -12.62,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "CASY",
+      "adjusted_close": 736.6400146484375,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -19.47,
+      "return_20d_pct": 4.25,
+      "return_60d_pct": 21.38,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "CF",
+      "adjusted_close": 111.79000091552734,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -19.34,
+      "return_20d_pct": -10.08,
+      "return_60d_pct": -16.06,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "SRE",
+      "adjusted_close": 78.63999938964844,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -19.29,
+      "return_20d_pct": 0.37,
+      "return_60d_pct": -2.73,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "T",
+      "adjusted_close": 22.69499969482422,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -19.24,
+      "return_20d_pct": 2.32,
+      "return_60d_pct": -9.6,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "DLR",
+      "adjusted_close": 162.80999755859375,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -19.07,
+      "return_20d_pct": -11.26,
+      "return_60d_pct": -11.64,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "TXT",
+      "adjusted_close": 82.0199966430664,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -18.55,
+      "return_20d_pct": -2.72,
+      "return_60d_pct": 1.37,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "CNC",
+      "adjusted_close": 61.98759841918945,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -18.45,
+      "return_20d_pct": -11.79,
+      "return_60d_pct": -7.62,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "TROW",
+      "adjusted_close": 98.0250015258789,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -18.44,
+      "return_20d_pct": -9.42,
+      "return_60d_pct": -4.68,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "WFC",
+      "adjusted_close": 76.94000244140625,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -18.38,
+      "return_20d_pct": -10.28,
+      "return_60d_pct": -10.93,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "CVNA",
+      "adjusted_close": 78.25,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -18.23,
+      "return_20d_pct": 10.46,
+      "return_60d_pct": 18.85,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "JKHY",
+      "adjusted_close": 155.32000732421875,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -18.1,
+      "return_20d_pct": -11.43,
+      "return_60d_pct": -0.19,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "NTRS",
+      "adjusted_close": 155.39500427246094,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -18.03,
+      "return_20d_pct": -12.08,
+      "return_60d_pct": -11.72,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "HPQ",
+      "adjusted_close": 28.825000762939453,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -17.94,
+      "return_20d_pct": 0.81,
+      "return_60d_pct": -16.0,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "TEL",
+      "adjusted_close": 201.07000732421875,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -17.88,
+      "return_20d_pct": -7.35,
+      "return_60d_pct": -2.32,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "FANG",
+      "adjusted_close": 173.0399932861328,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -17.87,
+      "return_20d_pct": -5.03,
+      "return_60d_pct": -11.56,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "XOM",
+      "adjusted_close": 152.81480407714844,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -17.87,
+      "return_20d_pct": -9.42,
+      "return_60d_pct": -5.81,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "LUV",
+      "adjusted_close": 44.470001220703125,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -17.76,
+      "return_20d_pct": -1.68,
+      "return_60d_pct": 10.24,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "AZO",
+      "adjusted_close": 3195.639892578125,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -17.69,
+      "return_20d_pct": -1.74,
+      "return_60d_pct": 12.35,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "SNPS",
+      "adjusted_close": 440.44000244140625,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -17.61,
+      "return_20d_pct": -4.81,
+      "return_60d_pct": 15.55,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "TJX",
+      "adjusted_close": 137.8300018310547,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -17.61,
+      "return_20d_pct": 1.36,
+      "return_60d_pct": 9.3,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "PEP",
+      "adjusted_close": 135.00999450683594,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -17.53,
+      "return_20d_pct": -4.08,
+      "return_60d_pct": 2.09,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "LOW",
+      "adjusted_close": 233.02000427246094,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -17.51,
+      "return_20d_pct": 2.44,
+      "return_60d_pct": 20.76,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "USB",
+      "adjusted_close": 53.46500015258789,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -17.51,
+      "return_20d_pct": -11.58,
+      "return_60d_pct": -10.43,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "AOS",
+      "adjusted_close": 65.27999877929688,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -17.43,
+      "return_20d_pct": 2.03,
+      "return_60d_pct": 15.36,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "UAL",
+      "adjusted_close": 112.62000274658203,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -17.26,
+      "return_20d_pct": 1.23,
+      "return_60d_pct": 4.63,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "AMP",
+      "adjusted_close": 470.9100036621094,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -17.2,
+      "return_20d_pct": -8.29,
+      "return_60d_pct": -13.41,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "VEEV",
+      "adjusted_close": 267.4750061035156,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -17.2,
+      "return_20d_pct": -11.56,
+      "return_60d_pct": 1.41,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "DXCM",
+      "adjusted_close": 76.5250015258789,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -17.13,
+      "return_20d_pct": -5.98,
+      "return_60d_pct": -12.97,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "SBAC",
+      "adjusted_close": 182.4499969482422,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -16.85,
+      "return_20d_pct": -2.21,
+      "return_60d_pct": 1.4,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "ABT",
+      "adjusted_close": 104.69999694824219,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -16.48,
+      "return_20d_pct": -2.38,
+      "return_60d_pct": 3.05,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "TXN",
+      "adjusted_close": 275.0899963378906,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -16.38,
+      "return_20d_pct": -11.97,
+      "return_60d_pct": 7.09,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "APH",
+      "adjusted_close": 74.12000274658203,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -16.36,
+      "return_20d_pct": -6.91,
+      "return_60d_pct": -5.28,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "CPT",
+      "adjusted_close": 97.33000183105469,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -16.32,
+      "return_20d_pct": -1.09,
+      "return_60d_pct": -2.52,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "EBAY",
+      "adjusted_close": 104.4749984741211,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -16.28,
+      "return_20d_pct": -12.79,
+      "return_60d_pct": -7.19,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "MAA",
+      "adjusted_close": 116.16999816894531,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -16.25,
+      "return_20d_pct": -0.33,
+      "return_60d_pct": -2.84,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "VICI",
+      "adjusted_close": 24.184999465942383,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -16.11,
+      "return_20d_pct": -2.48,
+      "return_60d_pct": 0.31,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "SWKS",
+      "adjusted_close": 76.75,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -16.07,
+      "return_20d_pct": -14.75,
+      "return_60d_pct": -15.95,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "CI",
+      "adjusted_close": 263.7449951171875,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -16.02,
+      "return_20d_pct": -10.46,
+      "return_60d_pct": -3.88,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "FFIV",
+      "adjusted_close": 403.125,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -15.99,
+      "return_20d_pct": 26.91,
+      "return_60d_pct": -7.25,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "ACN",
+      "adjusted_close": 235.99000549316406,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -15.86,
+      "return_20d_pct": -5.59,
+      "return_60d_pct": 25.01,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "ELV",
+      "adjusted_close": 374.2749938964844,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -15.76,
+      "return_20d_pct": -12.55,
+      "return_60d_pct": -9.25,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "COP",
+      "adjusted_close": 128.94500732421875,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -15.73,
+      "return_20d_pct": -7.33,
+      "return_60d_pct": -2.55,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "SNA",
+      "adjusted_close": 348.5199890136719,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -15.72,
+      "return_20d_pct": -4.53,
+      "return_60d_pct": -5.49,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "JCI",
+      "adjusted_close": 133.85499572753906,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -15.69,
+      "return_20d_pct": -6.1,
+      "return_60d_pct": -4.84,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "JPM",
+      "adjusted_close": 306.4599914550781,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -15.66,
+      "return_20d_pct": -10.61,
+      "return_60d_pct": -11.83,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "NWS",
+      "adjusted_close": 29.735000610351562,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -15.56,
+      "return_20d_pct": 1.94,
+      "return_60d_pct": -10.89,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "PLD",
+      "adjusted_close": 125.8499984741211,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -15.47,
+      "return_20d_pct": -2.1,
+      "return_60d_pct": -6.9,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "DOV",
+      "adjusted_close": 195.28500366210938,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -15.46,
+      "return_20d_pct": -6.53,
+      "return_60d_pct": 3.46,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "TM",
+      "adjusted_close": 210.19000244140625,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -15.34,
+      "return_20d_pct": 0.24,
+      "return_60d_pct": 8.4,
+      "groups": [
+        "international_selected"
+      ]
+    },
+    {
+      "ticker": "IBM",
+      "adjusted_close": 275.07000732421875,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -15.27,
+      "return_20d_pct": 12.42,
+      "return_60d_pct": 16.5,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "EOG",
+      "adjusted_close": 140.43499755859375,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -15.17,
+      "return_20d_pct": -9.76,
+      "return_60d_pct": -2.81,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "BNY",
+      "adjusted_close": 139.48500061035156,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -15.01,
+      "return_20d_pct": -8.71,
+      "return_60d_pct": -8.45,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "NEE",
+      "adjusted_close": 81.44999694824219,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -14.93,
+      "return_20d_pct": -3.8,
+      "return_60d_pct": 0.95,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "NWSA",
+      "adjusted_close": 26.46500015258789,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -14.86,
+      "return_20d_pct": 0.74,
+      "return_60d_pct": -12.31,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "IVZ",
+      "adjusted_close": 28.15999984741211,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -14.82,
+      "return_20d_pct": -0.34,
+      "return_60d_pct": -6.11,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "XYZ",
+      "adjusted_close": 75.44499969482422,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -14.81,
+      "return_20d_pct": -8.28,
+      "return_60d_pct": -1.34,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "CVX",
+      "adjusted_close": 199.02000427246094,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -14.8,
+      "return_20d_pct": -7.25,
+      "return_60d_pct": -5.15,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "RJF",
+      "adjusted_close": 153.8699951171875,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -14.78,
+      "return_20d_pct": -8.02,
+      "return_60d_pct": -5.72,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "CRWD",
+      "adjusted_close": 237.69000244140625,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -14.76,
+      "return_20d_pct": 3.4,
+      "return_60d_pct": -3.26,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "AON",
+      "adjusted_close": 323.70001220703125,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -14.69,
+      "return_20d_pct": -2.92,
+      "return_60d_pct": 9.62,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "PLTR",
+      "adjusted_close": 178.5800018310547,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -14.58,
+      "return_20d_pct": 4.08,
+      "return_60d_pct": 1.33,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "CMCSA",
+      "adjusted_close": 26.685300827026367,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -14.44,
+      "return_20d_pct": 7.6,
+      "return_60d_pct": 18.29,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "IR",
+      "adjusted_close": 84.41999816894531,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -14.44,
+      "return_20d_pct": -1.04,
+      "return_60d_pct": 16.23,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "DPZ",
+      "adjusted_close": 368.9599914550781,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -14.37,
+      "return_20d_pct": 10.72,
+      "return_60d_pct": 23.96,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "PRU",
+      "adjusted_close": 107.25499725341797,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -14.3,
+      "return_20d_pct": -11.34,
+      "return_60d_pct": -7.97,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "OKTA",
+      "adjusted_close": 199.0,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -14.29,
+      "return_20d_pct": 9.02,
+      "return_60d_pct": 4.73,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "MCD",
+      "adjusted_close": 286.67999267578125,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -13.7,
+      "return_20d_pct": 5.5,
+      "return_60d_pct": 16.18,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "SHEL",
+      "adjusted_close": 93.06999969482422,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -13.69,
+      "return_20d_pct": -4.82,
+      "return_60d_pct": -2.09,
+      "groups": [
+        "international_selected"
+      ]
+    },
+    {
+      "ticker": "MNST",
+      "adjusted_close": 43.13999938964844,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -13.67,
+      "return_20d_pct": -5.33,
+      "return_60d_pct": -3.08,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "GPN",
+      "adjusted_close": 87.51000213623047,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -13.63,
+      "return_20d_pct": -0.5,
+      "return_60d_pct": 2.75,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "PPL",
+      "adjusted_close": 33.57500076293945,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -13.57,
+      "return_20d_pct": -3.85,
+      "return_60d_pct": 0.75,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "GPC",
+      "adjusted_close": 124.68499755859375,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -13.37,
+      "return_20d_pct": 2.39,
+      "return_60d_pct": -3.9,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "PM",
+      "adjusted_close": 183.05499267578125,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -13.36,
+      "return_20d_pct": -6.92,
+      "return_60d_pct": -3.07,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "ANET",
+      "adjusted_close": 188.10499572753906,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -13.21,
+      "return_20d_pct": -8.97,
+      "return_60d_pct": -5.73,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "RMD",
+      "adjusted_close": 237.0,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -13.18,
+      "return_20d_pct": -0.79,
+      "return_60d_pct": 4.04,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "KDP",
+      "adjusted_close": 33.244998931884766,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -13.08,
+      "return_20d_pct": -6.14,
+      "return_60d_pct": 6.54,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "MDT",
+      "adjusted_close": 91.41000366210938,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -12.91,
+      "return_20d_pct": -9.49,
+      "return_60d_pct": -0.66,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "IFF",
+      "adjusted_close": 82.6050033569336,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -12.71,
+      "return_20d_pct": 2.77,
+      "return_60d_pct": -2.25,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "PEG",
+      "adjusted_close": 73.32499694824219,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -12.7,
+      "return_20d_pct": -1.1,
+      "return_60d_pct": 4.23,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "CRL",
+      "adjusted_close": 328.6650085449219,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -12.61,
+      "return_20d_pct": -3.56,
+      "return_60d_pct": 16.68,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "META",
+      "adjusted_close": 680.2550048828125,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -12.52,
+      "return_20d_pct": 9.08,
+      "return_60d_pct": -0.22,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "PH",
+      "adjusted_close": 935.6500244140625,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -12.51,
+      "return_20d_pct": -2.13,
+      "return_60d_pct": 1.33,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "MET",
+      "adjusted_close": 90.37000274658203,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -12.23,
+      "return_20d_pct": -11.29,
+      "return_60d_pct": -6.62,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "BXP",
+      "adjusted_close": 63.380001068115234,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -12.15,
+      "return_20d_pct": 0.78,
+      "return_60d_pct": 0.28,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "BR",
+      "adjusted_close": 197.9550018310547,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -12.05,
+      "return_20d_pct": 3.96,
+      "return_60d_pct": 21.15,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "AME",
+      "adjusted_close": 226.8800048828125,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -11.99,
+      "return_20d_pct": -5.74,
+      "return_60d_pct": -3.04,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "FRT",
+      "adjusted_close": 110.79000091552734,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -11.91,
+      "return_20d_pct": -1.55,
+      "return_60d_pct": 0.21,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "SWK",
+      "adjusted_close": 103.47000122070312,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -11.89,
+      "return_20d_pct": -7.75,
+      "return_60d_pct": 16.99,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "DTE",
+      "adjusted_close": 134.8699951171875,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -11.87,
+      "return_20d_pct": -3.11,
+      "return_60d_pct": 4.34,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "VMC",
+      "adjusted_close": 289.05499267578125,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -11.84,
+      "return_20d_pct": 3.17,
+      "return_60d_pct": 18.44,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "ETR",
+      "adjusted_close": 102.4800033569336,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -11.62,
+      "return_20d_pct": -7.9,
+      "return_60d_pct": -0.2,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "SYY",
+      "adjusted_close": 78.87999725341797,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -11.62,
+      "return_20d_pct": 3.46,
+      "return_60d_pct": 0.42,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "WST",
+      "adjusted_close": 369.2349853515625,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -11.62,
+      "return_20d_pct": -10.23,
+      "return_60d_pct": 0.78,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "MRNA",
+      "adjusted_close": 237.97999572753906,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -11.53,
+      "return_20d_pct": 2.87,
+      "return_60d_pct": 50.55,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "HCA",
+      "adjusted_close": 479.7699890136719,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -11.52,
+      "return_20d_pct": -4.17,
+      "return_60d_pct": 11.82,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "STZ",
+      "adjusted_close": 144.36000061035156,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -11.43,
+      "return_20d_pct": -0.17,
+      "return_60d_pct": 18.83,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "DHI",
+      "adjusted_close": 147.2949981689453,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -11.38,
+      "return_20d_pct": 1.97,
+      "return_60d_pct": 5.28,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "FDX",
+      "adjusted_close": 299.94500732421875,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -11.26,
+      "return_20d_pct": -6.06,
+      "return_60d_pct": -1.94,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "AIG",
+      "adjusted_close": 75.43000030517578,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -11.21,
+      "return_20d_pct": -8.65,
+      "return_60d_pct": -0.33,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "WMB",
+      "adjusted_close": 69.48999786376953,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -11.19,
+      "return_20d_pct": 0.07,
+      "return_60d_pct": -3.23,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "AZN",
+      "adjusted_close": 185.35000610351562,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -11.15,
+      "return_20d_pct": 0.53,
+      "return_60d_pct": 11.56,
+      "groups": [
+        "international_selected"
+      ]
+    },
+    {
+      "ticker": "ATO",
+      "adjusted_close": 167.8249969482422,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -11.12,
+      "return_20d_pct": -3.98,
+      "return_60d_pct": 4.25,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "L",
+      "adjusted_close": 106.1449966430664,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -11.0,
+      "return_20d_pct": -5.03,
+      "return_60d_pct": -1.99,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "RVTY",
+      "adjusted_close": 147.60000610351562,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -10.97,
+      "return_20d_pct": -6.0,
+      "return_60d_pct": 0.64,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "PAYX",
+      "adjusted_close": 112.26000213623047,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -10.94,
+      "return_20d_pct": -2.54,
+      "return_60d_pct": -2.67,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "TDG",
+      "adjusted_close": 1291.9000244140625,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -10.9,
+      "return_20d_pct": 7.39,
+      "return_60d_pct": 20.06,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "TTWO",
+      "adjusted_close": 230.3000030517578,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -10.88,
+      "return_20d_pct": 1.48,
+      "return_60d_pct": 9.34,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "PYPL",
+      "adjusted_close": 55.2599983215332,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -10.87,
+      "return_20d_pct": -4.99,
+      "return_60d_pct": 4.63,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "VTR",
+      "adjusted_close": 89.16500091552734,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -10.77,
+      "return_20d_pct": -0.54,
+      "return_60d_pct": 2.27,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "GEHC",
+      "adjusted_close": 78.51499938964844,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -10.76,
+      "return_20d_pct": -4.06,
+      "return_60d_pct": 21.9,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "HIG",
+      "adjusted_close": 128.82000732421875,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -10.75,
+      "return_20d_pct": -5.44,
+      "return_60d_pct": -2.77,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "BEN",
+      "adjusted_close": 32.400001525878906,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -10.74,
+      "return_20d_pct": -9.65,
+      "return_60d_pct": -1.03,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "SONY",
+      "adjusted_close": 25.43000030517578,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -10.74,
+      "return_20d_pct": -4.61,
+      "return_60d_pct": 6.71,
+      "groups": [
+        "international_selected"
+      ]
+    },
+    {
+      "ticker": "GRMN",
+      "adjusted_close": 278.6199951171875,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -10.68,
+      "return_20d_pct": -2.64,
+      "return_60d_pct": 1.19,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "TYL",
+      "adjusted_close": 415.3900146484375,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -10.66,
+      "return_20d_pct": -1.94,
+      "return_60d_pct": 21.61,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "NI",
+      "adjusted_close": 43.290000915527344,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -10.61,
+      "return_20d_pct": -5.5,
+      "return_60d_pct": 6.53,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "EQIX",
+      "adjusted_close": 988.7150268554688,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -10.53,
+      "return_20d_pct": -7.37,
+      "return_60d_pct": -3.15,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "AMZN",
+      "adjusted_close": 254.88999938964844,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -10.26,
+      "return_20d_pct": -4.69,
+      "return_60d_pct": 1.47,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "HON",
+      "adjusted_close": 230.74000549316406,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -10.26,
+      "return_20d_pct": 3.59,
+      "return_60d_pct": 12.1,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "AMCR",
+      "adjusted_close": 43.36000061035156,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -10.22,
+      "return_20d_pct": 0.48,
+      "return_60d_pct": 3.85,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "MCO",
+      "adjusted_close": 480.2300109863281,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -10.21,
+      "return_20d_pct": -4.99,
+      "return_60d_pct": 4.2,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "PHM",
+      "adjusted_close": 127.33999633789062,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -10.1,
+      "return_20d_pct": 0.35,
+      "return_60d_pct": 7.15,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "INCY",
+      "adjusted_close": 116.90750122070312,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -10.02,
+      "return_20d_pct": -3.94,
+      "return_60d_pct": -8.39,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "URI",
+      "adjusted_close": 1076.8974609375,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -10.0,
+      "return_20d_pct": -5.46,
+      "return_60d_pct": 7.61,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "BLK",
+      "adjusted_close": 1099.179931640625,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -9.91,
+      "return_20d_pct": -9.19,
+      "return_60d_pct": 4.82,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "MRK",
+      "adjusted_close": 140.25999450683594,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -9.82,
+      "return_20d_pct": -4.55,
+      "return_60d_pct": -4.68,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "INVH",
+      "adjusted_close": 27.30500030517578,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -9.73,
+      "return_20d_pct": 2.46,
+      "return_60d_pct": 1.7,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "FE",
+      "adjusted_close": 45.47999954223633,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -9.71,
+      "return_20d_pct": -2.19,
+      "return_60d_pct": 0.44,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "SPGI",
+      "adjusted_close": 462.5799865722656,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -9.7,
+      "return_20d_pct": -1.05,
+      "return_60d_pct": 14.71,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "DE",
+      "adjusted_close": 639.22998046875,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -9.69,
+      "return_20d_pct": -5.83,
+      "return_60d_pct": -6.55,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "CMS",
+      "adjusted_close": 70.5199966430664,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -9.65,
+      "return_20d_pct": 1.88,
+      "return_60d_pct": 7.39,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "DG",
+      "adjusted_close": 139.22500610351562,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -9.56,
+      "return_20d_pct": 3.43,
+      "return_60d_pct": 11.98,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "HUM",
+      "adjusted_close": 417.2149963378906,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -9.55,
+      "return_20d_pct": -5.96,
+      "return_60d_pct": 8.73,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "AEP",
+      "adjusted_close": 123.58499908447266,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -9.53,
+      "return_20d_pct": -4.13,
+      "return_60d_pct": 2.39,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "EMR",
+      "adjusted_close": 154.02499389648438,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -9.5,
+      "return_20d_pct": -7.4,
+      "return_60d_pct": 4.87,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "DOC",
+      "adjusted_close": 20.239999771118164,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -9.48,
+      "return_20d_pct": 1.11,
+      "return_60d_pct": -0.23,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "ORLY",
+      "adjusted_close": 91.7750015258789,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -9.47,
+      "return_20d_pct": 0.23,
+      "return_60d_pct": 8.11,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "CCL",
+      "adjusted_close": 30.135000228881836,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -9.46,
+      "return_20d_pct": 2.71,
+      "return_60d_pct": 36.62,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "BMY",
+      "adjusted_close": 61.13999938964844,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -9.28,
+      "return_20d_pct": -1.89,
+      "return_60d_pct": -1.7,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "GE",
+      "adjusted_close": 345.47869873046875,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -9.24,
+      "return_20d_pct": 4.42,
+      "return_60d_pct": 10.38,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "NUE",
+      "adjusted_close": 252.0449981689453,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -9.22,
+      "return_20d_pct": -3.34,
+      "return_60d_pct": -4.71,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "EXC",
+      "adjusted_close": 44.404998779296875,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -9.2,
+      "return_20d_pct": -1.79,
+      "return_60d_pct": 5.09,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "KR",
+      "adjusted_close": 67.55000305175781,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -9.06,
+      "return_20d_pct": -2.7,
+      "return_60d_pct": 11.81,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "CDW",
+      "adjusted_close": 167.6300048828125,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -8.98,
+      "return_20d_pct": -2.58,
+      "return_60d_pct": 12.82,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "BRO",
+      "adjusted_close": 74.22000122070312,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -8.94,
+      "return_20d_pct": 5.2,
+      "return_60d_pct": 14.26,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "FDS",
+      "adjusted_close": 312.0,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -8.91,
+      "return_20d_pct": -5.6,
+      "return_60d_pct": 12.29,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "CSCO",
+      "adjusted_close": 117.55000305175781,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -8.89,
+      "return_20d_pct": 15.23,
+      "return_60d_pct": 7.04,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "EG",
+      "adjusted_close": 395.4200134277344,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -8.87,
+      "return_20d_pct": -5.92,
+      "return_60d_pct": 4.53,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "OKE",
+      "adjusted_close": 87.91500091552734,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -8.84,
+      "return_20d_pct": -1.06,
+      "return_60d_pct": -4.64,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "UDR",
+      "adjusted_close": 36.880001068115234,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -8.79,
+      "return_20d_pct": 2.48,
+      "return_60d_pct": 8.7,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "SOLV",
+      "adjusted_close": 84.38999938964844,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -8.71,
+      "return_20d_pct": -4.98,
+      "return_60d_pct": -3.59,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "ULTA",
+      "adjusted_close": 645.5,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -8.68,
+      "return_20d_pct": -0.84,
+      "return_60d_pct": 18.72,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "BAX",
+      "adjusted_close": 25.889999389648438,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -8.61,
+      "return_20d_pct": 0.62,
+      "return_60d_pct": 12.51,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "O",
+      "adjusted_close": 59.314998626708984,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -8.59,
+      "return_20d_pct": 0.55,
+      "return_60d_pct": 4.97,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "GM",
+      "adjusted_close": 84.3949966430664,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -8.49,
+      "return_20d_pct": -1.93,
+      "return_60d_pct": -2.35,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "UL",
+      "adjusted_close": 66.01000213623047,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -8.49,
+      "return_20d_pct": 0.77,
+      "return_60d_pct": 6.94,
+      "groups": [
+        "international_selected"
+      ]
+    },
+    {
+      "ticker": "PNW",
+      "adjusted_close": 98.76000213623047,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -8.48,
+      "return_20d_pct": -7.73,
+      "return_60d_pct": 4.22,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "REG",
+      "adjusted_close": 74.94999694824219,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -8.43,
+      "return_20d_pct": -1.04,
+      "return_60d_pct": 2.5,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "CNP",
+      "adjusted_close": 40.7599983215332,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -8.41,
+      "return_20d_pct": 0.14,
+      "return_60d_pct": 6.35,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "JNJ",
+      "adjusted_close": 260.5450134277344,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -8.37,
+      "return_20d_pct": -7.65,
+      "return_60d_pct": -3.1,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "APD",
+      "adjusted_close": 296.6300048828125,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -8.34,
+      "return_20d_pct": -6.19,
+      "return_60d_pct": 4.35,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "ESS",
+      "adjusted_close": 270.9700012207031,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -8.3,
+      "return_20d_pct": -0.31,
+      "return_60d_pct": 1.02,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "SN",
+      "adjusted_close": 242.6699981689453,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -8.16,
+      "return_20d_pct": 10.23,
+      "return_60d_pct": 46.05,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "ACGL",
+      "adjusted_close": 101.88999938964844,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -8.12,
+      "return_20d_pct": -6.73,
+      "return_60d_pct": 5.37,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "KMI",
+      "adjusted_close": 31.35700035095215,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -8.12,
+      "return_20d_pct": -2.04,
+      "return_60d_pct": 1.04,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "HD",
+      "adjusted_close": 349.67999267578125,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -8.04,
+      "return_20d_pct": 1.07,
+      "return_60d_pct": 16.35,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "NSC",
+      "adjusted_close": 323.2699890136719,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -8.04,
+      "return_20d_pct": -2.99,
+      "return_60d_pct": 1.77,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "DAL",
+      "adjusted_close": 85.7750015258789,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -7.93,
+      "return_20d_pct": -0.9,
+      "return_60d_pct": 8.29,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "D",
+      "adjusted_close": 64.86499786376953,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -7.72,
+      "return_20d_pct": -2.99,
+      "return_60d_pct": 1.87,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "IQV",
+      "adjusted_close": 257.875,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -7.69,
+      "return_20d_pct": -4.88,
+      "return_60d_pct": -4.29,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "RTX",
+      "adjusted_close": 207.38499450683594,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -7.68,
+      "return_20d_pct": 4.95,
+      "return_60d_pct": 7.56,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "CSX",
+      "adjusted_close": 48.91999816894531,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -7.59,
+      "return_20d_pct": -6.39,
+      "return_60d_pct": 2.41,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "LMT",
+      "adjusted_close": 613.9199829101562,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -7.57,
+      "return_20d_pct": 2.23,
+      "return_60d_pct": 14.77,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "DHR",
+      "adjusted_close": 222.4499969482422,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -7.55,
+      "return_20d_pct": -4.18,
+      "return_60d_pct": 4.87,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "AEE",
+      "adjusted_close": 108.16999816894531,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -7.32,
+      "return_20d_pct": -4.08,
+      "return_60d_pct": 4.8,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "AFL",
+      "adjusted_close": 118.9000015258789,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -7.32,
+      "return_20d_pct": -5.56,
+      "return_60d_pct": 2.46,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "PFE",
+      "adjusted_close": 28.1299991607666,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -7.31,
+      "return_20d_pct": -2.43,
+      "return_60d_pct": 3.26,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "FTNT",
+      "adjusted_close": 180.69500732421875,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -7.22,
+      "return_20d_pct": 39.49,
+      "return_60d_pct": 4.7,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "UPS",
+      "adjusted_close": 110.62000274658203,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -7.14,
+      "return_20d_pct": 1.7,
+      "return_60d_pct": 12.07,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "TMO",
+      "adjusted_close": 671.4000244140625,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -6.96,
+      "return_20d_pct": -4.01,
+      "return_60d_pct": 1.99,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "LNT",
+      "adjusted_close": 71.51000213623047,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -6.95,
+      "return_20d_pct": -2.11,
+      "return_60d_pct": 8.13,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "WAB",
+      "adjusted_close": 284.1700134277344,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -6.88,
+      "return_20d_pct": -5.34,
+      "return_60d_pct": 2.03,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "VTRS",
+      "adjusted_close": 19.5049991607666,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -6.81,
+      "return_20d_pct": -5.06,
+      "return_60d_pct": 14.56,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "AIZ",
+      "adjusted_close": 305.07000732421875,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -6.76,
+      "return_20d_pct": -4.7,
+      "return_60d_pct": 7.82,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "CINF",
+      "adjusted_close": 180.1999969482422,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -6.69,
+      "return_20d_pct": -5.31,
+      "return_60d_pct": 6.67,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "TRGP",
+      "adjusted_close": 294.0450134277344,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -6.65,
+      "return_20d_pct": -0.76,
+      "return_60d_pct": 3.56,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "WMT",
+      "adjusted_close": 124.9800033569336,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -6.65,
+      "return_20d_pct": -0.96,
+      "return_60d_pct": 17.03,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "J",
+      "adjusted_close": 149.2949981689453,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -6.61,
+      "return_20d_pct": -5.7,
+      "return_60d_pct": 3.81,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "UNP",
+      "adjusted_close": 287.69000244140625,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -6.51,
+      "return_20d_pct": -4.98,
+      "return_60d_pct": 2.33,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "XEL",
+      "adjusted_close": 77.07499694824219,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -6.47,
+      "return_20d_pct": -5.43,
+      "return_60d_pct": 4.68,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "CLX",
+      "adjusted_close": 114.48999786376953,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -6.42,
+      "return_20d_pct": 5.81,
+      "return_60d_pct": 36.65,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "ITW",
+      "adjusted_close": 276.79998779296875,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -6.3,
+      "return_20d_pct": -3.47,
+      "return_60d_pct": 4.14,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "EL",
+      "adjusted_close": 110.61000061035156,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -6.27,
+      "return_20d_pct": 0.4,
+      "return_60d_pct": 18.22,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "BBY",
+      "adjusted_close": 99.69499969482422,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -6.2,
+      "return_20d_pct": -3.59,
+      "return_60d_pct": 5.43,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "LIN",
+      "adjusted_close": 510.1449890136719,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -6.08,
+      "return_20d_pct": -2.06,
+      "return_60d_pct": 11.61,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "TGT",
+      "adjusted_close": 167.8300018310547,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -6.08,
+      "return_20d_pct": 4.31,
+      "return_60d_pct": 5.74,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "CCI",
+      "adjusted_close": 86.58999633789062,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -6.05,
+      "return_20d_pct": -3.46,
+      "return_60d_pct": 17.43,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "ES",
+      "adjusted_close": 70.05000305175781,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -5.99,
+      "return_20d_pct": -1.55,
+      "return_60d_pct": 2.73,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "IEX",
+      "adjusted_close": 225.68499755859375,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -5.95,
+      "return_20d_pct": -5.19,
+      "return_60d_pct": 2.03,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "PKG",
+      "adjusted_close": 243.78500366210938,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -5.94,
+      "return_20d_pct": -2.71,
+      "return_60d_pct": 3.49,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "FOXA",
+      "adjusted_close": 70.94000244140625,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -5.92,
+      "return_20d_pct": 7.96,
+      "return_60d_pct": 9.17,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "BF-B",
+      "adjusted_close": 28.93000030517578,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -5.83,
+      "return_20d_pct": -2.94,
+      "return_60d_pct": 10.02,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "ALL",
+      "adjusted_close": 257.0400085449219,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -5.81,
+      "return_20d_pct": -3.23,
+      "return_60d_pct": 2.32,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "FERG",
+      "adjusted_close": 249.38999938964844,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -5.8,
+      "return_20d_pct": -1.8,
+      "return_60d_pct": 16.82,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "TDY",
+      "adjusted_close": 651.3300170898438,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -5.78,
+      "return_20d_pct": 0.58,
+      "return_60d_pct": 8.2,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "VRTX",
+      "adjusted_close": 531.5798950195312,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -5.77,
+      "return_20d_pct": -2.03,
+      "return_60d_pct": 2.95,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "FAST",
+      "adjusted_close": 52.380001068115234,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -5.71,
+      "return_20d_pct": -5.71,
+      "return_60d_pct": 7.05,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "FTV",
+      "adjusted_close": 64.52999877929688,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -5.7,
+      "return_20d_pct": -4.79,
+      "return_60d_pct": 17.3,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "TRV",
+      "adjusted_close": 385.5799865722656,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -5.49,
+      "return_20d_pct": -4.07,
+      "return_60d_pct": 1.92,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "EVRG",
+      "adjusted_close": 83.45999908447266,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -5.44,
+      "return_20d_pct": -4.65,
+      "return_60d_pct": 4.11,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "WRB",
+      "adjusted_close": 75.05000305175781,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -5.41,
+      "return_20d_pct": -2.72,
+      "return_60d_pct": 7.21,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "KHC",
+      "adjusted_close": 25.315000534057617,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -5.39,
+      "return_20d_pct": 5.06,
+      "return_60d_pct": 4.0,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "TSN",
+      "adjusted_close": 63.400001525878906,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -5.35,
+      "return_20d_pct": 7.88,
+      "return_60d_pct": 22.33,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "FOX",
+      "adjusted_close": 63.54999923706055,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -5.24,
+      "return_20d_pct": 8.24,
+      "return_60d_pct": 8.76,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "AAPL",
+      "adjusted_close": 339.82000732421875,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -5.22,
+      "return_20d_pct": -4.24,
+      "return_60d_pct": 0.91,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "WAT",
+      "adjusted_close": 461.6099853515625,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -5.1,
+      "return_20d_pct": -0.13,
+      "return_60d_pct": 7.42,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "CB",
+      "adjusted_close": 361.94000244140625,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -5.07,
+      "return_20d_pct": -2.64,
+      "return_60d_pct": 5.86,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "PGR",
+      "adjusted_close": 227.14999389648438,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -5.01,
+      "return_20d_pct": -3.54,
+      "return_60d_pct": 5.07,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "BRK-B",
+      "adjusted_close": 563.6699829101562,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -4.94,
+      "return_20d_pct": -4.44,
+      "return_60d_pct": 10.7,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "CAH",
+      "adjusted_close": 269.8699951171875,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -4.93,
+      "return_20d_pct": -2.97,
+      "return_60d_pct": 19.51,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "HSIC",
+      "adjusted_close": 86.37999725341797,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -4.93,
+      "return_20d_pct": 0.28,
+      "return_60d_pct": 1.58,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "VRSK",
+      "adjusted_close": 212.22000122070312,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -4.87,
+      "return_20d_pct": 2.86,
+      "return_60d_pct": 20.25,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "GD",
+      "adjusted_close": 375.05499267578125,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -4.82,
+      "return_20d_pct": 3.3,
+      "return_60d_pct": 5.88,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "GILD",
+      "adjusted_close": 169.71499633789062,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -4.81,
+      "return_20d_pct": 1.05,
+      "return_60d_pct": 12.48,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "KMB",
+      "adjusted_close": 106.66000366210938,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -4.81,
+      "return_20d_pct": 0.68,
+      "return_60d_pct": 9.91,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "SBUX",
+      "adjusted_close": 104.73500061035156,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -4.8,
+      "return_20d_pct": -1.78,
+      "return_60d_pct": 8.98,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "MTD",
+      "adjusted_close": 1678.070068359375,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -4.78,
+      "return_20d_pct": -3.05,
+      "return_60d_pct": 18.97,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "TKO",
+      "adjusted_close": 211.64999389648438,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -4.78,
+      "return_20d_pct": 9.05,
+      "return_60d_pct": 11.81,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "AVY",
+      "adjusted_close": 183.88999938964844,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -4.75,
+      "return_20d_pct": -1.11,
+      "return_60d_pct": 8.06,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "STE",
+      "adjusted_close": 253.03500366210938,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -4.75,
+      "return_20d_pct": 0.1,
+      "return_60d_pct": 21.95,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "VZ",
+      "adjusted_close": 48.275001525878906,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -4.72,
+      "return_20d_pct": 3.71,
+      "return_60d_pct": 1.44,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "PPG",
+      "adjusted_close": 122.5250015258789,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -4.57,
+      "return_20d_pct": 0.14,
+      "return_60d_pct": 16.88,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "ERIE",
+      "adjusted_close": 272.6700134277344,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -4.54,
+      "return_20d_pct": 0.99,
+      "return_60d_pct": 12.31,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "A",
+      "adjusted_close": 176.6649932861328,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -4.48,
+      "return_20d_pct": 2.11,
+      "return_60d_pct": 13.17,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "MSCI",
+      "adjusted_close": 642.7349853515625,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -4.38,
+      "return_20d_pct": -1.04,
+      "return_60d_pct": 17.34,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "COST",
+      "adjusted_close": 1056.905029296875,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -4.36,
+      "return_20d_pct": -0.51,
+      "return_60d_pct": 21.73,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "GWW",
+      "adjusted_close": 1437.5350341796875,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -4.33,
+      "return_20d_pct": -4.33,
+      "return_60d_pct": 14.05,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "ROP",
+      "adjusted_close": 471.3900146484375,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -4.3,
+      "return_20d_pct": -1.36,
+      "return_60d_pct": 26.1,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "BDX",
+      "adjusted_close": 210.71499633789062,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -4.28,
+      "return_20d_pct": -1.82,
+      "return_60d_pct": 16.76,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "NDSN",
+      "adjusted_close": 324.17999267578125,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -4.26,
+      "return_20d_pct": -0.74,
+      "return_60d_pct": 3.99,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "RL",
+      "adjusted_close": 394.55499267578125,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -4.25,
+      "return_20d_pct": 0.96,
+      "return_60d_pct": 18.79,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "CPAY",
+      "adjusted_close": 446.06500244140625,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -4.2,
+      "return_20d_pct": -2.18,
+      "return_60d_pct": 10.34,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "KO",
+      "adjusted_close": 94.77999877929688,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -4.2,
+      "return_20d_pct": -2.19,
+      "return_60d_pct": 8.23,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "VMRK",
+      "adjusted_close": 66.44390106201172,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -4.16,
+      "return_20d_pct": 3.93,
+      "return_60d_pct": 6.7,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "LLY",
+      "adjusted_close": 1386.489990234375,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -3.95,
+      "return_20d_pct": -2.74,
+      "return_60d_pct": 20.46,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "MAS",
+      "adjusted_close": 84.5199966430664,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -3.88,
+      "return_20d_pct": 0.05,
+      "return_60d_pct": 24.35,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "AJG",
+      "adjusted_close": 280.6300048828125,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -3.83,
+      "return_20d_pct": 1.45,
+      "return_60d_pct": 16.53,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "CBOE",
+      "adjusted_close": 373.8599853515625,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -3.83,
+      "return_20d_pct": 1.6,
+      "return_60d_pct": 40.54,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "DD",
+      "adjusted_close": 154.6199951171875,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -3.8,
+      "return_20d_pct": 0.33,
+      "return_60d_pct": 20.83,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "SHW",
+      "adjusted_close": 355.30499267578125,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -3.74,
+      "return_20d_pct": 1.34,
+      "return_60d_pct": 10.96,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "DRI",
+      "adjusted_close": 235.67999267578125,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -3.72,
+      "return_20d_pct": 3.41,
+      "return_60d_pct": 14.93,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "EXPD",
+      "adjusted_close": 200.39999389648438,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -3.63,
+      "return_20d_pct": 2.84,
+      "return_60d_pct": 6.42,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "VRSN",
+      "adjusted_close": 325.3500061035156,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -3.58,
+      "return_20d_pct": 4.39,
+      "return_60d_pct": 8.0,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "MSI",
+      "adjusted_close": 546.8099975585938,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -3.56,
+      "return_20d_pct": 3.09,
+      "return_60d_pct": 18.95,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "PANW",
+      "adjusted_close": 454.4049987792969,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -3.55,
+      "return_20d_pct": 40.83,
+      "return_60d_pct": 21.16,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "RSG",
+      "adjusted_close": 246.49000549316406,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -3.55,
+      "return_20d_pct": -2.57,
+      "return_60d_pct": 12.95,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "DLTR",
+      "adjusted_close": 149.19000244140625,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -3.53,
+      "return_20d_pct": 5.61,
+      "return_60d_pct": 30.41,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "ALLE",
+      "adjusted_close": 186.0,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -3.5,
+      "return_20d_pct": -2.14,
+      "return_60d_pct": 21.07,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "VLTO",
+      "adjusted_close": 116.22000122070312,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -3.42,
+      "return_20d_pct": -1.08,
+      "return_60d_pct": 22.18,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "BALL",
+      "adjusted_close": 65.55000305175781,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -3.41,
+      "return_20d_pct": 1.29,
+      "return_60d_pct": 8.23,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "MO",
+      "adjusted_close": 76.62999725341797,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -3.34,
+      "return_20d_pct": -1.66,
+      "return_60d_pct": 9.94,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "MRSH",
+      "adjusted_close": 210.97000122070312,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -3.24,
+      "return_20d_pct": 2.57,
+      "return_60d_pct": 21.55,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "OMC",
+      "adjusted_close": 92.04000091552734,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -3.03,
+      "return_20d_pct": 5.99,
+      "return_60d_pct": 18.3,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "PSA",
+      "adjusted_close": 332.3599853515625,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -3.03,
+      "return_20d_pct": -0.29,
+      "return_60d_pct": 10.51,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "SO",
+      "adjusted_close": 93.83999633789062,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -2.96,
+      "return_20d_pct": 2.31,
+      "return_60d_pct": 9.05,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "HAS",
+      "adjusted_close": 119.6500015258789,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -2.95,
+      "return_20d_pct": -0.92,
+      "return_60d_pct": 35.6,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "HST",
+      "adjusted_close": 25.344999313354492,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -2.93,
+      "return_20d_pct": -0.69,
+      "return_60d_pct": 16.77,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "MDLZ",
+      "adjusted_close": 65.83000183105469,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -2.92,
+      "return_20d_pct": -1.1,
+      "return_60d_pct": 7.05,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "WTW",
+      "adjusted_close": 349.6549987792969,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -2.89,
+      "return_20d_pct": 6.35,
+      "return_60d_pct": 12.81,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "ADP",
+      "adjusted_close": 312.6300048828125,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -2.88,
+      "return_20d_pct": 1.53,
+      "return_60d_pct": 14.84,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "NDAQ",
+      "adjusted_close": 112.69000244140625,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -2.87,
+      "return_20d_pct": 4.01,
+      "return_60d_pct": 23.76,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "ECL",
+      "adjusted_close": 306.1600036621094,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -2.81,
+      "return_20d_pct": 0.57,
+      "return_60d_pct": 12.69,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "ED",
+      "adjusted_close": 118.29239654541016,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -2.79,
+      "return_20d_pct": -0.14,
+      "return_60d_pct": 11.3,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "ZBH",
+      "adjusted_close": 107.4749984741211,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -2.68,
+      "return_20d_pct": 2.79,
+      "return_60d_pct": 14.33,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "MCK",
+      "adjusted_close": 1076.114990234375,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -2.53,
+      "return_20d_pct": 0.0,
+      "return_60d_pct": 22.45,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "COR",
+      "adjusted_close": 361.0299987792969,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -2.52,
+      "return_20d_pct": 3.53,
+      "return_60d_pct": 16.9,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "CTAS",
+      "adjusted_close": 222.83999633789062,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -2.51,
+      "return_20d_pct": -1.83,
+      "return_60d_pct": 12.83,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "AMT",
+      "adjusted_close": 190.00999450683594,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -2.49,
+      "return_20d_pct": 0.12,
+      "return_60d_pct": 9.39,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "HLT",
+      "adjusted_close": 370.239990234375,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -2.47,
+      "return_20d_pct": -0.63,
+      "return_60d_pct": 22.43,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "CL",
+      "adjusted_close": 98.52999877929688,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -2.44,
+      "return_20d_pct": 0.64,
+      "return_60d_pct": 12.95,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "DUK",
+      "adjusted_close": 128.9499969482422,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -2.44,
+      "return_20d_pct": 1.13,
+      "return_60d_pct": 9.71,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "MMM",
+      "adjusted_close": 188.68499755859375,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -2.31,
+      "return_20d_pct": 1.74,
+      "return_60d_pct": 15.04,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "SJM",
+      "adjusted_close": 133.00999450683594,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -2.31,
+      "return_20d_pct": 1.85,
+      "return_60d_pct": 8.4,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "RCL",
+      "adjusted_close": 334.70001220703125,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -2.24,
+      "return_20d_pct": 3.95,
+      "return_60d_pct": 34.02,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "CME",
+      "adjusted_close": 316.5491943359375,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -2.19,
+      "return_20d_pct": 0.33,
+      "return_60d_pct": 16.74,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "ABBV",
+      "adjusted_close": 294.010009765625,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -2.09,
+      "return_20d_pct": -0.15,
+      "return_60d_pct": 12.04,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "KIM",
+      "adjusted_close": 25.270000457763672,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -1.99,
+      "return_20d_pct": 0.36,
+      "return_60d_pct": 13.21,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "EXR",
+      "adjusted_close": 158.59500122070312,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -1.97,
+      "return_20d_pct": 0.25,
+      "return_60d_pct": 14.07,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "GEN",
+      "adjusted_close": 32.19499969482422,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -1.87,
+      "return_20d_pct": 8.88,
+      "return_60d_pct": 7.01,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "AMGN",
+      "adjusted_close": 476.3500061035156,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -1.85,
+      "return_20d_pct": 2.58,
+      "return_60d_pct": 26.15,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "ICE",
+      "adjusted_close": 180.68499755859375,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -1.85,
+      "return_20d_pct": 1.59,
+      "return_60d_pct": 17.86,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "WM",
+      "adjusted_close": 241.94500732421875,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -1.78,
+      "return_20d_pct": -0.5,
+      "return_60d_pct": 13.86,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "MA",
+      "adjusted_close": 665.4099731445312,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -1.77,
+      "return_20d_pct": 1.96,
+      "return_60d_pct": 17.8,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "LH",
+      "adjusted_close": 379.9700012207031,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -1.66,
+      "return_20d_pct": 2.25,
+      "return_60d_pct": 17.96,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "EW",
+      "adjusted_close": 106.12999725341797,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -1.62,
+      "return_20d_pct": 0.31,
+      "return_60d_pct": 20.26,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "SPG",
+      "adjusted_close": 229.21499633789062,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -1.6,
+      "return_20d_pct": -0.9,
+      "return_60d_pct": 13.23,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "CHD",
+      "adjusted_close": 112.91999816894531,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -1.59,
+      "return_20d_pct": 1.34,
+      "return_60d_pct": 19.13,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "V",
+      "adjusted_close": 432.760009765625,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -1.58,
+      "return_20d_pct": 2.96,
+      "return_60d_pct": 17.2,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "MAR",
+      "adjusted_close": 425.30999755859375,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -1.57,
+      "return_20d_pct": 0.33,
+      "return_60d_pct": 27.56,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "DGX",
+      "adjusted_close": 267.54998779296875,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -1.5,
+      "return_20d_pct": 3.04,
+      "return_60d_pct": 8.52,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "WEC",
+      "adjusted_close": 117.625,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -1.43,
+      "return_20d_pct": 0.94,
+      "return_60d_pct": 13.23,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "IDXX",
+      "adjusted_close": 715.0700073242188,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -1.34,
+      "return_20d_pct": 2.44,
+      "return_60d_pct": 41.18,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "PG",
+      "adjusted_close": 175.0800018310547,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -1.13,
+      "return_20d_pct": 4.2,
+      "return_60d_pct": 19.44,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "REGN",
+      "adjusted_close": 1052.7349853515625,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -0.73,
+      "return_20d_pct": 10.79,
+      "return_60d_pct": 33.49,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "BIIB",
+      "adjusted_close": 306.2449951171875,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -0.65,
+      "return_20d_pct": 22.26,
+      "return_60d_pct": 39.81,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "ABNB",
+      "adjusted_close": 189.41000366210938,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -0.57,
+      "return_20d_pct": 4.57,
+      "return_60d_pct": 14.15,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "WELL",
+      "adjusted_close": 253.16000366210938,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -0.52,
+      "return_20d_pct": 3.36,
+      "return_60d_pct": 9.37,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "PTC",
+      "adjusted_close": 196.52999877929688,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -0.19,
+      "return_20d_pct": 0.14,
+      "return_60d_pct": 46.18,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "AWK",
+      "adjusted_close": 159.2899932861328,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": 0.0,
+      "return_20d_pct": 7.93,
+      "return_60d_pct": 15.92,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "CMG",
+      "adjusted_close": 40.8849983215332,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": 0.0,
+      "return_20d_pct": 16.25,
+      "return_60d_pct": 22.01,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "DIS",
+      "adjusted_close": 133.38999938964844,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": 0.0,
+      "return_20d_pct": 12.82,
+      "return_60d_pct": 26.62,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "LYV",
+      "adjusted_close": 195.67999267578125,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": 0.0,
+      "return_20d_pct": 8.63,
+      "return_60d_pct": 16.24,
+      "groups": [
+        "sp500"
+      ]
+    },
+    {
+      "ticker": "YUM",
+      "adjusted_close": 170.5850067138672,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": 0.0,
+      "return_20d_pct": 7.54,
+      "return_60d_pct": 26.23,
+      "groups": [
+        "sp500"
+      ]
+    }
+  ],
+  "research_candidates": [
+    {
+      "ticker": "SNDK",
+      "adjusted_close": 85.24009704589844,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -70.8,
+      "return_20d_pct": -27.26,
+      "return_60d_pct": -57.76,
+      "groups": [
+        "sp500"
+      ],
+      "forwardPE": 2.4023724,
+      "trailingPE": 5.523979,
+      "earningsGrowth": 69.096,
+      "revenueGrowth": 3.779,
+      "profitMargins": 0.67039,
+      "freeCashflow": 11241124864.0,
+      "totalDebt": 201000000.0,
+      "totalCash": 5206000128.0,
+      "marketCap": 97024270336.0,
+      "returnOnEquity": 1.41174,
+      "sector": "Technology",
+      "fundamentals_status": "ok",
+      "fundamentals_retrieved_at": "2026-12-11T16:06:58.530129+00:00",
+      "fundamentals_as_of": null
+    },
+    {
+      "ticker": "FICO",
+      "adjusted_close": 622.5250244140625,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -66.26,
+      "return_20d_pct": -13.22,
+      "return_60d_pct": -35.58,
+      "groups": [
+        "sp500"
+      ],
+      "forwardPE": 12.218819,
+      "trailingPE": 17.140007,
+      "earningsGrowth": 0.265,
+      "revenueGrowth": 0.274,
+      "profitMargins": 0.32939,
+      "freeCashflow": 843796608.0,
+      "totalDebt": 5290003968.0,
+      "totalCash": 217599008.0,
+      "marketCap": 13310162944.0,
+      "returnOnEquity": null,
+      "sector": "Technology",
+      "fundamentals_status": "ok",
+      "fundamentals_retrieved_at": "2026-12-11T16:06:59.037884+00:00",
+      "fundamentals_as_of": null
+    },
+    {
+      "ticker": "FIS",
+      "adjusted_close": 22.940000534057617,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -64.95,
+      "return_20d_pct": -19.11,
+      "return_60d_pct": -37.03,
+      "groups": [
+        "sp500"
+      ],
+      "forwardPE": 4.258086,
+      "trailingPE": 3.4315653,
+      "earningsGrowth": 0.38,
+      "revenueGrowth": 0.271,
+      "profitMargins": 0.26774,
+      "freeCashflow": 2316499968.0,
+      "totalDebt": 20846000128.0,
+      "totalCash": 740000000.0,
+      "marketCap": 11833739264.0,
+      "returnOnEquity": 0.23042,
+      "sector": "Technology",
+      "fundamentals_status": "ok",
+      "fundamentals_retrieved_at": "2026-12-11T16:06:59.573539+00:00",
+      "fundamentals_as_of": null
+    },
+    {
+      "ticker": "RDDT",
+      "adjusted_close": 94.8499984741211,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -63.37,
+      "return_20d_pct": -4.72,
+      "return_60d_pct": -37.94,
+      "groups": [
+        "sp500"
+      ],
+      "forwardPE": 10.418322,
+      "trailingPE": 19.349142,
+      "earningsGrowth": 0.749,
+      "revenueGrowth": 0.53,
+      "profitMargins": 0.32105,
+      "freeCashflow": 811615232.0,
+      "totalDebt": 31409000.0,
+      "totalCash": 3033432064.0,
+      "marketCap": 18307371008.0,
+      "returnOnEquity": 0.32029998,
+      "sector": "Communication Services",
+      "fundamentals_status": "ok",
+      "fundamentals_retrieved_at": "2026-12-11T16:07:00.088062+00:00",
+      "fundamentals_as_of": null
+    },
+    {
+      "ticker": "ALB",
+      "adjusted_close": 78.83999633789062,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -63.22,
+      "return_20d_pct": -16.88,
+      "return_60d_pct": -31.47,
+      "groups": [
+        "sp500"
+      ],
+      "forwardPE": 11.200927,
+      "trailingPE": 19.012049,
+      "earningsGrowth": null,
+      "revenueGrowth": 0.188,
+      "profitMargins": 0.11078,
+      "freeCashflow": 1250136064.0,
+      "totalDebt": 1998168064.0,
+      "totalCash": 1845998976.0,
+      "marketCap": 9310977024.0,
+      "returnOnEquity": 0.07047,
+      "sector": "Basic Materials",
+      "fundamentals_status": "ok",
+      "fundamentals_retrieved_at": "2026-12-11T16:07:00.597784+00:00",
+      "fundamentals_as_of": null
+    },
+    {
+      "ticker": "COIN",
+      "adjusted_close": 99.2300033569336,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -63.11,
+      "return_20d_pct": -24.06,
+      "return_60d_pct": -42.96,
+      "groups": [
+        "sp500"
+      ],
+      "forwardPE": 39.80165,
+      "trailingPE": null,
+      "earningsGrowth": 0.674,
+      "revenueGrowth": -0.342,
+      "profitMargins": -0.12894,
+      "freeCashflow": 3681990144.0,
+      "totalDebt": 6885685760.0,
+      "totalCash": 8820883456.0,
+      "marketCap": 26245996544.0,
+      "returnOnEquity": -0.046830002,
+      "sector": "Financial Services",
+      "fundamentals_status": "ok",
+      "fundamentals_retrieved_at": "2026-12-11T16:07:01.206270+00:00",
+      "fundamentals_as_of": null
+    },
+    {
+      "ticker": "INTC",
+      "adjusted_close": 54.224998474121094,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -61.53,
+      "return_20d_pct": -11.4,
+      "return_60d_pct": -50.16,
+      "groups": [
+        "sp500"
+      ],
+      "forwardPE": 30.25344,
+      "trailingPE": null,
+      "earningsGrowth": -0.327,
+      "revenueGrowth": 0.209,
+      "profitMargins": -0.20089,
+      "freeCashflow": 806499968.0,
+      "totalDebt": 50133999616.0,
+      "totalCash": 54004998144.0,
+      "marketCap": 288042156032.0,
+      "returnOnEquity": -0.0962,
+      "sector": "Technology",
+      "fundamentals_status": "ok",
+      "fundamentals_retrieved_at": "2026-12-11T16:07:01.743445+00:00",
+      "fundamentals_as_of": null
+    },
+    {
+      "ticker": "CIEN",
+      "adjusted_close": 241.41000366210938,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -61.5,
+      "return_20d_pct": -17.88,
+      "return_60d_pct": -29.87,
+      "groups": [
+        "sp500"
+      ],
+      "forwardPE": 20.348854,
+      "trailingPE": 55.365826,
+      "earningsGrowth": 4.229,
+      "revenueGrowth": 0.37,
+      "profitMargins": 0.10869,
+      "freeCashflow": 633368384.0,
+      "totalDebt": 3285876992.0,
+      "totalCash": 2630000896.0,
+      "marketCap": 34231869440.0,
+      "returnOnEquity": 0.22396,
+      "sector": "Technology",
+      "fundamentals_status": "ok",
+      "fundamentals_retrieved_at": "2026-12-11T16:07:02.289647+00:00",
+      "fundamentals_as_of": null
+    },
+    {
+      "ticker": "GLW",
+      "adjusted_close": 100.7300033569336,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -60.44,
+      "return_20d_pct": -15.51,
+      "return_60d_pct": -31.69,
+      "groups": [
+        "sp500"
+      ],
+      "forwardPE": 22.14509,
+      "trailingPE": 40.799595,
+      "earningsGrowth": 0.56,
+      "revenueGrowth": 0.184,
+      "profitMargins": 0.12134,
+      "freeCashflow": 870124992.0,
+      "totalDebt": 9171000320.0,
+      "totalCash": 2536999936.0,
+      "marketCap": 86807699456.0,
+      "returnOnEquity": 0.17875,
+      "sector": "Technology",
+      "fundamentals_status": "ok",
+      "fundamentals_retrieved_at": "2026-12-11T16:07:02.847962+00:00",
+      "fundamentals_as_of": null
+    },
+    {
+      "ticker": "ORCL",
+      "adjusted_close": 97.81999969482422,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -60.3,
+      "return_20d_pct": -23.04,
+      "return_60d_pct": -34.8,
+      "groups": [
+        "sp500"
+      ],
+      "forwardPE": 8.856956,
+      "trailingPE": 15.326018,
+      "earningsGrowth": 0.545,
+      "revenueGrowth": 0.296,
+      "profitMargins": 0.2636,
+      "freeCashflow": -45853626368.0,
+      "totalDebt": 169142992896.0,
+      "totalCash": 37077000192.0,
+      "marketCap": 304849485824.0,
+      "returnOnEquity": 0.41192,
+      "sector": "Technology",
+      "fundamentals_status": "ok",
+      "fundamentals_retrieved_at": "2026-12-11T16:07:03.403875+00:00",
+      "fundamentals_as_of": null
+    },
+    {
+      "ticker": "WDC",
+      "adjusted_close": 300.8900146484375,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -59.64,
+      "return_20d_pct": -3.26,
+      "return_60d_pct": -28.98,
+      "groups": [
+        "sp500"
+      ],
+      "forwardPE": 7.5825434,
+      "trailingPE": 10.650743,
+      "earningsGrowth": 0.509,
+      "revenueGrowth": 0.555,
+      "profitMargins": 0.69196,
+      "freeCashflow": 2729499904.0,
+      "totalDebt": 922000000.0,
+      "totalCash": 1314000000.0,
+      "marketCap": 112667557888.0,
+      "returnOnEquity": 1.29596,
+      "sector": "Technology",
+      "fundamentals_status": "ok",
+      "fundamentals_retrieved_at": "2026-12-11T16:07:03.953373+00:00",
+      "fundamentals_as_of": null
+    },
+    {
+      "ticker": "APTV",
+      "adjusted_close": 36.68000030517578,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -58.63,
+      "return_20d_pct": -5.49,
+      "return_60d_pct": -15.91,
+      "groups": [
+        "sp500"
+      ],
+      "forwardPE": 6.0901866,
+      "trailingPE": 10.2541895,
+      "earningsGrowth": null,
+      "revenueGrowth": 0.023,
+      "profitMargins": 0.03735,
+      "freeCashflow": 1552000000.0,
+      "totalDebt": 5695000064.0,
+      "totalCash": 670000000.0,
+      "marketCap": 7431207936.0,
+      "returnOnEquity": 0.12696,
+      "sector": "Consumer Cyclical",
+      "fundamentals_status": "ok",
+      "fundamentals_retrieved_at": "2026-12-11T16:07:04.497895+00:00",
+      "fundamentals_as_of": null
+    },
+    {
+      "ticker": "LRCX",
+      "adjusted_close": 179.74000549316406,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -58.41,
+      "return_20d_pct": -22.99,
+      "return_60d_pct": -33.08,
+      "groups": [
+        "sp500"
+      ],
+      "forwardPE": 14.671344,
+      "trailingPE": 26.7869,
+      "earningsGrowth": 0.766,
+      "revenueGrowth": 0.544,
+      "profitMargins": 0.3234,
+      "freeCashflow": 4548759552.0,
+      "totalDebt": 3735443968.0,
+      "totalCash": 7437384192.0,
+      "marketCap": 224526106624.0,
+      "returnOnEquity": 0.7012,
+      "sector": "Technology",
+      "fundamentals_status": "ok",
+      "fundamentals_retrieved_at": "2026-12-11T16:07:05.056523+00:00",
+      "fundamentals_as_of": null
+    },
+    {
+      "ticker": "INTU",
+      "adjusted_close": 278.05999755859375,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -58.32,
+      "return_20d_pct": -18.26,
+      "return_60d_pct": -10.79,
+      "groups": [
+        "sp500"
+      ],
+      "forwardPE": 10.73824,
+      "trailingPE": 15.830109,
+      "earningsGrowth": 0.629,
+      "revenueGrowth": 0.121,
+      "profitMargins": 0.21969,
+      "freeCashflow": 6919499776.0,
+      "totalDebt": 7711000064.0,
+      "totalCash": 5320999936.0,
+      "marketCap": 73280053248.0,
+      "returnOnEquity": 0.25641,
+      "sector": "Technology",
+      "fundamentals_status": "ok",
+      "fundamentals_retrieved_at": "2026-12-11T16:07:05.605141+00:00",
+      "fundamentals_as_of": null
+    },
+    {
+      "ticker": "AMAT",
+      "adjusted_close": 305.0150146484375,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -57.7,
+      "return_20d_pct": -19.81,
+      "return_60d_pct": -26.81,
+      "groups": [
+        "sp500"
+      ],
+      "forwardPE": 12.236192,
+      "trailingPE": 25.771114,
+      "earningsGrowth": 0.431,
+      "revenueGrowth": 0.531,
+      "profitMargins": 0.29286,
+      "freeCashflow": 2520250112.0,
+      "totalDebt": 6531999744.0,
+      "totalCash": 9338999808.0,
+      "marketCap": 242150391808.0,
+      "returnOnEquity": 0.4337,
+      "sector": "Technology",
+      "fundamentals_status": "ok",
+      "fundamentals_retrieved_at": "2026-12-11T16:07:06.221504+00:00",
+      "fundamentals_as_of": null
+    },
+    {
+      "ticker": "FLEX",
+      "adjusted_close": 68.9000015258789,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -57.49,
+      "return_20d_pct": -11.8,
+      "return_60d_pct": -36.8,
+      "groups": [
+        "sp500"
+      ],
+      "forwardPE": 8.710574,
+      "trailingPE": 24.6,
+      "earningsGrowth": 0.346,
+      "revenueGrowth": 0.248,
+      "profitMargins": 0.0335,
+      "freeCashflow": 620374976.0,
+      "totalDebt": 5983000064.0,
+      "totalCash": 3083000064.0,
+      "marketCap": 25448458240.0,
+      "returnOnEquity": 0.19128999,
+      "sector": "Technology",
+      "fundamentals_status": "ok",
+      "fundamentals_retrieved_at": "2026-12-11T16:07:06.721138+00:00",
+      "fundamentals_as_of": null
+    },
+    {
+      "ticker": "SMCI",
+      "adjusted_close": 21.749900817871094,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -56.65,
+      "return_20d_pct": -19.41,
+      "return_60d_pct": -46.1,
+      "groups": [
+        "sp500"
+      ],
+      "forwardPE": 3.1278636,
+      "trailingPE": 4.582954,
+      "earningsGrowth": 5.813,
+      "revenueGrowth": 2.975,
+      "profitMargins": 0.067719996,
+      "freeCashflow": -8191506944.0,
+      "totalDebt": 9178550272.0,
+      "totalCash": 6912595968.0,
+      "marketCap": 14320528384.0,
+      "returnOnEquity": 0.32368,
+      "sector": "Technology",
+      "fundamentals_status": "ok",
+      "fundamentals_retrieved_at": "2026-12-11T16:07:07.273448+00:00",
+      "fundamentals_as_of": null
+    },
+    {
+      "ticker": "NOW",
+      "adjusted_close": 77.66000366210938,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -55.24,
+      "return_20d_pct": -22.85,
+      "return_60d_pct": -43.92,
+      "groups": [
+        "sp500"
+      ],
+      "forwardPE": 16.149204,
+      "trailingPE": 55.82734,
+      "earningsGrowth": -0.442,
+      "revenueGrowth": 0.205,
+      "profitMargins": 0.09364,
+      "freeCashflow": 5754250240.0,
+      "totalDebt": 8415000064.0,
+      "totalCash": 4607000064.0,
+      "marketCap": 80542359552.0,
+      "returnOnEquity": 0.11846,
+      "sector": "Technology",
+      "fundamentals_status": "ok",
+      "fundamentals_retrieved_at": "2026-12-11T16:07:07.867949+00:00",
+      "fundamentals_as_of": null
+    },
+    {
+      "ticker": "FSLR",
+      "adjusted_close": 143.0800018310547,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -55.04,
+      "return_20d_pct": -16.96,
+      "return_60d_pct": -28.87,
+      "groups": [
+        "sp500"
+      ],
+      "forwardPE": 6.1841483,
+      "trailingPE": 8.273857,
+      "earningsGrowth": 0.25,
+      "revenueGrowth": -0.228,
+      "profitMargins": 0.37118,
+      "freeCashflow": 687752768.0,
+      "totalDebt": 324974016.0,
+      "totalCash": 1624075008.0,
+      "marketCap": 15375715328.0,
+      "returnOnEquity": 0.18709,
+      "sector": "Technology",
+      "fundamentals_status": "ok",
+      "fundamentals_retrieved_at": "2026-12-11T16:07:08.384582+00:00",
+      "fundamentals_as_of": null
+    },
+    {
+      "ticker": "BSX",
+      "adjusted_close": 44.619998931884766,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -54.77,
+      "return_20d_pct": 0.95,
+      "return_60d_pct": 2.46,
+      "groups": [
+        "sp500"
+      ],
+      "forwardPE": 14.262616,
+      "trailingPE": 18.913136,
+      "earningsGrowth": -0.215,
+      "revenueGrowth": 0.014,
+      "profitMargins": 0.16621,
+      "freeCashflow": 2491875072.0,
+      "totalDebt": 11953000448.0,
+      "totalCash": 609000000.0,
+      "marketCap": 64697237504.0,
+      "returnOnEquity": 0.14116,
+      "sector": "Healthcare",
+      "fundamentals_status": "ok",
+      "fundamentals_retrieved_at": "2026-12-11T16:07:09.200329+00:00",
+      "fundamentals_as_of": null
+    },
+    {
+      "ticker": "PODD",
+      "adjusted_close": 135.36000061035156,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -54.75,
+      "return_20d_pct": -9.33,
+      "return_60d_pct": -4.37,
+      "groups": [
+        "sp500"
+      ],
+      "forwardPE": 17.130157,
+      "trailingPE": 22.142157,
+      "earningsGrowth": 0.637,
+      "revenueGrowth": 0.192,
+      "profitMargins": 0.13442001,
+      "freeCashflow": 113512496.0,
+      "totalDebt": 1038400000.0,
+      "totalCash": 584400000.0,
+      "marketCap": 9400469504.0,
+      "returnOnEquity": 0.28935,
+      "sector": "Healthcare",
+      "fundamentals_status": "ok",
+      "fundamentals_retrieved_at": "2026-12-11T16:07:09.833165+00:00",
+      "fundamentals_as_of": null
+    },
+    {
+      "ticker": "VRT",
+      "adjusted_close": 170.27000427246094,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -54.7,
+      "return_20d_pct": -18.74,
+      "return_60d_pct": -29.45,
+      "groups": [
+        "sp500"
+      ],
+      "forwardPE": 17.243492,
+      "trailingPE": 31.824299,
+      "earningsGrowth": 0.912,
+      "revenueGrowth": 0.612,
+      "profitMargins": 0.15995,
+      "freeCashflow": 2962249984.0,
+      "totalDebt": 3356900096.0,
+      "totalCash": 3711699968.0,
+      "marketCap": 65560383488.0,
+      "returnOnEquity": 0.46567002,
+      "sector": "Industrials",
+      "fundamentals_status": "ok",
+      "fundamentals_retrieved_at": "2026-12-11T16:07:10.404618+00:00",
+      "fundamentals_as_of": null
+    },
+    {
+      "ticker": "TER",
+      "adjusted_close": 219.0800018310547,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -54.67,
+      "return_20d_pct": -16.88,
+      "return_60d_pct": -37.92,
+      "groups": [
+        "sp500"
+      ],
+      "forwardPE": 18.041435,
+      "trailingPE": 25.217241,
+      "earningsGrowth": 1.893,
+      "revenueGrowth": 0.698,
+      "profitMargins": 0.27457002,
+      "freeCashflow": 600952640.0,
+      "totalDebt": 137115008.0,
+      "totalCash": 466588992.0,
+      "marketCap": 34252210176.0,
+      "returnOnEquity": 0.42723998,
+      "sector": "Technology",
+      "fundamentals_status": "ok",
+      "fundamentals_retrieved_at": "2026-12-11T16:07:10.978695+00:00",
+      "fundamentals_as_of": null
+    },
+    {
+      "ticker": "STX",
+      "adjusted_close": 502.7300109863281,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -53.98,
+      "return_20d_pct": -7.78,
+      "return_60d_pct": -37.35,
+      "groups": [
+        "sp500"
+      ],
+      "forwardPE": 7.792263,
+      "trailingPE": 26.285004,
+      "earningsGrowth": 2.123,
+      "revenueGrowth": 0.61,
+      "profitMargins": 0.31857002,
+      "freeCashflow": 2296750080.0,
+      "totalDebt": 2672000000.0,
+      "totalCash": 1258000000.0,
+      "marketCap": 115068649472.0,
+      "returnOnEquity": 2.5935102,
+      "sector": "Technology",
+      "fundamentals_status": "ok",
+      "fundamentals_retrieved_at": "2026-12-11T16:07:11.501653+00:00",
+      "fundamentals_as_of": null
+    },
+    {
+      "ticker": "LULU",
+      "adjusted_close": 99.55000305175781,
+      "bar_date": "2026-12-11",
+      "drawdown_pct": -53.89,
+      "return_20d_pct": -4.7,
+      "return_60d_pct": 0.16,
+      "groups": [
+        "sp500"
+      ],
+      "forwardPE": 12.841052,
+      "trailingPE": 8.809018,
+      "earningsGrowth": -0.328,
+      "revenueGrowth": -0.087,
+      "profitMargins": 0.119820006,
+      "freeCashflow": 1069660480.0,
+      "totalDebt": 2177518080.0,
+      "totalCash": 1159872000.0,
+      "marketCap": 10751827968.0,
+      "returnOnEquity": 0.28263,
+      "sector": "Consumer Cyclical",
+      "fundamentals_status": "ok",
+      "fundamentals_retrieved_at": "2026-12-11T16:07:12.070261+00:00",
+      "fundamentals_as_of": null
+    }
+  ],
+  "limitations": [
+    "Daily adjusted closes are not executable quotes",
+    "Current session daily bar may be incomplete",
+    "Fundamental observation dates and earnings revisions require independent verification",
+    "Only top 25 drawdowns receive preliminary fundamentals"
+  ]
+}
