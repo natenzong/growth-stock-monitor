@@ -3,6 +3,9 @@ on:
   schedule:
     - cron: '17 12,17,22 * * *'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['gold_monitor.py', '.github/workflows/macro_monitor.yml']
 permissions:
   contents: write
 concurrency:
@@ -24,6 +27,9 @@ jobs:
         env:
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
         run: python -u macro_monitor.py
+      - name: Compare gold and BTC on completed dates
+        if: always()
+        run: python -u gold_monitor.py
       - name: Publish results including partial failures
         if: always()
         run: |
@@ -31,6 +37,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/macro/latest.json
+          if [ -f data/macro/gold.json ]; then git add data/macro/gold.json; fi
           if ! git diff --cached --quiet; then
             git commit -m "Update macro data"
             for attempt in 1 2 3; do
