@@ -48,10 +48,10 @@ project-galaxy galxe gravity stormx holo nervos-network
 CG = "https://api.coingecko.com/api/v3/"
 PAP = "https://api.coinpaprika.com/v1/tickers"
 
-def fetch(url):
+def fetch(url, anonymous=False):
     headers = {"User-Agent": "public-market-monitor/1.0"}
     key = os.getenv("COINGECKO_DEMO_API_KEY", "").strip()
-    if key and url.startswith(CG):
+    if key and not anonymous and url.startswith(CG):
         headers["x-cg-demo-api-key"] = key
     for attempt in range(3):
         try:
@@ -84,9 +84,32 @@ def quote(row, now, backup=False):
 
 def collect(get=fetch):
     errors, quotes, backup = [], {}, {}
+    auth = "untested" if get is fetch and os.getenv("COINGECKO_DEMO_API_KEY","").strip() else "unconfigured"
     def request(label,url,kind):
+        nonlocal auth
         try:
-            payload = get(url)
+            if get is fetch and url.startswith(CG) and auth != "unconfigured":
+                if auth == "rejected":
+                    payload = fetch(url, anonymous=True)
+                else:
+                    try:
+                        payload = get(url)
+                        auth = "accepted"
+                    except HTTPError as exc:
+                        if exc.code != 401:
+                            raise
+                        auth = "rejected"
+                        detail = ""
+                        try:
+                            code = json.loads(exc.read(4096))["status"]["error_code"]
+                            if type(code) is int:
+                                detail = f" code {code}"
+                        except (TypeError, KeyError, ValueError, OSError):
+                            pass
+                        errors.append("CoinGecko HTTP 401"+detail+"; trying public feed")
+                        payload = fetch(url, anonymous=True)
+            else:
+                payload = get(url)
             if not isinstance(payload,kind) or not payload:
                 raise ValueError()
             return payload
@@ -123,7 +146,7 @@ def collect(get=fetch):
                 a,b=q[period],quotes.get(base,{}).get(period)
                 if number(a) and number(b) and b > -100:
                     q[base+"_"+period]=round(100*((100+a)/(100+b)-1),5)
-    health = dict(collected_at=dt.datetime.now(dt.timezone.utc).isoformat(),
+    health = dict(demo_auth=auth, collected_at=dt.datetime.now(dt.timezone.utc).isoformat(),
                   expected=len(IDS),fresh=len(quotes),missing=missing,errors=errors,
                   backup_count=len(backup),btc_dominance_pct=dom,dominance_epoch=stamp,
                   demo_key_configured=bool(os.getenv("COINGECKO_DEMO_API_KEY","").strip()),
