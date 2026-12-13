@@ -9,6 +9,44 @@ def download(url):
     with urlopen(Request(url,headers={"User-Agent":"Mozilla/5.0"}),timeout=12) as f:
         return f.read().decode("utf-8-sig")
 
+def spdr(url):
+    import io,zipfile,re
+    import xml.etree.ElementTree as ET
+    with urlopen(Request(url,headers={"User-Agent":"Mozilla/5.0"}),timeout=20) as f:
+        book=zipfile.ZipFile(io.BytesIO(f.read()))
+    strings=[]
+    if "xl/sharedStrings.xml" in book.namelist():
+        strings=["".join(s.itertext()) for s in ET.fromstring(book.read("xl/sharedStrings.xml"))]
+    rows=[]
+    for row in ET.fromstring(book.read("xl/worksheets/sheet1.xml")).findall(".//{*}row"):
+        cells={}
+        for cell in row.findall("{*}c"):
+            v=cell.findtext("{*}v")
+            if cell.get("t")=="s": v=strings[int(v)]
+            if cell.get("t")=="inlineStr":v="".join(cell.itertext())
+            if v: cells[re.sub("[0-9]","",cell.get("r"))]=v.strip()
+        if cells:rows.append(cells)
+    header=next((x for x in rows[:25] if any("spot" in v.lower() for v in x.values())),None)
+    if not header: raise ValueError("SPDR headers "+str(rows[:3])[:450])
+    spot=next(k for k,v in header.items() if "spot" in v.lower())
+    tonnes=next((k for k,v in header.items() if "tonnes" in v.lower() and "gold" in v.lower()),None)
+    prices,held=[],[]
+    for row in rows:
+        try:
+            v=row["A"]
+            if v.replace(".","",1).isdigit(): d=(date(1899,12,30)+timedelta(days=int(float(v)))).isoformat()
+            else:
+                d=None
+                for fmt in ("%d-%b-%Y","%m/%d/%Y","%Y-%m-%d","%d-%b-%y","%Y-%m-%d %H:%M:%S"):
+                    try: d=datetime.strptime(v,fmt).date().isoformat();break
+                    except ValueError:pass
+                if not d:continue
+            prices.append((d,float(row[spot].replace(",","").replace("$",""))))
+            if tonnes:held.append((d,float(row[tonnes].replace(",",""))))
+        except (ValueError,KeyError,OverflowError):pass
+    if not prices: raise ValueError("SPDR format "+str(rows[2:4])[:360])
+    return prices,held
+
 def feed(source,url):
     raw=download(url)
     if source=="XAUUSD":
@@ -91,11 +129,16 @@ def main():
             return clean([(x["date"],x["value"]) for x in data["series"].get(k,{}).get("observations",[])],end)
         btc=series("CBBTCUSD")
         for source,url in [
-            ("XAUUSD","https://stooq.com/q/d/l/?s=xauusd&i=d"),
+            ("SPDR_SPOT","https://api.spdrgoldshares.com/api/v1/historical-archive?exchange=NYSE&lang=en&product=gld"),\n            ("XAUUSD","https://stooq.com/q/d/l/?s=xauusd&i=d"),
             ("LBMA_PM","https://prices.lbma.org.uk/json/gold_pm.json"),
             ("GC_FUTURES","https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?range=2y&interval=1d")]:
             try:
-                gold=clean(feed(source,url),end)
+                if source=="SPDR_SPOT":
+                    prices,held=spdr(url)
+                    gold=clean(prices,end)
+                    holdings=clean(held,end)
+                    out["gld_tonnes"]=[[str(k),holdings[k]] for k in sorted(holdings)[-90:]]
+                else: gold=clean(feed(source,url),end)
                 info=compare(btc,gold)
                 if (end-date.fromisoformat(info["date"])).days>3: raise ValueError("stale common date")
                 out.update(info,source=source,url=url)
@@ -104,7 +147,7 @@ def main():
                 out["errors"].append([source,str(e)[:110]])
         else: raise ValueError("no usable gold and BTC pair")
         real=series("DFII10")
-        out.update(macro_collected_at=data["collected_at"],status="ok" if source=="XAUUSD" else "proxy",
+        out.update(macro_collected_at=data["collected_at"],status="ok" if source in ("SPDR_SPOT","XAUUSD") else "proxy",
             return_correlations={"btc_gold":returns(btc,gold),"btc_nasdaq":returns(btc,series("NASDAQCOM")),
                "btc_dollar":returns(btc,series("DTWEXBGS")),"gold_real_yield_change":returns(gold,real,True),
                "btc_real_yield_change":returns(btc,real,True)},
