@@ -23,7 +23,7 @@ def evaluate(x,day):
     if x.get("currency")!="USD" or x.get("quoteType")!="EQUITY" or p>h*1.03:
         return
     vol,avg=x.get("regularMarketVolume"),x.get("averageDailyVolume3Month")
-    if not pos(avg) or p*avg<5e6 or not pos(vol):
+    if x.get("exchange") in ("PNK","OQB","OQX","OTC","OEM") or not pos(avg) or p*avg<5e6 or not pos(vol) or p*vol<2e6:
         return
     def delta(key):
         v=x.get(key)
@@ -61,20 +61,29 @@ def scan():
     day=d.date()
     errors=[]
     lists={}
-    for key,page,col in [("sp500","List_of_S%26P_500_companies","Symbol"),("nasdaq100","Nasdaq-100","Ticker")]:
+    for key,page,col in [("sp500","List_of_S%26P_500_companies","Symbol"),("nasdaq100","https://www.slickcharts.com/nasdaq100","Symbol")]:
         try:
-            res=requests.get("https://en.wikipedia.org/wiki/"+page,headers={"User-Agent":"EquityResearch/1.0 (public constituent check)"},timeout=12)
+            res=requests.get(page if page.startswith("https") else "https://en.wikipedia.org/wiki/"+page,headers={"User-Agent":"EquityResearch/1.0 (public constituent check)"},timeout=12)
             res.raise_for_status()
             table=next(z for z in pd.read_html(io.StringIO(res.text)) if col in z and len(z)>=95)
             lists[key]={str(s).strip().replace(".","-") for s in table[col]}
         except Exception as e:
+            if key=="nasdaq100":
+                try:
+                    data=requests.get("https://api.nasdaq.com/api/quote/list-type/nasdaq100",timeout=12).json()
+                    symbols={x["symbol"] for x in data["data"]["data"]["rows"]}
+                    if len(symbols)<95: raise ValueError()
+                    lists[key]=symbols
+                    continue
+                except Exception:
+                    pass
             errors.append(key+" "+type(e).__name__)
     try:
-        url="https://www.ishares.com/us/products/239707/ishares-russell-1000-etf/1464253357814.ajax?fileType=csv&fileName=IWB_holdings&dataType=fund"
+        url="https://www.ishares.com/us/products/239707/ishares-russell-1000-etf/latest-holdings.csv"
         res=requests.get(url,timeout=15)
         res.raise_for_status()
         raw=res.content.decode("utf-8-sig")
-        table=pd.read_csv(io.StringIO(raw),skiprows=next(i for i,l in enumerate(raw.splitlines()) if l.startswith(("Ticker,",'"Ticker",'))))
+        table=pd.read_csv(io.StringIO(raw),skiprows=next(i for i,l in enumerate(raw.splitlines()) if "Ticker" in l and "Name" in l))
         if len(table)<850: raise ValueError()
         lists["IWB_proxy"]={str(s).replace(".","-") for s in table.loc[table["Asset Class"]=="Equity","Ticker"] if re.fullmatch("[A-Z.]+",str(s))}
     except Exception as e:
@@ -103,17 +112,18 @@ def scan():
         time.sleep(1)
     targets=set.union(*THEMES.values(),*lists.values())
     missing=sorted(targets-rows.keys())
-    if missing and len(missing)<=300:
+    if missing and len(missing)<=1300:
         from yfinance.data import YfData
         for start in range(0,len(missing),50):
             try:
                 payload=YfData().get_raw_json("https://query1.finance.yahoo.com/v7/finance/quote",params={"symbols":",".join(missing[start:start+50])},timeout=15)
                 ingest(payload["quoteResponse"]["result"])
+                time.sleep(0.6)
             except Exception as e:
                 errors.append("supplement "+type(e).__name__)
                 break
     coverage={k:dict(expected=len(v),scored=len(v & rows.keys()),missing=sorted(v-rows.keys())) for k,v in {**lists,**THEMES}.items()}
-    return dict(collected_at=datetime.now(timezone.utc).isoformat(),session=str(day),source="Yahoo Finance via yfinance; Wikipedia constituents; IWB ETF proxy",
+    return dict(collected_at=datetime.now(timezone.utc).isoformat(),session=str(day),source="Yahoo Finance via yfinance; Wikipedia S&P, Slickcharts or Nasdaq NDX; IWB ETF proxy",
         status="failed" if len(rows)<500 else "partial" if errors or any(v["missing"] for v in coverage.values()) else "ok",
         errors=errors,received=len(received),scored=len(rows),coverage=coverage,
         above200=sum((r["vs200"] or 0)>0 for r in rows.values()),known200=sum(r["vs200"] is not None for r in rows.values()),
