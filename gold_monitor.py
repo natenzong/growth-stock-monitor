@@ -26,10 +26,13 @@ def spdr(url):
             if cell.get("t")=="inlineStr":v="".join(cell.itertext())
             if v: cells[re.sub("[0-9]","",cell.get("r"))]=v.strip()
         if cells:rows.append(cells)
-    header=next((x for x in rows if any("spot" in v.lower() for v in x.values())),None)
+    header=next((x for x in rows if x.get("A")=="Date" and len(x)>5),None)
     if not header: raise ValueError("SPDR headers "+str([str(x)[:120] for x in rows[:8] if len(x)>2]))
-    spot=next(k for k,v in header.items() if "spot" in v.lower())
-    tonnes=next((k for k,v in header.items() if "tonnes" in v.lower() and "gold" in v.lower()),None)
+    spot=next((k for k,v in header.items() if "spot" in v.lower()),None)
+    if not spot:
+        spot=next((k for k,v in header.items() if ("lbma" in v.lower() or "gold price" in v.lower()) and "share" not in v.lower()),None)
+    if not spot: raise ValueError(str(header))
+    tonnes=next((k for k,v in header.items() if "tonnes" in v.lower() ),None)
     prices,held=[],[]
     for row in rows:
         try:
@@ -45,7 +48,7 @@ def spdr(url):
             if tonnes:held.append((d,float(row[tonnes].replace(",",""))))
         except (ValueError,KeyError,OverflowError):pass
     if not prices: raise ValueError("SPDR format "+str(rows[2:4])[:360])
-    return prices,held
+    return prices,held,header[spot],header.get(tonnes)
 
 def feed(source,url):
     raw=download(url)
@@ -135,7 +138,9 @@ def main():
             ("GC_FUTURES","https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?range=2y&interval=1d")]:
             try:
                 if source=="SPDR_SPOT":
-                    prices,held=spdr(url)
+                    prices,held,label,weight_label=spdr(url)
+                    out.update(archive_column=label,weight_column=weight_label)
+                    if "spot" not in label.lower(): source="SPDR_BENCHMARK"
                     gold=clean(prices,end)
                     holdings=clean(held,end)
                     out["gld_tonnes"]=[[str(k),holdings[k]] for k in sorted(holdings)[-90:]]
