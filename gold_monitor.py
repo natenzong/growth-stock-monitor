@@ -18,7 +18,7 @@ def spdr(url):
     if "xl/sharedStrings.xml" in book.namelist():
         strings=["".join(s.itertext()) for s in ET.fromstring(book.read("xl/sharedStrings.xml"))]
     rows=[]
-    for row in ET.fromstring(book.read("xl/worksheets/sheet1.xml")).findall(".//{*}row"):
+    for row in (r for fn in book.namelist() if re.fullmatch("xl/worksheets/sheet[0-9]+[.]xml",fn) for r in ET.fromstring(book.read(fn)).findall(".//{*}row")):
         cells={}
         for cell in row.findall("{*}c"):
             v=cell.findtext("{*}v")
@@ -26,8 +26,8 @@ def spdr(url):
             if cell.get("t")=="inlineStr":v="".join(cell.itertext())
             if v: cells[re.sub("[0-9]","",cell.get("r"))]=v.strip()
         if cells:rows.append(cells)
-    header=next((x for x in rows[:25] if any("spot" in v.lower() for v in x.values())),None)
-    if not header: raise ValueError("SPDR headers "+str(rows[:3])[:450])
+    header=next((x for x in rows if any("spot" in v.lower() for v in x.values())),None)
+    if not header: raise ValueError("SPDR headers "+str([str(x)[:120] for x in rows[:8] if len(x)>2]))
     spot=next(k for k,v in header.items() if "spot" in v.lower())
     tonnes=next((k for k,v in header.items() if "tonnes" in v.lower() and "gold" in v.lower()),None)
     prices,held=[],[]
@@ -145,7 +145,7 @@ def main():
                 out.update(info,source=source,url=url)
                 break
             except Exception as e:
-                out["errors"].append([source,str(e)[:110]])
+                out["errors"].append([source,str(e)[:550]])
         else: raise ValueError("no usable gold and BTC pair")
         real=series("DFII10")
         out.update(macro_collected_at=data["collected_at"],status="ok" if source in ("SPDR_SPOT","XAUUSD") else "proxy",
