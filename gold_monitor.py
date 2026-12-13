@@ -31,7 +31,7 @@ def spdr(url):
     spot=next((k for k,v in header.items() if "spot" in v.lower()),None)
     if not spot:
         spot=next((k for k,v in header.items() if ("lbma" in v.lower() or "gold price" in v.lower()) and "share" not in v.lower()),None)
-    if not spot: raise ValueError(str(header))
+    if not spot and (header.get("C")!="Ounces of Gold per Share" or not header.get("D","").startswith("NAV/Share")): raise ValueError("unexpected GLD columns")
     tonnes=next((k for k,v in header.items() if "tonnes" in v.lower() ),None)
     prices,held=[],[]
     for row in rows:
@@ -44,11 +44,12 @@ def spdr(url):
                     try: d=datetime.strptime(v,fmt).date().isoformat();break
                     except ValueError:pass
                 if not d:continue
-            prices.append((d,float(row[spot].replace(",","").replace("$",""))))
+            val=float(row[spot].replace(",","").replace("$","")) if spot else float(row["D"].replace(",","").replace("$",""))/float(row["C"])
+            prices.append((d,val))
             if tonnes:held.append((d,float(row[tonnes].replace(",",""))))
-        except (ValueError,KeyError,OverflowError):pass
+        except (ValueError,KeyError,OverflowError,ZeroDivisionError):pass
     if not prices: raise ValueError("SPDR format "+str(rows[2:4])[:360])
-    return prices,held,header[spot],header.get(tonnes)
+    return prices,held,header.get(spot,"Implied USD per ounce = NAV/share divided by ounces/share"),header.get(tonnes)
 
 def feed(source,url):
     raw=download(url)
@@ -140,7 +141,7 @@ def main():
                 if source=="SPDR_SPOT":
                     prices,held,label,weight_label=spdr(url)
                     out.update(archive_column=label,weight_column=weight_label)
-                    if "spot" not in label.lower(): source="SPDR_BENCHMARK"
+                    if "spot" not in label.lower(): source="SPDR_NAV_PROXY" if label.startswith("Implied") else "SPDR_BENCHMARK"
                     gold=clean(prices,end)
                     holdings=clean(held,end)
                     out["gld_tonnes"]=[[str(k),holdings[k]] for k in sorted(holdings)[-90:]]
