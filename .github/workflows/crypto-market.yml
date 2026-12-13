@@ -1,0 +1,40 @@
+name: Crypto market
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '7 * * * *'
+  push:
+    branches: [main]
+    paths: ['crypto_market.py', 'test_crypto_market.py', '.github/workflows/crypto-market.yml']
+permissions:
+  contents: write
+concurrency:
+  group: crypto-market
+  cancel-in-progress: false
+jobs:
+  collect:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 9
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Test collector
+        run: python3 -m unittest -v test_crypto_market
+      - name: Collect and publish status even on provider outage
+        env:
+          COINGECKO_DEMO_API_KEY: ${{ secrets.COINGECKO_DEMO_API_KEY }}
+        run: |
+          result=0
+          python3 crypto_market.py || result=$?
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/crypto_{health,latest,backup}.json
+          if [ -d data/crypto_daily ]; then git add data/crypto_daily; fi
+          git commit -m "Refresh public crypto data"
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then exit "$result"; fi
+            git pull --rebase origin main
+          done
+          exit 1
