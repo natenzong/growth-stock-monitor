@@ -129,7 +129,8 @@ def main():
             return clean([(x["date"],x["value"]) for x in data["series"].get(k,{}).get("observations",[])],end)
         btc=series("CBBTCUSD")
         for source,url in [
-            ("SPDR_SPOT","https://api.spdrgoldshares.com/api/v1/historical-archive?exchange=NYSE&lang=en&product=gld"),\n            ("XAUUSD","https://stooq.com/q/d/l/?s=xauusd&i=d"),
+            ("SPDR_SPOT","https://api.spdrgoldshares.com/api/v1/historical-archive?exchange=NYSE&lang=en&product=gld"),
+            ("XAUUSD","https://stooq.com/q/d/l/?s=xauusd&i=d"),
             ("LBMA_PM","https://prices.lbma.org.uk/json/gold_pm.json"),
             ("GC_FUTURES","https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?range=2y&interval=1d")]:
             try:
