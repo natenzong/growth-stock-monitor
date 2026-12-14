@@ -1,66 +1,66 @@
 {
-  "collected_at": "2026-12-11T20:35:29.963101+00:00",
+  "collected_at": "2026-12-14T14:35:25.496315+00:00",
   "quotes": {
     "KLAC": {
       "status": "ok",
-      "price": 141.15072631835938,
+      "price": 140.44000244140625,
       "currency": "USD",
-      "bar_start_utc": "2026-12-11T20:35:00+00:00",
-      "age_minutes": 0.51,
+      "bar_start_utc": "2026-12-14T14:35:00+00:00",
+      "age_minutes": 0.44,
       "source": "Yahoo Finance via yfinance",
       "prior_errors": []
     },
     "ASML": {
       "status": "ok",
-      "price": 1307.2099609375,
+      "price": 1313.2445068359375,
       "currency": "USD",
-      "bar_start_utc": "2026-12-11T20:35:00+00:00",
-      "age_minutes": 0.51,
+      "bar_start_utc": "2026-12-14T14:35:00+00:00",
+      "age_minutes": 0.44,
       "source": "Yahoo Finance via yfinance",
       "prior_errors": []
     },
     "LLY": {
       "status": "ok",
-      "price": 1375.5250244140625,
+      "price": 1361.9300537109375,
       "currency": "USD",
-      "bar_start_utc": "2026-12-11T20:35:00+00:00",
-      "age_minutes": 0.51,
+      "bar_start_utc": "2026-12-14T14:35:00+00:00",
+      "age_minutes": 0.44,
       "source": "Yahoo Finance via yfinance",
       "prior_errors": []
     },
     "ISRG": {
       "status": "ok",
-      "price": 400.07501220703125,
+      "price": 407.9150085449219,
       "currency": "USD",
-      "bar_start_utc": "2026-12-11T20:35:00+00:00",
-      "age_minutes": 0.51,
+      "bar_start_utc": "2026-12-14T14:35:00+00:00",
+      "age_minutes": 0.44,
       "source": "Yahoo Finance via yfinance",
       "prior_errors": []
     },
     "ETN": {
       "status": "ok",
-      "price": 319.94500732421875,
+      "price": 324.1099853515625,
       "currency": "USD",
-      "bar_start_utc": "2026-12-11T20:35:00+00:00",
-      "age_minutes": 0.51,
+      "bar_start_utc": "2026-12-14T14:35:00+00:00",
+      "age_minutes": 0.45,
       "source": "Yahoo Finance via yfinance",
       "prior_errors": []
     },
     "GEV": {
       "status": "ok",
-      "price": 688.6749877929688,
+      "price": 714.8599853515625,
       "currency": "USD",
-      "bar_start_utc": "2026-12-11T20:35:00+00:00",
-      "age_minutes": 0.51,
+      "bar_start_utc": "2026-12-14T14:35:00+00:00",
+      "age_minutes": 0.45,
       "source": "Yahoo Finance via yfinance",
       "prior_errors": []
     },
     "CEG": {
       "status": "ok",
-      "price": 228.75999450683594,
+      "price": 230.9499969482422,
       "currency": "USD",
-      "bar_start_utc": "2026-12-11T20:35:00+00:00",
-      "age_minutes": 0.52,
+      "bar_start_utc": "2026-12-14T14:35:00+00:00",
+      "age_minutes": 0.45,
       "source": "Yahoo Finance via yfinance",
       "prior_errors": []
     }
