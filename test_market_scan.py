@@ -1,5 +1,5 @@
 import unittest
-from market_scan import evaluate,rank,ET,datetime
+from market_scan import evaluate,rank,rejection,ET,datetime
 class Tests(unittest.TestCase):
     def setUp(self):
         self.day=datetime(2026,12,11,16,tzinfo=ET)
@@ -7,6 +7,10 @@ class Tests(unittest.TestCase):
     def test_bad(self):
         for patch in [dict(regularMarketTime=1),dict(currency="CAD"),dict(regularMarketPrice=0),dict(averageDailyVolume3Month=1),dict(quoteType="ETF")]:
             self.assertIsNone(evaluate(dict(self.q,**patch),self.day.date()))
+    def test_intraday_wrong_session(self):
+        q=dict(self.q,regularMarketTime=datetime(2026,12,14,11,tzinfo=ET).timestamp())
+        self.assertEqual(rejection(q,self.day.date()),"wrong_session")
+        self.assertIsNone(evaluate(q,self.day.date()))
     def test_rank(self):
         r=evaluate(self.q,self.day.date())
         self.assertEqual(r["drawdown"],-30)
