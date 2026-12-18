@@ -34,6 +34,11 @@ class Test(unittest.TestCase):
             m.screen(v,None,prev)
             self.assertIn("missing prior close",v["calculation_gaps"])
 
+    def test_scenario_identity(self):
+        for sym in ("TSLA", "SPCX", "ANT"):
+            with self.assertRaises(ValueError):
+                m.quote(sym, ("OTHER", "USD", T, 100, 98), session, T)
+
     def test_validation(self):
         for ix,bad in [(0,"NVDA"),(1,"EUR"),(2,T-timedelta(days=1)),(2,T-timedelta(minutes=21)),
                        (2,T+timedelta(seconds=1)),(3,0),(3,float('nan')),(3,float('inf'))]:
