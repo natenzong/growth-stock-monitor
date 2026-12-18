@@ -85,3 +85,26 @@ class Test(unittest.TestCase):
             self.assertEqual(d["successful_quotes"],1)
             self.assertIn("IBM",d["missing"])
             self.assertEqual(d["review"],["MU"])
+
+class Audit(unittest.TestCase):
+    def test_review_math(self):
+        v=q()
+        m.screen(v,row,prev)
+        m.enrich(v)
+        self.assertEqual(v["pnl_per_share"],-5)
+        self.assertEqual(v["eps_sensitivity_usd"]["minus20"],76.92)
+        self.assertGreater(v["move_to_review_pct"],0)
+        self.assertEqual(m.portfolio_checks({"MU":v})["review_queue"],["MU"])
+        self.assertIn("ANT",m.portfolio_checks({"MU":v})["missing_marks"])
+
+    def test_private(self):
+        from portfolio_checks import check
+        a=dict(asof=T.isoformat(), reconciled=True,cash=105,pending=10,reserve=50,
+               positions=[dict(symbol="MU",shares=1)])
+        f=dict(quotes={"MU":q()})
+        r=check(a,f,T)
+        self.assertEqual((r["available"],r["weights_pct"]["MU"],r["loss_20pct"]),(45,47.5,19))
+        for change in (dict(pending=None),dict(reserve=100),dict(reconciled=False),
+                       dict(positions=a["positions"]*2),dict(positions=[dict(symbol="UNK",shares=1)])):
+            self.assertIsNone(check(dict(a,**change),f,T)["available"])
+        self.assertIsNone(check(a,f,T+timedelta(minutes=76))["available"])

@@ -18,7 +18,7 @@ maker sky curve-dao-token convex-finance balancer 1inch pancakeswap-token
 lido-dao jupiter-exchange-solana raydium orca marinade-finance jito-governance-token
 zcash monero dash decred verge ravencoin bitcoin-cash bitcoin-gold litecoin
 ethereum-classic kaspa ergo dogwifcoin bonk pepe floki shiba-inu mog-coin
-brett based-brett turbo dog-go-to-the-moon-runes dogs degen-base
+based-brett turbo dog-go-to-the-moon-runes dogs degen-base
 duko milady-meme-coin bob bob-token sundog samoyedcoin cat-in-a-dogs-world
 popcat goatseus-maximus fartcoin spx6900 pudgy-penguins notcoin
 the-open-network hamster-kombat catizen sui aptos near the-graph
@@ -66,6 +66,9 @@ def number(x):
     return type(x) in (float,int) and math.isfinite(x)
 
 def quote(row, now, backup=False):
+    if not backup and row["id"] == "based-brett":
+        if row["symbol"].upper() != "BRETT" or row["name"].strip().lower() != "brett":
+            raise ValueError("BRETT identity mismatch")
     data = row["quotes"]["USD"] if backup else row
     price = data.get("price" if backup else "current_price")
     stamp = row["last_updated"]

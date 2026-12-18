@@ -111,6 +111,35 @@ def collect(symbol, session, prev_session, rows):
     return dict(status="error", errors=errors)
 
 
+def enrich(q):
+    p = q["price"]
+    q["pnl_per_share"] = round(p-q["previous_close"],4) if q.get("previous_close") else None
+    q["loss_per_share_20pct"] = round(.2*p,4)
+    q["review_reasons"] = list(q["flags"]) + q["calculation_gaps"]
+    if q["symbol"] == "MSTR":
+        q["move_to_stage_pct"] = {str(x):round(100*(x/p-1),2) for x in (53,45,35)}
+    elif q.get("review_price_usd") and q.get("forward_pe_est"):
+        pe = q["forward_pe_est"]
+        q["implied_forward_eps"] = round(p/pe,4)
+        q["earnings_yield_pct"] = round(100/pe,3)
+        q["move_to_review_pct"] = round(100*(q["review_price_usd"]/p-1),2)
+        # Hold the review multiple constant. Sensitivities, not forecasts.
+        q["eps_sensitivity_usd"] = {k:round(q["review_price_usd"]*v,2)
+            for k,v in (("minus20",.8),("flat",1),("plus20",1.2))}
+    q["screen_status"] = "incomplete" if q["calculation_gaps"] else (
+        "review" if q["flags"] else "no price trigger")
+
+
+def portfolio_checks(quotes):
+    # Only public price inputs. A consumer joins positions privately.
+    valid = {s:q for s,q in quotes.items() if q.get("status")=="ok"}
+    return dict(markable=list(valid), missing_marks=[s for s in TICKERS if s not in valid],
+        missing_pnl=[s for s,q in valid.items() if q["pnl_per_share"] is None],
+        review_queue=sorted((s for s,q in valid.items() if q["review_reasons"]),
+                            key=lambda s:-abs(valid[s]["change_pct"] or 0)),
+        account_reconciled=False)
+
+
 def publish(quotes, session):
     now = datetime.now(UTC)
     for q in quotes.values():
@@ -120,10 +149,13 @@ def publish(quotes, session):
             if not 0 <= age <= 20:
                 q.clear()
                 q.update(status="error",errors=["expired before publication"])
+    for q in quotes.values():
+        if q["status"]=="ok":
+            enrich(q)
     missing = [s for s in TICKERS if quotes.get(s,{}).get("status")!="ok"]
     gaps = [s for s,q in quotes.items() if q.get("calculation_gaps")]
     result = dict(schema=2, collected_at=now.isoformat(), session=str(session.name.date()),
-                  expected=len(TICKERS), successful_quotes=len(TICKERS)-len(missing),
+                  portfolio_checks=portfolio_checks(quotes), expected=len(TICKERS), successful_quotes=len(TICKERS)-len(missing),
                   missing=missing, calculation_gaps=gaps, quotes=quotes,
                   status="partial" if missing or gaps else "ok",
                   review=[s for s,q in quotes.items() if q.get("flags")],
