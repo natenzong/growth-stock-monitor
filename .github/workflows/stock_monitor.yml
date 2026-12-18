@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['validation.py', 'test_validation.py', 'research.py', 'test_research.py', 'portfolio_checks.py', 'stock_monitor.py', 'test_stock_monitor.py', '.github/workflows/stock_monitor.yml']
+    paths: ['sec_reference.json', 'validation.py', 'test_validation.py', 'research.py', 'test_research.py', 'portfolio_checks.py', 'stock_monitor.py', 'test_stock_monitor.py', '.github/workflows/stock_monitor.yml']
 
 permissions:
   contents: write

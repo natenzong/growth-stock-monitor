@@ -71,14 +71,35 @@ def stress(row):
         result["provider_fcf_yield_pct"]=round(100*row["freeCashflow"]/(row["shares"]*p),3)
     return result
 
+def backup(now):
+    ref=json.loads(Path(__file__).with_name("sec_reference.json").read_text())
+    if not 0 <= (date.fromisoformat(now[:10])-date.fromisoformat(ref["asof"])).days <= 30: return {}
+    return ref
+
 def verify(s,r,index,now):
     v={"checked":now,"gaps":[]}
     try:
+        ref=backup(now)
+        if not index:
+            index=ref.get("index",[])
+            v["issuer_snapshot"]=ref.get("asof")
         issuer=v["issuer"]=identity(s,index)
         url=v["filing_source"]="https://data.sec.gov/api/xbrl/companyfacts/CIK%010d.json"%issuer["cik"]
-        doc=json.loads(read(url))
-        if int(doc["cik"])!=int(issuer["cik"]): raise ValueError("wrong CIK")
-        q=v["quarter"]=quarter(doc,r,now[:10])
+        try: doc=json.loads(read(url))
+        except Exception: doc=None
+        if doc is not None:
+            if int(doc["cik"])!=int(issuer["cik"]): raise ValueError("wrong CIK")
+            q=quarter(doc,r,now[:10])
+        else:
+            q={}
+            if ref and issuer["cik"]==identity(s,ref["index"])["cik"]:
+                v["filing_snapshot"]=ref["asof"]
+                for k,x in ref["quarters"].get(s,{}).items():
+                    if abs((date.fromisoformat(x["end"])-date.fromisoformat(r["quarter_end"])).days)>8: continue
+                    q[k]=dict(x)
+                    if k!="gaap_eps" and r.get("report_currency")=="USD" and r.get(k) is not None:
+                        q[k]["within_1pct"]=math.isclose(x["val"],r[k],rel_tol=.01,abs_tol=1)
+        v["quarter"]=q
         for k in ("revenue","net_income"):
             ok=q.get(k,{}).get("within_1pct")
             if ok is not True: v["gaps"].append(k+(": mismatch" if ok is False else ": no comparable filing"))
@@ -102,7 +123,7 @@ def main():
     def check(s):
         r=batch["rows"][s]
         v=r.get("validation",{})
-        if not v or v.get("checked","")<r.get("retrieved","") or v.get("gaps"):
+        if not v or v.get("issuer_snapshot") or v.get("filing_snapshot") or v.get("checked","")<r.get("retrieved","") or v.get("gaps"):
             v=verify(s,r,index,now)
         v["quote_batch"]=batch["quote_batch"]
         v["stress"]=stress(r)

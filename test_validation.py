@@ -34,3 +34,11 @@ class Test(unittest.TestCase):
                 result=v.verify("NVDA",dict(quarter_end="2026-10-31"),[[1045810,"NVIDIA CORP","NVDA","Nasdaq"]],"2026-12-18")
                 self.assertEqual("quarter" in result,match)
                 self.assertTrue(result["gaps"])
+
+    def test_offline(self):
+        from unittest.mock import patch
+        with patch.object(v,"read",side_effect=TimeoutError()):
+            r=v.verify("NVDA",dict(quarter_end="2026-10-31",report_currency="USD",revenue=115844000000),[],"2026-12-18")
+            self.assertTrue(r["quarter"]["revenue"]["within_1pct"])
+            self.assertIn("issuer_snapshot",r)
+            self.assertFalse(v.backup("2027-02-01"))
