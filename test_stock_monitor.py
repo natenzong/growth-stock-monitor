@@ -18,8 +18,21 @@ def q(sym="MU",p=95,close=100):
 
 class Test(unittest.TestCase):
     def test_universe(self):
-        self.assertEqual(len(m.TICKERS),12)
-        self.assertEqual(set(m.TICKERS),set("KLAC ASML ISRG LLY ETN GEV CEG NVDA MU DELL IBM MSTR".split()))
+        self.assertEqual(len(m.TICKERS),15)
+        self.assertEqual(set(m.TICKERS),set("KLAC ASML ISRG LLY ETN GEV CEG NVDA MU DELL IBM MSTR TSLA SPCX ANT".split()))
+
+    def test_scenario_quotes(self):
+        for sym in ("TSLA","SPCX","ANT"):
+            for price, flag in [(96,"down_3pct"),(104,"up_3pct")]:
+                v=q(sym,price)
+                m.screen(v,None,prev)
+                self.assertEqual(v["flags"],[flag])
+                self.assertEqual(v["valuation_method"],"scenario review")
+                self.assertIsNone(v["review_pe"])
+                self.assertFalse(v["calculation_gaps"])
+            v=q(sym,100,None)
+            m.screen(v,None,prev)
+            self.assertIn("missing prior close",v["calculation_gaps"])
 
     def test_validation(self):
         for ix,bad in [(0,"NVDA"),(1,"EUR"),(2,T-timedelta(days=1)),(2,T-timedelta(minutes=21)),
