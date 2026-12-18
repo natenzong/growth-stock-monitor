@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['research.py', 'test_research.py', 'portfolio_checks.py', 'stock_monitor.py', 'test_stock_monitor.py', '.github/workflows/stock_monitor.yml']
+    paths: ['validation.py', 'test_validation.py', 'research.py', 'test_research.py', 'portfolio_checks.py', 'stock_monitor.py', 'test_stock_monitor.py', '.github/workflows/stock_monitor.yml']
 
 permissions:
   contents: write
@@ -21,7 +21,7 @@ jobs:
   collect-prices:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 12
 
     steps:
       - uses: actions/checkout@v4
@@ -37,13 +37,17 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Test equity calculations and partial publication
-        run: python -m unittest -v test_stock_monitor test_research
+        run: python -m unittest -v test_stock_monitor test_research test_validation
 
       - name: Collect and publish usable quotes even on partial failure
         run: |
           result=0
           python stock_monitor.py || result=$?
-          timeout 240 python research.py || result=$?
+          if timeout 210 python research.py; then
+            timeout 150 python validation.py || result=$?
+          else
+            result=$?
+          fi
           if git diff --quiet -- data/latest.json data/history.jsonl data/research.json && [ -z "$(git ls-files --others --exclude-standard -- data/latest.json data/history.jsonl data/research.json)" ]; then
             exit "$result"
           fi
