@@ -1,0 +1,69 @@
+import unittest
+from types import SimpleNamespace
+from datetime import datetime, timedelta, timezone
+from unittest.mock import patch
+import json
+import tempfile
+import stock_monitor as m
+
+T = datetime(2026,12,18,15,tzinfo=timezone.utc)
+session = SimpleNamespace(market_open=T-timedelta(minutes=30),market_close=T+timedelta(hours=6))
+prev = SimpleNamespace(market_close=T-timedelta(hours=18))
+row = dict(symbol="MU",price=100,asof=prev.market_close.timestamp(),forward_pe=5.2)
+
+
+def q(sym="MU",p=95,close=100):
+    return m.quote(sym,(sym,"USD",T,p,close),session,T)
+
+
+class Test(unittest.TestCase):
+    def test_universe(self):
+        self.assertEqual(len(m.TICKERS),12)
+        self.assertEqual(set(m.TICKERS),set("KLAC ASML ISRG LLY ETN GEV CEG NVDA MU DELL IBM MSTR".split()))
+
+    def test_validation(self):
+        for ix,bad in [(0,"NVDA"),(1,"EUR"),(2,T-timedelta(days=1)),(2,T-timedelta(minutes=21)),
+                       (2,T+timedelta(seconds=1)),(3,0),(3,float('nan')),(3,float('inf'))]:
+            bar=["MU","USD",T,95,100]
+            bar[ix]=bad
+            with self.assertRaises(ValueError):
+                m.quote("MU",bar,session,T)
+
+    def test_valuation(self):
+        v=q()
+        m.screen(v,row,prev)
+        self.assertEqual(v["change_pct"],-5)
+        self.assertEqual(v["forward_pe_est"],4.94)
+        self.assertEqual(v["review_price_usd"],96.15)
+        self.assertEqual(v["flags"],["down_3pct","review_valuation"])
+
+    def test_missing(self):
+        for r in [None,dict(row,asof=0),dict(row,price=60),dict(row,forward_pe=None),dict(row,symbol="IBM")]:
+            v=q()
+            m.screen(v,r,prev)
+            self.assertTrue(v["calculation_gaps"])
+            self.assertIsNone(v["forward_pe_est"])
+            self.assertEqual(v["status"],"ok")
+
+    def test_fallback(self):
+        v=q(close=None)
+        m.screen(v,row,prev)
+        self.assertEqual(v["change_pct"],-5)
+
+    def test_strategy(self):
+        v=q("MSTR",53,53)
+        m.screen(v,None,prev)
+        self.assertEqual(v["flags"],["review_53"])
+        self.assertIsNone(v["forward_pe_est"])
+
+    def test_partial_published(self):
+        with tempfile.TemporaryDirectory() as tmp,patch.object(m,"OUT",m.Path(tmp)):
+            v=q()
+            v["bar_start_utc"]=datetime.now(timezone.utc).isoformat()
+            m.screen(v,row,prev)
+            with self.assertRaises(SystemExit):
+                m.publish({"MU":v,"IBM":{"status":"error"}},SimpleNamespace(name=T))
+            d=json.loads((m.OUT/"latest.json").read_text())
+            self.assertEqual(d["successful_quotes"],1)
+            self.assertIn("IBM",d["missing"])
+            self.assertEqual(d["review"],["MU"])
