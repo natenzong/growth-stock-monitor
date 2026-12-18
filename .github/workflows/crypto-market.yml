@@ -5,7 +5,7 @@ on:
     - cron: '7 * * * *'
   push:
     branches: [main]
-    paths: ['crypto_market.py', 'test_crypto_market.py', '.github/workflows/crypto-market.yml']
+    paths: ['btc_indicators.py', 'test_btc_indicators.py', 'crypto_market.py', 'test_crypto_market.py', '.github/workflows/crypto-market.yml']
 permissions:
   contents: write
 concurrency:
@@ -21,13 +21,19 @@ jobs:
         with:
           ref: main
       - name: Test collector
-        run: python3 -m unittest -v test_crypto_market
+        run: python3 -m unittest -v test_crypto_market test_btc_indicators
       - name: Collect and publish status even on provider outage
         env:
           COINGECKO_DEMO_API_KEY: ${{ secrets.COINGECKO_DEMO_API_KEY }}
         run: |
           result=0
           python3 crypto_market.py || result=$?
+          if env -u COINGECKO_DEMO_API_KEY python3 btc_indicators.py; then
+            git add data/btc_indicators.json
+          else
+            echo "::error::BTC collector crashed"
+            result=1
+          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/crypto_{health,latest,backup}.json
