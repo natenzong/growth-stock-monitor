@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['portfolio_checks.py', 'stock_monitor.py', 'test_stock_monitor.py', '.github/workflows/stock_monitor.yml']
+    paths: ['research.py', 'test_research.py', 'portfolio_checks.py', 'stock_monitor.py', 'test_stock_monitor.py', '.github/workflows/stock_monitor.yml']
 
 permissions:
   contents: write
@@ -37,18 +37,20 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Test equity calculations and partial publication
-        run: python -m unittest -v test_stock_monitor
+        run: python -m unittest -v test_stock_monitor test_research
 
       - name: Collect and publish usable quotes even on partial failure
         run: |
           result=0
           python stock_monitor.py || result=$?
-          if git diff --quiet -- data/latest.json data/history.jsonl && [ -z "$(git ls-files --others --exclude-standard -- data/latest.json data/history.jsonl)" ]; then
+          timeout 240 python research.py || result=$?
+          if git diff --quiet -- data/latest.json data/history.jsonl data/research.json && [ -z "$(git ls-files --others --exclude-standard -- data/latest.json data/history.jsonl data/research.json)" ]; then
             exit "$result"
           fi
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/latest.json data/history.jsonl
+          if test -f data/research.json; then git add data/research.json; fi
           git commit -m "Update stock prices and review flags"
           for attempt in 1 2 3; do
             if git push origin HEAD:main; then exit "$result"; fi
