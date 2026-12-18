@@ -6,6 +6,9 @@ on:
     - cron: '37 13-20 * * 1-5'
     - cron: '5 14-20 * * 1-5'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['stock_monitor.py', 'test_stock_monitor.py', '.github/workflows/stock_monitor.yml']
 
 permissions:
   contents: write
@@ -16,6 +19,7 @@ concurrency:
 
 jobs:
   collect-prices:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 10
 
@@ -32,17 +36,22 @@ jobs:
       - name: Install libraries
         run: pip install -r requirements.txt
 
-      - name: Collect stock prices
-        run: python stock_monitor.py
+      - name: Test equity calculations and partial publication
+        run: python -m unittest -v test_stock_monitor
 
-      - name: Publish stock prices
+      - name: Collect and publish usable quotes even on partial failure
         run: |
+          result=0
+          python stock_monitor.py || result=$?
+          if git diff --quiet -- data/latest.json data/history.jsonl && [ -z "$(git ls-files --others --exclude-standard -- data/latest.json data/history.jsonl)" ]; then
+            exit "$result"
+          fi
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          if [ -d data ]; then
-            git add data/
-            if ! git diff --cached --quiet; then
-              git commit -m "Update stock prices"
-              git push origin main
-            fi
-          fi
+          git add data/latest.json data/history.jsonl
+          git commit -m "Update stock prices and review flags"
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then exit "$result"; fi
+            git pull --rebase origin main
+          done
+          exit 1
