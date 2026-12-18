@@ -1,39 +1,158 @@
-"""Hourly US equity quote collector. Install: pip install yfinance pandas pandas-market-calendars"""
-import json, time, os
+"""Regular-session market data. All screen levels are review flags, never orders."""
+import json
+import math
+import os
+import time
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timezone, timedelta
 from pathlib import Path
-from datetime import datetime, timezone
-import yfinance as yf
+from zoneinfo import ZoneInfo
 import pandas_market_calendars as mcal
+import yfinance as yf
 
-TICKERS = ['KLAC','ASML','LLY','ISRG','ETN','GEV','CEG']
-OUT = Path(os.getenv('OUTPUT_DIR', 'data'))
+TICKERS = "KLAC ASML LLY ISRG ETN GEV CEG NVDA MU DELL IBM MSTR".split()
+OUT = Path(os.getenv("OUTPUT_DIR", "data"))
+ET = ZoneInfo("America/New_York")
+UTC = timezone.utc
+# Illustrative forward multiple screens, not estimates of fair value.
+PE_REVIEW = dict(KLAC=22, ASML=22, LLY=25, ISRG=33, ETN=19, GEV=27,
+                 CEG=18, NVDA=20, MU=5, DELL=10, IBM=18)
+
+
+def positive(x):
+    return type(x) in (float, int) and math.isfinite(x) and x > 0
+
+
+def read_bar(symbol):
+    ticker = yf.Ticker(symbol)
+    bars = ticker.history(period="1d", interval="1m", prepost=False,
+                          auto_adjust=False, timeout=10, raise_errors=True).dropna(subset=["Close"])
+    if bars.empty:
+        raise ValueError("no bars")
+    meta = ticker.history_metadata
+    return (meta.get("symbol"), meta.get("currency"), bars.index[-1].to_pydatetime(),
+            float(bars.Close.iloc[-1]), meta.get("chartPreviousClose"))
+
+
+def quote(symbol, bar, session, now):
+    actual, currency, stamp, price, previous = bar
+    if actual != symbol or currency != "USD" or not positive(price):
+        raise ValueError("invalid identity, currency or price")
+    if not stamp.tzinfo or not session.market_open <= stamp < session.market_close:
+        raise ValueError("outside session")
+    age = (now-stamp).total_seconds()/60
+    if not 0 <= age <= 20:
+        raise ValueError("stale or future bar")
+    return dict(status="ok", symbol=symbol, price=price, currency="USD",
+                bar_start_utc=stamp.astimezone(UTC).isoformat(), age_minutes=round(age,2),
+                source="Yahoo Finance via yfinance", previous_close=previous if positive(previous) else None)
+
+
+def screen(q, row, prev_session):
+    symbol = q["symbol"]
+    flags = []
+    issues = []
+    q.update(flags=flags, calculation_gaps=issues, change_pct=None,
+             forward_pe_est=None, review_price_usd=None, review_pe=PE_REVIEW.get(symbol))
+    prior = q["previous_close"]
+    try:
+        if (row["symbol"] != symbol or not positive(row["price"]) or
+                abs(float(row["asof"])-prev_session.market_close.timestamp()) > 900):
+            raise ValueError()
+    except (TypeError, KeyError, ValueError, OverflowError):
+        row = None
+    if row and not prior:
+        prior = q["previous_close"] = row["price"]
+        q["prior_source"] = "discovery_rows"
+    if prior:
+        move = 100*(q["price"]/prior-1)
+        q["change_pct"] = round(move,3)
+        if abs(move) >= 3:
+            flags.append("down_3pct" if move < 0 else "up_3pct")
+    else:
+        issues.append("missing prior close")
+    if symbol == "MSTR":
+        q["valuation_method"] = "separate BTC NAV and financing review"
+        flags.extend("review_"+str(x) for x in (53,45,35) if q["price"] <= x)
+        return
+    if not row or not positive(row.get("forward_pe")):
+        issues.append("missing or stale prior-session valuation")
+        return
+    if abs(row["price"]/prior-1) > .02:
+        issues.append("prior close mismatch: check split or data")
+        return
+    eps = row["price"]/row["forward_pe"]
+    if not positive(eps) or not positive(q["price"]/eps):
+        issues.append("invalid implied EPS")
+        return
+    q.update(valuation_asof_utc=datetime.fromtimestamp(row["asof"],UTC).isoformat(),
+             forward_pe_est=round(q["price"]/eps,3), review_price_usd=round(eps*q["review_pe"],2))
+    if q["price"] <= eps*q["review_pe"]:
+        flags.append("review_valuation")
+
+
+def collect(symbol, session, prev_session, rows):
+    errors = []
+    for attempt in range(3):
+        try:
+            bar = read_bar(symbol)
+            q = quote(symbol,bar,session,datetime.now(UTC))
+            q["prior_errors"] = errors
+            screen(q,rows.get(symbol),prev_session)
+            return q
+        except Exception as exc:
+            errors.append(type(exc).__name__ + ": " + str(exc)[:100])
+            if attempt < 2:
+                time.sleep(2**attempt)
+    return dict(status="error", errors=errors)
+
+
+def publish(quotes, session):
+    now = datetime.now(UTC)
+    for q in quotes.values():
+        if q["status"] == "ok":
+            age = (now-datetime.fromisoformat(q["bar_start_utc"])).total_seconds()/60
+            q["age_minutes"] = round(age,2)
+            if not 0 <= age <= 20:
+                q.clear()
+                q.update(status="error",errors=["expired before publication"])
+    missing = [s for s in TICKERS if quotes.get(s,{}).get("status")!="ok"]
+    gaps = [s for s,q in quotes.items() if q.get("calculation_gaps")]
+    result = dict(schema=2, collected_at=now.isoformat(), session=str(session.name.date()),
+                  expected=len(TICKERS), successful_quotes=len(TICKERS)-len(missing),
+                  missing=missing, calculation_gaps=gaps, quotes=quotes,
+                  status="partial" if missing or gaps else "ok",
+                  review=[s for s,q in quotes.items() if q.get("flags")],
+                  method="Change vs previous close. Estimated forward PE uses previous session price / forward PE as EPS. Refresh estimates after earnings. Review flags only.")
+    OUT.mkdir(parents=True, exist_ok=True)
+    tmp = OUT/"latest.tmp"
+    tmp.write_text(json.dumps(result,indent=2,allow_nan=False)+"\n")
+    tmp.replace(OUT/"latest.json")
+    with (OUT/"history.jsonl").open("a") as f:
+        f.write(json.dumps(result,allow_nan=False)+"\n")
+    print("Quote gaps:",missing,"Calculation gaps:",gaps,"Review:",result["review"])
+    if missing or gaps:
+        raise SystemExit(1)
+
 
 def main():
-    now = datetime.now(timezone.utc)
-    schedule = mcal.get_calendar('NYSE').schedule(start_date=now.date(), end_date=now.date())
-    if schedule.empty or not (schedule.iloc[0].market_open <= now <= schedule.iloc[0].market_close):
-        print('Market closed; no collection.'); return
-    result = {'collected_at': now.isoformat(), 'quotes': {}}
-    for ticker in TICKERS:
-        errors = []
-        for attempt in range(3):
-            try:
-                bars = yf.Ticker(ticker).history(period='1d', interval='1m', prepost=False, auto_adjust=False, raise_errors=True).dropna(subset=['Close'])
-                if bars.empty: raise ValueError('No regular-session bars')
-                stamp = bars.index[-1].to_pydatetime().astimezone(timezone.utc)
-                age = (datetime.now(timezone.utc)-stamp).total_seconds()/60
-                if stamp < schedule.iloc[0].market_open or not 0 <= age <= 20: raise ValueError(f'Stale or invalid bar: {stamp}, age {age:.1f} min')
-                result['quotes'][ticker] = {'status':'ok','price':float(bars.Close.iloc[-1]),'currency':'USD','bar_start_utc':stamp.isoformat(),'age_minutes':round(age,2),'source':'Yahoo Finance via yfinance','prior_errors':errors}; break
-            except Exception as exc:
-                errors.append(str(exc))
-                if attempt < 2: time.sleep(2**attempt)
-        else: result['quotes'][ticker] = {'status':'error','errors':errors}
-    OUT.mkdir(parents=True,exist_ok=True)
-    result['successful_quotes'] = sum(q['status']=='ok' for q in result['quotes'].values())
-    payload = json.dumps(result,indent=2,allow_nan=False)
-    (OUT/'latest.json').write_text(payload+'\n')
-    with (OUT/'history.jsonl').open('a') as f: f.write(json.dumps(result,allow_nan=False)+'\n')
-    print(payload)
-    if result['successful_quotes'] != len(TICKERS): raise SystemExit(1)
+    now = datetime.now(UTC)
+    day = now.astimezone(ET).date()
+    days = mcal.get_calendar("NYSE").schedule(day-timedelta(days=14),day)
+    session = days.iloc[-1]
+    if not session.market_open <= now < session.market_close:
+        print("Market closed; no collection.")
+        return
+    try:
+        rows = json.loads((OUT/"discovery_rows.json").read_text())
+        if not isinstance(rows,dict):
+            rows = {}
+    except (OSError, ValueError):
+        rows = {}
+    with ThreadPoolExecutor(max_workers=3) as pool:
+        results = pool.map(lambda s:collect(s,session,days.iloc[-2],rows),TICKERS)
+        publish(dict(zip(TICKERS,results)),session)
 
-if __name__ == '__main__': main()
+
+if __name__ == "__main__":
+    main()
