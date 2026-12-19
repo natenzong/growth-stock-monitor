@@ -115,8 +115,38 @@ def collect(fetch=read, clock=time.time, pause=time.sleep):
                 sources=sources,errors=errors,status="partial" if errors else "ok")
 
 
+def response_24h(result):
+    """Descriptive, not causal. Compare signed price return to absolute net taker volume."""
+    try:
+        rows=result["sources"]
+        price,spot=rows["price"],rows["spot"]
+        if price["status"]!="ok" or spot["status"]!="ok" or "price disagreement >3%" in result["errors"]:
+            return {"status":"unavailable"}
+        def ts(row):
+            return dt.datetime.fromisoformat(row["asof"].replace("Z","+00:00"))
+        if abs((ts(price)-ts(spot)).total_seconds())>900:
+            return {"status":"unaligned"}
+        change=price["return_pct_24h"]
+        buy,sell,delta=(spot[k] for k in ("taker_buy_btc_24h","taker_sell_btc_24h","net_taker_btc_24h"))
+        if not all(math.isfinite(x) for x in (change,buy,sell,delta)) or min(buy,sell)<0 or buy+sell<=0:
+            return {"status":"unavailable"}
+        imbalance=100*delta/(buy+sell)
+        out={"status":"watch_only","imbalance_pct":round(imbalance,3)}
+        # Noise guard, not a calibrated trading threshold.
+        if abs(imbalance)<0.5 or abs(delta)<100:
+            return dict(out,status="near_balance")
+        out["return_pct_per_1000_abs_net_btc"]=round(change*1000/abs(delta),3)
+        out["flow"]="net_buy" if delta>0 else "net_sell"
+        out["pattern"]=("aligned" if change*delta>0 else
+                        "selling_absorbed" if delta<0 else "buying_absorbed")
+        return out
+    except (KeyError,TypeError,ValueError,OverflowError,ArithmeticError,AttributeError):
+        return {"status":"unavailable"}
+
+
 if __name__=="__main__":
     result=collect()
+    result["spot_response_24h"]=response_24h(result)
     ROOT.mkdir(exist_ok=True)
     out=ROOT/"btc_indicators.json"
     tmp=out.with_suffix(".tmp")

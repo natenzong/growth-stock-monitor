@@ -32,3 +32,22 @@ class Test(unittest.TestCase):
     def test_bad_price(self):
         self.assertEqual(check(p=P.replace('BTC','ETH'))['errors'],['price'])
         self.assertIn('price disagreement >3%',check(p=P.replace('44381','60000'))['errors'])
+
+class Response(unittest.TestCase):
+    def test_signed(self):
+        r=check()
+        self.assertEqual(b.response_24h(r)["pattern"],"buying_absorbed")
+        r["sources"]["price"]["return_pct_24h"]=2
+        self.assertEqual(b.response_24h(r)["pattern"],"aligned")
+        r["sources"]["spot"].update(net_taker_btc_24h=-2000,taker_buy_btc_24h=65530)
+        out=b.response_24h(r)
+        self.assertEqual(out["pattern"],"selling_absorbed")
+        self.assertEqual(out["return_pct_per_1000_abs_net_btc"],1)
+    def test_suppression(self):
+        r=check()
+        r["sources"]["spot"]["net_taker_btc_24h"]=0
+        self.assertEqual(b.response_24h(r)["status"],"near_balance")
+        r["sources"]["spot"]["asof"]="2026-12-18T09:25:00+00:00"
+        self.assertEqual(b.response_24h(r)["status"],"unaligned")
+        self.assertEqual(b.response_24h(check(delay=9000))["status"],"unavailable")
+        self.assertEqual(b.response_24h({})["status"],"unavailable")
