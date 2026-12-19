@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "collected_at": "2026-12-19T19:57:06.763055+00:00",
+  "indicators": {
+    "whale_balance": {
+      "status": "ok",
+      "retrieved": "2026-12-19T19:57:06.763055+00:00",
+      "source": "https://charts.bgeometrics.com/files/coin_10k_1k.json",
+      "cohort": "addresses holding 1000 to 10000 BTC",
+      "unit": "BTC",
+      "interpretation": "address balance proxy only; custody and threshold migrations possible",
+      "date": "2026-12-18",
+      "level": 4182524.9461,
+      "change_7d": -15344.0361,
+      "pct_7d": -0.3655,
+      "change_30d": -5757.9688,
+      "pct_30d": -0.1375
+    },
+    "mvrv": {
+      "status": "ok",
+      "retrieved": "2026-12-19T19:57:06.763055+00:00",
+      "source": "https://algoros.ai/bitcoin/mvrv-realized-price/",
+      "date": "2026-12-18",
+      "ratio": 0.917,
+      "close_usd": 45700.0,
+      "realized_price_usd": 49863.0
+    },
+    "stablecoins": {
+      "status": "ok",
+      "retrieved": "2026-12-19T19:57:06.763055+00:00",
+      "sources": [
+        "https://stablecoins.llama.fi/stablecoincharts/all?stablecoin=1",
+        "https://stablecoins.llama.fi/stablecoincharts/all?stablecoin=2"
+      ],
+      "unit": "circulating tokens, combined at par, not market value",
+      "combined": {
+        "date": "2026-12-19",
+        "level": 239448778946.87,
+        "change_7d": -2560631431.13,
+        "pct_7d": -1.0581,
+        "change_30d": -4354521946.13,
+        "pct_30d": -1.7861
+      },
+      "USDT": {
+        "date": "2026-12-19",
+        "level": 170149133087.78,
+        "change_7d": -2147323214.22,
+        "pct_7d": -1.2463,
+        "change_30d": -5066254261.22,
+        "pct_30d": -2.8914
+      },
+      "USDC": {
+        "date": "2026-12-19",
+        "level": 69299645859.09,
+        "change_7d": -413308216.91,
+        "pct_7d": -0.5929,
+        "change_30d": 711732315.09,
+        "pct_30d": 1.0377
+      }
+    },
+    "cme_basis": {
+      "status": "ok",
+      "retrieved": "2026-12-19T19:57:06.763055+00:00",
+      "sources": [
+        "https://query1.finance.yahoo.com/v8/finance/chart/BTCF27.CME?range=5d&interval=1h",
+        "https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD?range=5d&interval=5m"
+      ],
+      "contract": "BTCF27.CME",
+      "futures_usd": 47250.0,
+      "spot_usd": 46943.59,
+      "futures_asof": "2026-12-19T19:23:57+00:00",
+      "spot_asof": "2026-12-19T19:20:00+00:00",
+      "basis_usd": 306.41,
+      "basis_pct": 0.6527,
+      "method": "raw next-calendar-month premium, not annualized or official settlement"
+    }
+  },
+  "missing": [],
+  "status": "ok"
+}
