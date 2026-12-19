@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "collected_at": "2026-12-19T22:55:56.490964+00:00",
+  "collected_at": "2026-12-19T23:00:35.875327+00:00",
   "sources": {
     "price": {
       "source": "data/crypto_latest.json",
       "status": "ok",
-      "asof": "2026-12-19T22:54:54.000Z",
-      "btc_usd": 47143,
-      "return_pct_24h": 3.04471
+      "asof": "2026-12-19T22:59:53.000Z",
+      "btc_usd": 47156,
+      "return_pct_24h": 3.16357
     },
     "derivatives": {
       "source": "https://liqwall.com/coins/btc",
@@ -24,10 +24,10 @@
     "spot": {
       "source": "https://fmchart.com/markets/volume-overview/cvd-analytics/bitcoin/",
       "status": "ok",
-      "asof": "2026-12-19T22:50:00+00:00",
-      "taker_buy_btc_24h": 46110.0,
-      "taker_sell_btc_24h": 43570.0,
-      "net_taker_btc_24h": 2542.49
+      "asof": "2026-12-19T22:55:00+00:00",
+      "taker_buy_btc_24h": 45960.0,
+      "taker_sell_btc_24h": 43420.0,
+      "net_taker_btc_24h": 2542.1
     },
     "day": {
       "source": "https://fmchart.com/markets/volume-overview/cvd-analytics/bitcoin/",
@@ -40,8 +40,8 @@
   "status": "ok",
   "spot_response_24h": {
     "status": "watch_only",
-    "imbalance_pct": 2.835,
-    "return_pct_per_1000_abs_net_btc": 1.198,
+    "imbalance_pct": 2.844,
+    "return_pct_per_1000_abs_net_btc": 1.244,
     "flow": "net_buy",
     "pattern": "aligned"
   }
