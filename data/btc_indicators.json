@@ -1,45 +1,48 @@
 {
   "schema": 1,
-  "collected_at": "2026-12-20T06:30:27.067911+00:00",
+  "collected_at": "2026-12-20T07:00:34.564646+00:00",
   "sources": {
     "price": {
       "source": "data/crypto_latest.json",
       "status": "ok",
-      "asof": "2026-12-20T06:29:45.000Z",
-      "btc_usd": 46655,
-      "return_pct_24h": -0.62388
+      "asof": "2026-12-20T06:59:47.000Z",
+      "btc_usd": 46499,
+      "return_pct_24h": -1.13023
     },
     "derivatives": {
       "source": "https://liqwall.com/coins/btc",
       "status": "ok",
-      "asof": "2026-12-20T06:22:00+00:00",
-      "btc_usd": 46525.0,
+      "asof": "2026-12-20T06:52:00+00:00",
+      "btc_usd": 46594.0,
       "long_liquidated_usd_24h": 30600000.0,
       "short_liquidated_usd_24h": 18600000.0,
       "binance_funding_pct_8h": 0.01,
-      "average_funding_pct": 0.008,
-      "open_interest_usd": 20700000000.0,
+      "average_funding_pct": 0.0073,
+      "open_interest_usd": 20800000000.0,
       "oi_change_pct_24h": -1.2
     },
     "spot": {
       "source": "https://fmchart.com/markets/volume-overview/cvd-analytics/bitcoin/",
       "status": "ok",
-      "asof": "2026-12-20T06:25:00+00:00",
-      "taker_buy_btc_24h": 34720.0,
-      "taker_sell_btc_24h": 35050.0,
-      "net_taker_btc_24h": -324.4
+      "asof": "2026-12-20T06:55:00+00:00",
+      "taker_buy_btc_24h": 34160.0,
+      "taker_sell_btc_24h": 34790.0,
+      "net_taker_btc_24h": -631.47
     },
     "day": {
       "source": "https://fmchart.com/markets/volume-overview/cvd-analytics/bitcoin/",
       "status": "ok",
-      "asof": "2026-12-20T06:15:00+00:00",
-      "net_taker_btc_utc_day": -505.35
+      "asof": "2026-12-20T06:45:00+00:00",
+      "net_taker_btc_utc_day": -586.51
     }
   },
   "errors": [],
   "status": "ok",
   "spot_response_24h": {
-    "status": "near_balance",
-    "imbalance_pct": -0.465
+    "status": "watch_only",
+    "imbalance_pct": -0.916,
+    "return_pct_per_1000_abs_net_btc": -1.79,
+    "flow": "net_sell",
+    "pattern": "aligned"
   }
 }
