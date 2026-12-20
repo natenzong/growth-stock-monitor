@@ -1,45 +1,45 @@
 {
   "schema": 1,
-  "collected_at": "2026-12-20T11:30:26.208097+00:00",
+  "collected_at": "2026-12-20T12:00:38.295024+00:00",
   "sources": {
     "price": {
       "source": "data/crypto_latest.json",
       "status": "ok",
-      "asof": "2026-12-20T11:29:50.000Z",
-      "btc_usd": 46474,
-      "return_pct_24h": -1.57622
+      "asof": "2026-12-20T11:59:51.000Z",
+      "btc_usd": 46490,
+      "return_pct_24h": -1.47188
     },
     "derivatives": {
       "source": "https://liqwall.com/coins/btc",
       "status": "ok",
-      "asof": "2026-12-20T11:22:00+00:00",
-      "btc_usd": 46340.0,
+      "asof": "2026-12-20T11:52:00+00:00",
+      "btc_usd": 46484.0,
       "long_liquidated_usd_24h": 30000000.0,
-      "short_liquidated_usd_24h": 12900000.0,
-      "binance_funding_pct_8h": 0.0091,
-      "average_funding_pct": 0.0053,
-      "open_interest_usd": 20700000000.0,
-      "oi_change_pct_24h": -0.9
+      "short_liquidated_usd_24h": 12700000.0,
+      "binance_funding_pct_8h": 0.0068,
+      "average_funding_pct": 0.0043,
+      "open_interest_usd": 20800000000.0,
+      "oi_change_pct_24h": -1.0
     },
     "spot": {
       "source": "https://fmchart.com/markets/volume-overview/cvd-analytics/bitcoin/",
       "status": "ok",
-      "asof": "2026-12-20T11:25:00+00:00",
-      "taker_buy_btc_24h": 31220.0,
-      "taker_sell_btc_24h": 31250.0,
-      "net_taker_btc_24h": -33.79
+      "asof": "2026-12-20T11:55:00+00:00",
+      "taker_buy_btc_24h": 31080.0,
+      "taker_sell_btc_24h": 31190.0,
+      "net_taker_btc_24h": -109.45
     },
     "day": {
       "source": "https://fmchart.com/markets/volume-overview/cvd-analytics/bitcoin/",
       "status": "ok",
-      "asof": "2026-12-20T11:15:00+00:00",
-      "net_taker_btc_utc_day": -390.51
+      "asof": "2026-12-20T11:45:00+00:00",
+      "net_taker_btc_utc_day": -340.87
     }
   },
   "errors": [],
   "status": "ok",
   "spot_response_24h": {
     "status": "near_balance",
-    "imbalance_pct": -0.054
+    "imbalance_pct": -0.176
   }
 }
