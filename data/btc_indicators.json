@@ -1,45 +1,45 @@
 {
   "schema": 1,
-  "collected_at": "2026-12-20T21:00:40.968243+00:00",
+  "collected_at": "2026-12-20T21:30:43.642446+00:00",
   "sources": {
     "price": {
       "source": "data/crypto_latest.json",
       "status": "ok",
-      "asof": "2026-12-20T20:59:56.000Z",
-      "btc_usd": 46589,
-      "return_pct_24h": -0.78632
+      "asof": "2026-12-20T21:29:54.000Z",
+      "btc_usd": 46652,
+      "return_pct_24h": -1.10755
     },
     "derivatives": {
       "source": "https://liqwall.com/coins/btc",
       "status": "ok",
-      "asof": "2026-12-20T20:52:00+00:00",
-      "btc_usd": 46770.0,
-      "long_liquidated_usd_24h": 55200000.0,
-      "short_liquidated_usd_24h": 37800000.0,
-      "binance_funding_pct_8h": 0.0018,
-      "average_funding_pct": 0.0039,
-      "open_interest_usd": 20600000000.0,
-      "oi_change_pct_24h": -2.0
+      "asof": "2026-12-20T21:22:00+00:00",
+      "btc_usd": 46689.0,
+      "long_liquidated_usd_24h": 56300000.0,
+      "short_liquidated_usd_24h": 31700000.0,
+      "binance_funding_pct_8h": 0.0038,
+      "average_funding_pct": 0.0046,
+      "open_interest_usd": 20500000000.0,
+      "oi_change_pct_24h": -1.7
     },
     "spot": {
       "source": "https://fmchart.com/markets/volume-overview/cvd-analytics/bitcoin/",
       "status": "ok",
-      "asof": "2026-12-20T20:55:00+00:00",
-      "taker_buy_btc_24h": 35850.0,
-      "taker_sell_btc_24h": 35610.0,
-      "net_taker_btc_24h": 233.77
+      "asof": "2026-12-20T21:25:00+00:00",
+      "taker_buy_btc_24h": 35410.0,
+      "taker_sell_btc_24h": 35460.0,
+      "net_taker_btc_24h": -50.49
     },
     "day": {
       "source": "https://fmchart.com/markets/volume-overview/cvd-analytics/bitcoin/",
       "status": "ok",
-      "asof": "2026-12-20T20:45:00+00:00",
-      "net_taker_btc_utc_day": 69.49
+      "asof": "2026-12-20T21:15:00+00:00",
+      "net_taker_btc_utc_day": 13.32
     }
   },
   "errors": [],
   "status": "ok",
   "spot_response_24h": {
     "status": "near_balance",
-    "imbalance_pct": 0.327
+    "imbalance_pct": -0.071
   }
 }
