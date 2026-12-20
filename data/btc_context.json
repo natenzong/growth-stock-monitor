@@ -1,33 +1,33 @@
 {
   "schema": 1,
-  "collected_at": "2026-12-20T07:53:51.295476+00:00",
+  "collected_at": "2026-12-20T08:00:46.106366+00:00",
   "indicators": {
     "whale_balance": {
       "status": "ok",
-      "retrieved": "2026-12-20T02:00:31.812966+00:00",
+      "retrieved": "2026-12-20T08:00:46.106366+00:00",
       "source": "https://charts.bgeometrics.com/files/coin_10k_1k.json",
       "cohort": "addresses holding 1000 to 10000 BTC",
       "unit": "BTC",
       "interpretation": "address balance proxy only; custody and threshold migrations possible",
-      "date": "2026-12-18",
-      "level": 4182524.9461,
-      "change_7d": -15344.0361,
-      "pct_7d": -0.3655,
-      "change_30d": -5757.9688,
-      "pct_30d": -0.1375
+      "date": "2026-12-19",
+      "level": 4185380.8084,
+      "change_7d": -19473.7697,
+      "pct_7d": -0.4631,
+      "change_30d": -13819.6848,
+      "pct_30d": -0.3291
     },
     "mvrv": {
       "status": "ok",
-      "retrieved": "2026-12-20T02:00:31.812966+00:00",
+      "retrieved": "2026-12-20T08:00:46.106366+00:00",
       "source": "https://algoros.ai/bitcoin/mvrv-realized-price/",
-      "date": "2026-12-18",
-      "ratio": 0.917,
-      "close_usd": 45700.0,
-      "realized_price_usd": 49863.0
+      "date": "2026-12-19",
+      "ratio": 0.944,
+      "close_usd": 47044.0,
+      "realized_price_usd": 49851.0
     },
     "stablecoins": {
       "status": "ok",
-      "retrieved": "2026-12-20T02:00:31.812966+00:00",
+      "retrieved": "2026-12-20T08:00:46.106366+00:00",
       "sources": [
         "https://stablecoins.llama.fi/stablecoincharts/all?stablecoin=1",
         "https://stablecoins.llama.fi/stablecoincharts/all?stablecoin=2"
