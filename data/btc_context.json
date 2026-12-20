@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "collected_at": "2026-12-20T01:47:47.577443+00:00",
+  "collected_at": "2026-12-20T02:00:31.812966+00:00",
   "indicators": {
     "whale_balance": {
       "status": "ok",
-      "retrieved": "2026-12-19T19:57:06.763055+00:00",
+      "retrieved": "2026-12-20T02:00:31.812966+00:00",
       "source": "https://charts.bgeometrics.com/files/coin_10k_1k.json",
       "cohort": "addresses holding 1000 to 10000 BTC",
       "unit": "BTC",
@@ -18,7 +18,7 @@
     },
     "mvrv": {
       "status": "ok",
-      "retrieved": "2026-12-19T19:57:06.763055+00:00",
+      "retrieved": "2026-12-20T02:00:31.812966+00:00",
       "source": "https://algoros.ai/bitcoin/mvrv-realized-price/",
       "date": "2026-12-18",
       "ratio": 0.917,
@@ -27,35 +27,35 @@
     },
     "stablecoins": {
       "status": "ok",
-      "retrieved": "2026-12-19T19:57:06.763055+00:00",
+      "retrieved": "2026-12-20T02:00:31.812966+00:00",
       "sources": [
         "https://stablecoins.llama.fi/stablecoincharts/all?stablecoin=1",
         "https://stablecoins.llama.fi/stablecoincharts/all?stablecoin=2"
       ],
       "unit": "circulating tokens, combined at par, not market value",
       "combined": {
-        "date": "2026-12-19",
-        "level": 239448778946.87,
-        "change_7d": -2560631431.13,
-        "pct_7d": -1.0581,
-        "change_30d": -4354521946.13,
-        "pct_30d": -1.7861
+        "date": "2026-12-20",
+        "level": 239464342223.02,
+        "change_7d": -2701180574.98,
+        "pct_7d": -1.1154,
+        "change_30d": -4610906117.98,
+        "pct_30d": -1.8891
       },
       "USDT": {
-        "date": "2026-12-19",
-        "level": 170149133087.78,
-        "change_7d": -2147323214.22,
-        "pct_7d": -1.2463,
-        "change_30d": -5066254261.22,
-        "pct_30d": -2.8914
+        "date": "2026-12-20",
+        "level": 170141933086.91,
+        "change_7d": -2279523214.09,
+        "pct_7d": -1.3221,
+        "change_30d": -5122224261.09,
+        "pct_30d": -2.9226
       },
       "USDC": {
-        "date": "2026-12-19",
-        "level": 69299645859.09,
-        "change_7d": -413308216.91,
-        "pct_7d": -0.5929,
-        "change_30d": 711732315.09,
-        "pct_30d": 1.0377
+        "date": "2026-12-20",
+        "level": 69322409136.11,
+        "change_7d": -421657360.89,
+        "pct_7d": -0.6046,
+        "change_30d": 511318143.11,
+        "pct_30d": 0.7431
       }
     },
     "cme_basis": {
