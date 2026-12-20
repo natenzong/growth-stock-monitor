@@ -1,48 +1,45 @@
 {
   "schema": 1,
-  "collected_at": "2026-12-20T01:30:27.074841+00:00",
+  "collected_at": "2026-12-20T01:47:47.496751+00:00",
   "sources": {
     "price": {
       "source": "data/crypto_latest.json",
       "status": "ok",
-      "asof": "2026-12-20T01:29:56.000Z",
-      "btc_usd": 46917,
-      "return_pct_24h": 0.48059
+      "asof": "2026-12-20T01:46:53.000Z",
+      "btc_usd": 46915,
+      "return_pct_24h": -0.26263
     },
     "derivatives": {
       "source": "https://liqwall.com/coins/btc",
       "status": "ok",
-      "asof": "2026-12-20T01:22:00+00:00",
-      "btc_usd": 46964.0,
-      "long_liquidated_usd_24h": 17100000.0,
-      "short_liquidated_usd_24h": 58000000.0,
+      "asof": "2026-12-20T01:42:00+00:00",
+      "btc_usd": 46956.0,
+      "long_liquidated_usd_24h": 17000000.0,
+      "short_liquidated_usd_24h": 19100000.0,
       "binance_funding_pct_8h": 0.01,
       "average_funding_pct": 0.009,
-      "open_interest_usd": 21000000000.0,
-      "oi_change_pct_24h": -0.7
+      "open_interest_usd": 21100000000.0,
+      "oi_change_pct_24h": 0.1
     },
     "spot": {
       "source": "https://fmchart.com/markets/volume-overview/cvd-analytics/bitcoin/",
       "status": "ok",
-      "asof": "2026-12-20T01:25:00+00:00",
-      "taker_buy_btc_24h": 40360.0,
-      "taker_sell_btc_24h": 39260.0,
-      "net_taker_btc_24h": 1101.56
+      "asof": "2026-12-20T01:45:00+00:00",
+      "taker_buy_btc_24h": 36780.0,
+      "taker_sell_btc_24h": 36440.0,
+      "net_taker_btc_24h": 340.37
     },
     "day": {
       "source": "https://fmchart.com/markets/volume-overview/cvd-analytics/bitcoin/",
       "status": "ok",
-      "asof": "2026-12-20T01:15:00+00:00",
-      "net_taker_btc_utc_day": -38.76
+      "asof": "2026-12-20T01:45:00+00:00",
+      "net_taker_btc_utc_day": -107.75
     }
   },
   "errors": [],
   "status": "ok",
   "spot_response_24h": {
-    "status": "watch_only",
-    "imbalance_pct": 1.384,
-    "return_pct_per_1000_abs_net_btc": 0.436,
-    "flow": "net_buy",
-    "pattern": "aligned"
+    "status": "near_balance",
+    "imbalance_pct": 0.465
   }
 }
