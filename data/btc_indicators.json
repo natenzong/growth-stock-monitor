@@ -1,48 +1,43 @@
 {
   "schema": 1,
-  "collected_at": "2026-12-20T18:00:37.220233+00:00",
+  "collected_at": "2026-12-20T18:30:47.535343+00:00",
   "sources": {
     "price": {
       "source": "data/crypto_latest.json",
       "status": "ok",
-      "asof": "2026-12-20T17:59:52.000Z",
-      "btc_usd": 46680,
-      "return_pct_24h": -0.30204
+      "asof": "2026-12-20T18:29:57.000Z",
+      "btc_usd": 46737,
+      "return_pct_24h": 0.05459
     },
     "derivatives": {
       "source": "https://liqwall.com/coins/btc",
-      "status": "ok",
-      "asof": "2026-12-20T17:52:00+00:00",
-      "btc_usd": 46745.0,
-      "long_liquidated_usd_24h": 55100000.0,
-      "short_liquidated_usd_24h": 37900000.0,
-      "binance_funding_pct_8h": -0.0025,
-      "average_funding_pct": -0.0001,
-      "open_interest_usd": 20700000000.0,
-      "oi_change_pct_24h": -2.0
+      "status": "missing",
+      "error": "ValueError: missing or changed source field"
     },
     "spot": {
       "source": "https://fmchart.com/markets/volume-overview/cvd-analytics/bitcoin/",
       "status": "ok",
-      "asof": "2026-12-20T17:55:00+00:00",
-      "taker_buy_btc_24h": 36590.0,
-      "taker_sell_btc_24h": 36120.0,
-      "net_taker_btc_24h": 475.82
+      "asof": "2026-12-20T18:25:00+00:00",
+      "taker_buy_btc_24h": 36290.0,
+      "taker_sell_btc_24h": 35790.0,
+      "net_taker_btc_24h": 501.71
     },
     "day": {
       "source": "https://fmchart.com/markets/volume-overview/cvd-analytics/bitcoin/",
       "status": "ok",
-      "asof": "2026-12-20T17:45:00+00:00",
-      "net_taker_btc_utc_day": 272.84
+      "asof": "2026-12-20T18:15:00+00:00",
+      "net_taker_btc_utc_day": 275.65
     }
   },
-  "errors": [],
-  "status": "ok",
+  "errors": [
+    "derivatives"
+  ],
+  "status": "partial",
   "spot_response_24h": {
     "status": "watch_only",
-    "imbalance_pct": 0.654,
-    "return_pct_per_1000_abs_net_btc": -0.635,
+    "imbalance_pct": 0.696,
+    "return_pct_per_1000_abs_net_btc": 0.109,
     "flow": "net_buy",
-    "pattern": "buying_absorbed"
+    "pattern": "aligned"
   }
 }
