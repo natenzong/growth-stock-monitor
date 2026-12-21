@@ -54,7 +54,7 @@
    "eps_revision_pct": -0.8,
    "method": "next FY EPS sensitivity, fixed review PE",
    "validation": {
-    "checked": "2026-12-21T20:35:28.718713+00:00",
+    "checked": "2026-12-21T21:49:49.803032+00:00",
     "gaps": [],
     "issuer_snapshot": "2026-12-18",
     "issuer": {
@@ -165,7 +165,7 @@
    "eps_revision_pct": 0.14,
    "method": "next FY EPS sensitivity, fixed review PE",
    "validation": {
-    "checked": "2026-12-21T20:35:28.718713+00:00",
+    "checked": "2026-12-21T21:49:49.803032+00:00",
     "gaps": [
      "revenue: no comparable filing",
      "net_income: no comparable filing",
@@ -250,7 +250,7 @@
    "eps_revision_pct": 0.61,
    "method": "next FY EPS sensitivity, fixed review PE",
    "validation": {
-    "checked": "2026-12-21T20:35:28.718713+00:00",
+    "checked": "2026-12-21T21:49:49.803032+00:00",
     "gaps": [],
     "issuer_snapshot": "2026-12-18",
     "issuer": {
@@ -356,7 +356,7 @@
    "eps_revision_pct": 0.06,
    "method": "next FY EPS sensitivity, fixed review PE",
    "validation": {
-    "checked": "2026-12-21T20:35:28.718713+00:00",
+    "checked": "2026-12-21T21:49:49.803032+00:00",
     "gaps": [],
     "issuer_snapshot": "2026-12-18",
     "issuer": {
@@ -464,7 +464,7 @@
    "eps_revision_pct": -0.95,
    "method": "next FY EPS sensitivity, fixed review PE",
    "validation": {
-    "checked": "2026-12-21T20:35:28.718713+00:00",
+    "checked": "2026-12-21T21:49:49.803032+00:00",
     "gaps": [],
     "issuer_snapshot": "2026-12-18",
     "issuer": {
@@ -570,7 +570,7 @@
    "eps_revision_pct": 1.12,
    "method": "next FY EPS sensitivity, fixed review PE",
    "validation": {
-    "checked": "2026-12-21T20:35:28.718713+00:00",
+    "checked": "2026-12-21T21:49:49.803032+00:00",
     "gaps": [],
     "issuer_snapshot": "2026-12-18",
     "issuer": {
@@ -676,7 +676,7 @@
    "eps_revision_pct": -0.08,
    "method": "next FY EPS sensitivity, fixed review PE",
    "validation": {
-    "checked": "2026-12-21T20:35:28.718713+00:00",
+    "checked": "2026-12-21T21:49:49.803032+00:00",
     "gaps": [
      "revenue: no comparable filing",
      "net_income: no comparable filing"
@@ -766,7 +766,7 @@
    "eps_revision_pct": 4.97,
    "method": "next FY EPS sensitivity, fixed review PE",
    "validation": {
-    "checked": "2026-12-21T20:35:28.718713+00:00",
+    "checked": "2026-12-21T21:49:49.803032+00:00",
     "gaps": [],
     "issuer_snapshot": "2026-12-18",
     "issuer": {
@@ -874,7 +874,7 @@
    "eps_revision_pct": -0.83,
    "method": "next FY EPS sensitivity, fixed review PE",
    "validation": {
-    "checked": "2026-12-21T20:35:28.718713+00:00",
+    "checked": "2026-12-21T21:49:49.803032+00:00",
     "gaps": [],
     "issuer_snapshot": "2026-12-18",
     "issuer": {
@@ -982,7 +982,7 @@
    "eps_revision_pct": 7.41,
    "method": "next FY EPS sensitivity, fixed review PE",
    "validation": {
-    "checked": "2026-12-21T20:35:28.718713+00:00",
+    "checked": "2026-12-21T21:49:49.803032+00:00",
     "gaps": [
      "forecast difference"
     ],
@@ -1090,7 +1090,7 @@
    "eps_revision_pct": 0.15,
    "method": "next FY EPS sensitivity, fixed review PE",
    "validation": {
-    "checked": "2026-12-21T20:35:28.718713+00:00",
+    "checked": "2026-12-21T21:49:49.803032+00:00",
     "gaps": [],
     "issuer_snapshot": "2026-12-18",
     "issuer": {
@@ -1196,7 +1196,7 @@
    "eps_revision_pct": 17.55,
    "method": "NAV required",
    "validation": {
-    "checked": "2026-12-21T20:35:28.718713+00:00",
+    "checked": "2026-12-21T21:49:49.803032+00:00",
     "gaps": [
      "net_income: mismatch",
      "forecast difference"
@@ -1298,7 +1298,7 @@
    "eps_revision_pct": -0.23,
    "method": "analyst range and sales multiple, validate business scenarios",
    "validation": {
-    "checked": "2026-12-21T20:35:28.718713+00:00",
+    "checked": "2026-12-21T21:49:49.803032+00:00",
     "gaps": [],
     "issuer_snapshot": "2026-12-18",
     "issuer": {
@@ -1400,7 +1400,7 @@
    "eps_revision_pct": 1.95,
    "method": "analyst range and sales multiple, validate business scenarios",
    "validation": {
-    "checked": "2026-12-21T20:35:28.718713+00:00",
+    "checked": "2026-12-21T21:49:49.803032+00:00",
     "gaps": [
      "forecast difference"
     ],
@@ -1503,7 +1503,7 @@
    "eps_revision_pct": -383.61,
    "method": "analyst range and sales multiple, validate business scenarios",
    "validation": {
-    "checked": "2026-12-21T20:35:28.718713+00:00",
+    "checked": "2026-12-21T21:49:49.803032+00:00",
     "gaps": [
      "revenue: no comparable filing",
      "net_income: no comparable filing"
