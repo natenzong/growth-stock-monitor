@@ -1,47 +1,47 @@
 {
   "schema": 1,
-  "collected_at": "2026-12-21T10:30:29.650429+00:00",
+  "collected_at": "2026-12-21T11:00:35.819736+00:00",
   "sources": {
     "price": {
       "source": "data/crypto_latest.json",
       "status": "ok",
-      "asof": "2026-12-21T10:29:48.000Z",
-      "btc_usd": 45201,
-      "return_pct_24h": -2.45708
+      "asof": "2026-12-21T10:59:59.000Z",
+      "btc_usd": 45136,
+      "return_pct_24h": -2.64253
     },
     "derivatives": {
       "source": "https://liqwall.com/coins/btc",
       "status": "ok",
-      "asof": "2026-12-21T10:22:00+00:00",
-      "btc_usd": 45346.0,
+      "asof": "2026-12-21T10:52:00+00:00",
+      "btc_usd": 45193.0,
       "long_liquidated_usd_24h": 105000000.0,
       "short_liquidated_usd_24h": 38900000.0,
-      "binance_funding_pct_8h": 0.0048,
-      "average_funding_pct": 0.0034,
+      "binance_funding_pct_8h": 0.0061,
+      "average_funding_pct": 0.0047,
       "open_interest_usd": 20400000000.0,
-      "oi_change_pct_24h": 0.7
+      "oi_change_pct_24h": 0.8
     },
     "spot": {
       "source": "https://fmchart.com/markets/volume-overview/cvd-analytics/bitcoin/",
       "status": "ok",
-      "asof": "2026-12-21T10:25:00+00:00",
-      "taker_buy_btc_24h": 47180.0,
-      "taker_sell_btc_24h": 49740.0,
-      "net_taker_btc_24h": -2566.06
+      "asof": "2026-12-21T10:55:00+00:00",
+      "taker_buy_btc_24h": 47470.0,
+      "taker_sell_btc_24h": 50420.0,
+      "net_taker_btc_24h": -2945.18
     },
     "day": {
       "source": "https://fmchart.com/markets/volume-overview/cvd-analytics/bitcoin/",
       "status": "ok",
-      "asof": "2026-12-21T10:15:00+00:00",
-      "net_taker_btc_utc_day": -2363.25
+      "asof": "2026-12-21T10:45:00+00:00",
+      "net_taker_btc_utc_day": -2483.59
     }
   },
   "errors": [],
   "status": "ok",
   "spot_response_24h": {
     "status": "watch_only",
-    "imbalance_pct": -2.648,
-    "return_pct_per_1000_abs_net_btc": -0.958,
+    "imbalance_pct": -3.009,
+    "return_pct_per_1000_abs_net_btc": -0.897,
     "flow": "net_sell",
     "pattern": "aligned"
   }
