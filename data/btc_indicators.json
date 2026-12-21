@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "collected_at": "2026-12-21T22:29:33.377385+00:00",
+  "collected_at": "2026-12-21T22:30:27.850111+00:00",
   "sources": {
     "price": {
       "source": "data/crypto_latest.json",
