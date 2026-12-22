@@ -1,6 +1,6 @@
 {
  "session": "2026-12-22",
- "quote_batch": "2026-12-22T19:05:31.414199+00:00",
+ "quote_batch": "2026-12-22T19:35:35.165791+00:00",
  "source": "Yahoo Finance via yfinance. Retrieval date is not estimate revision date. Analyst low/median/high are not intrinsic values. Verify ADR, split, currency and earnings changes.",
  "review": [
   "ANT",
@@ -50,28 +50,10 @@
     "vs200": -18.94,
     "relative_volume": 0.75
    },
-   "price": 137.89999389648438,
-   "bar": "2026-12-22T19:05:00+00:00",
-   "flags": [
-    "down_3pct",
-    "review_valuation"
-   ],
-   "target_returns_pct": [
-    5.15,
-    43.22,
-    88.54
-   ],
    "eps_revision_pct": -0.8,
    "method": "next FY EPS sensitivity, fixed review PE",
-   "next_fy_pe": 19.56,
-   "sensitivity_usd": [
-    124.06,
-    155.07,
-    186.08
-   ],
-   "screen_gap_pct": 12.45,
    "validation": {
-    "checked": "2026-12-22T19:05:33.337545+00:00",
+    "checked": "2026-12-22T19:35:36.485118+00:00",
     "gaps": [],
     "issuer_snapshot": "2026-12-18",
     "issuer": {
@@ -109,16 +91,34 @@
      "eps": 7.05,
      "within_5pct": true
     },
-    "quote_batch": "2026-12-22T19:05:31.414199+00:00",
+    "quote_batch": "2026-12-22T19:35:35.165791+00:00",
     "stress": {
      "pe_if_eps_falls_pct": {
-      "25": 26.09,
-      "50": 39.13,
-      "75": 78.26
+      "25": 26.22,
+      "50": 39.34,
+      "75": 78.67
      },
-     "provider_fcf_yield_pct": 1.568
+     "provider_fcf_yield_pct": 1.559
     }
-   }
+   },
+   "price": 138.6300048828125,
+   "bar": "2026-12-22T19:35:00+00:00",
+   "flags": [
+    "down_3pct",
+    "review_valuation"
+   ],
+   "target_returns_pct": [
+    4.59,
+    42.47,
+    87.55
+   ],
+   "next_fy_pe": 19.67,
+   "sensitivity_usd": [
+    124.06,
+    155.07,
+    186.08
+   ],
+   "screen_gap_pct": 11.86
   },
   "ASML": {
    "symbol": "ASML",
@@ -161,28 +161,10 @@
     "vs200": -11.48,
     "relative_volume": 0.76
    },
-   "price": 1346.6199951171875,
-   "bar": "2026-12-22T19:05:00+00:00",
-   "flags": [
-    "down_3pct",
-    "review_valuation"
-   ],
-   "target_returns_pct": [
-    -38.5,
-    53.01,
-    108.95
-   ],
    "eps_revision_pct": 0.14,
    "method": "next FY EPS sensitivity, fixed review PE",
-   "next_fy_pe": 22.06,
-   "sensitivity_usd": [
-    1074.36,
-    1342.96,
-    1611.55
-   ],
-   "screen_gap_pct": -0.27,
    "validation": {
-    "checked": "2026-12-22T19:05:33.337545+00:00",
+    "checked": "2026-12-22T19:35:36.485118+00:00",
     "gaps": [
      "revenue: no comparable filing",
      "net_income: no comparable filing",
@@ -198,15 +180,33 @@
     "filing_snapshot": "2026-12-18",
     "quarter": {},
     "forecast_source": "https://stockanalysis.com/stocks/asml/forecast/",
-    "quote_batch": "2026-12-22T19:05:31.414199+00:00",
+    "quote_batch": "2026-12-22T19:35:35.165791+00:00",
     "stress": {
      "pe_if_eps_falls_pct": {
-      "25": 29.41,
-      "50": 44.12,
-      "75": 88.24
+      "25": 29.44,
+      "50": 44.16,
+      "75": 88.31
      }
     }
-   }
+   },
+   "price": 1347.75,
+   "bar": "2026-12-22T19:35:00+00:00",
+   "flags": [
+    "down_3pct",
+    "review_valuation"
+   ],
+   "target_returns_pct": [
+    -38.55,
+    52.88,
+    108.77
+   ],
+   "next_fy_pe": 22.08,
+   "sensitivity_usd": [
+    1074.36,
+    1342.96,
+    1611.55
+   ],
+   "screen_gap_pct": -0.36
   },
   "LLY": {
    "symbol": "LLY",
@@ -247,25 +247,10 @@
     "vs200": 14.16,
     "relative_volume": 1.16
    },
-   "price": 1324.875,
-   "bar": "2026-12-22T19:05:00+00:00",
-   "flags": [],
-   "target_returns_pct": [
-    -27.54,
-    20.77,
-    35.48
-   ],
    "eps_revision_pct": 0.04,
    "method": "next FY EPS sensitivity, fixed review PE",
-   "next_fy_pe": 26.03,
-   "sensitivity_usd": [
-    1017.79,
-    1272.24,
-    1526.69
-   ],
-   "screen_gap_pct": -3.97,
    "validation": {
-    "checked": "2026-12-22T19:05:33.337545+00:00",
+    "checked": "2026-12-22T19:35:36.485118+00:00",
     "gaps": [],
     "issuer_snapshot": "2026-12-18",
     "issuer": {
@@ -303,16 +288,31 @@
      "eps": 51.11,
      "within_5pct": true
     },
-    "quote_batch": "2026-12-22T19:05:31.414199+00:00",
+    "quote_batch": "2026-12-22T19:35:35.165791+00:00",
     "stress": {
      "pe_if_eps_falls_pct": {
-      "25": 34.71,
-      "50": 52.07,
-      "75": 104.14
+      "25": 34.6,
+      "50": 51.9,
+      "75": 103.8
      },
-     "provider_fcf_yield_pct": 0.792
+     "provider_fcf_yield_pct": 0.794
     }
-   }
+   },
+   "price": 1320.550048828125,
+   "bar": "2026-12-22T19:35:00+00:00",
+   "flags": [],
+   "target_returns_pct": [
+    -27.3,
+    21.16,
+    35.93
+   ],
+   "next_fy_pe": 25.95,
+   "sensitivity_usd": [
+    1017.79,
+    1272.24,
+    1526.69
+   ],
+   "screen_gap_pct": -3.66
   },
   "ISRG": {
    "symbol": "ISRG",
@@ -353,25 +353,10 @@
     "vs200": 2.33,
     "relative_volume": 0.84
    },
-   "price": 429.8800048828125,
-   "bar": "2026-12-22T19:05:00+00:00",
-   "flags": [],
-   "target_returns_pct": [
-    -24.63,
-    16.31,
-    59.35
-   ],
    "eps_revision_pct": 0.06,
    "method": "next FY EPS sensitivity, fixed review PE",
-   "next_fy_pe": 34.46,
-   "sensitivity_usd": [
-    329.37,
-    411.71,
-    494.05
-   ],
-   "screen_gap_pct": -4.23,
    "validation": {
-    "checked": "2026-12-22T19:05:33.337545+00:00",
+    "checked": "2026-12-22T19:35:36.485118+00:00",
     "gaps": [],
     "issuer_snapshot": "2026-12-18",
     "issuer": {
@@ -409,16 +394,31 @@
      "eps": 12.48,
      "within_5pct": true
     },
-    "quote_batch": "2026-12-22T19:05:31.414199+00:00",
+    "quote_batch": "2026-12-22T19:35:35.165791+00:00",
     "stress": {
      "pe_if_eps_falls_pct": {
       "25": 45.94,
       "50": 68.91,
-      "75": 137.83
+      "75": 137.81
      },
      "provider_fcf_yield_pct": 2.305
     }
-   }
+   },
+   "price": 429.8399963378906,
+   "bar": "2026-12-22T19:35:00+00:00",
+   "flags": [],
+   "target_returns_pct": [
+    -24.62,
+    16.32,
+    59.36
+   ],
+   "next_fy_pe": 34.45,
+   "sensitivity_usd": [
+    329.37,
+    411.71,
+    494.05
+   ],
+   "screen_gap_pct": -4.22
   },
   "ETN": {
    "symbol": "ETN",
@@ -459,25 +459,10 @@
     "vs200": -14.2,
     "relative_volume": 0.72
    },
-   "price": 329.19000244140625,
-   "bar": "2026-12-22T19:05:00+00:00",
-   "flags": [],
-   "target_returns_pct": [
-    1.16,
-    35.69,
-    68.9
-   ],
    "eps_revision_pct": -1.1,
    "method": "next FY EPS sensitivity, fixed review PE",
-   "next_fy_pe": 20.12,
-   "sensitivity_usd": [
-    248.67,
-    310.84,
-    373.01
-   ],
-   "screen_gap_pct": -5.57,
    "validation": {
-    "checked": "2026-12-22T19:05:33.337545+00:00",
+    "checked": "2026-12-22T19:35:36.485118+00:00",
     "gaps": [],
     "issuer_snapshot": "2026-12-18",
     "issuer": {
@@ -515,16 +500,31 @@
      "eps": 16.36,
      "within_5pct": true
     },
-    "quote_batch": "2026-12-22T19:05:31.414199+00:00",
+    "quote_batch": "2026-12-22T19:35:35.165791+00:00",
     "stress": {
      "pe_if_eps_falls_pct": {
-      "25": 26.83,
-      "50": 40.24,
-      "75": 80.49
+      "25": 26.81,
+      "50": 40.21,
+      "75": 80.42
      },
-     "provider_fcf_yield_pct": 2.373
+     "provider_fcf_yield_pct": 2.375
     }
-   }
+   },
+   "price": 328.9049987792969,
+   "bar": "2026-12-22T19:35:00+00:00",
+   "flags": [],
+   "target_returns_pct": [
+    1.25,
+    35.81,
+    69.05
+   ],
+   "next_fy_pe": 20.1,
+   "sensitivity_usd": [
+    248.67,
+    310.84,
+    373.01
+   ],
+   "screen_gap_pct": -5.49
   },
   "GEV": {
    "symbol": "GEV",
@@ -565,25 +565,10 @@
     "vs200": -12.95,
     "relative_volume": 0.63
    },
-   "price": 799.4000244140625,
-   "bar": "2026-12-22T19:05:00+00:00",
-   "flags": [],
-   "target_returns_pct": [
-    -37.7,
-    37.6,
-    75.13
-   ],
    "eps_revision_pct": 0.05,
    "method": "next FY EPS sensitivity, fixed review PE",
-   "next_fy_pe": 30.46,
-   "sensitivity_usd": [
-    566.94,
-    708.67,
-    850.41
-   ],
-   "screen_gap_pct": -11.35,
    "validation": {
-    "checked": "2026-12-22T19:05:33.337545+00:00",
+    "checked": "2026-12-22T19:35:36.485118+00:00",
     "gaps": [],
     "issuer_snapshot": "2026-12-18",
     "issuer": {
@@ -621,16 +606,31 @@
      "eps": 26.52,
      "within_5pct": true
     },
-    "quote_batch": "2026-12-22T19:05:31.414199+00:00",
+    "quote_batch": "2026-12-22T19:35:35.165791+00:00",
     "stress": {
      "pe_if_eps_falls_pct": {
-      "25": 40.61,
-      "50": 60.91,
-      "75": 121.83
+      "25": 40.53,
+      "50": 60.8,
+      "75": 121.59
      },
-     "provider_fcf_yield_pct": 10.445
+     "provider_fcf_yield_pct": 10.465
     }
-   }
+   },
+   "price": 797.8699951171875,
+   "bar": "2026-12-22T19:35:00+00:00",
+   "flags": [],
+   "target_returns_pct": [
+    -37.58,
+    37.87,
+    75.47
+   ],
+   "next_fy_pe": 30.4,
+   "sensitivity_usd": [
+    566.94,
+    708.67,
+    850.41
+   ],
+   "screen_gap_pct": -11.18
   },
   "CEG": {
    "symbol": "CEG",
@@ -671,25 +671,10 @@
     "vs200": 2.77,
     "relative_volume": 0.79
    },
-   "price": 278.9700012207031,
-   "bar": "2026-12-22T19:05:00+00:00",
-   "flags": [],
-   "target_returns_pct": [
-    -14.69,
-    23.67,
-    43.38
-   ],
    "eps_revision_pct": -0.0,
    "method": "next FY EPS sensitivity, fixed review PE",
-   "next_fy_pe": 20.85,
-   "sensitivity_usd": [
-    192.71,
-    240.88,
-    289.06
-   ],
-   "screen_gap_pct": -13.65,
    "validation": {
-    "checked": "2026-12-22T19:05:33.337545+00:00",
+    "checked": "2026-12-22T19:35:36.485118+00:00",
     "gaps": [
      "revenue: no comparable filing",
      "net_income: no comparable filing"
@@ -709,16 +694,31 @@
      "eps": 13.38,
      "within_5pct": true
     },
-    "quote_batch": "2026-12-22T19:05:31.414199+00:00",
+    "quote_batch": "2026-12-22T19:35:35.165791+00:00",
     "stress": {
      "pe_if_eps_falls_pct": {
-      "25": 27.79,
-      "50": 41.69,
-      "75": 83.38
+      "25": 27.73,
+      "50": 41.6,
+      "75": 83.2
      },
-     "provider_fcf_yield_pct": -5.479
+     "provider_fcf_yield_pct": -5.491
     }
-   }
+   },
+   "price": 278.3599853515625,
+   "bar": "2026-12-22T19:35:00+00:00",
+   "flags": [],
+   "target_returns_pct": [
+    -14.5,
+    23.94,
+    43.7
+   ],
+   "next_fy_pe": 20.8,
+   "sensitivity_usd": [
+    192.71,
+    240.88,
+    289.06
+   ],
+   "screen_gap_pct": -13.46
   },
   "NVDA": {
    "symbol": "NVDA",
@@ -759,28 +759,10 @@
     "vs200": -28.9,
     "relative_volume": 1.04
    },
-   "price": 135.41009521484375,
-   "bar": "2026-12-22T19:05:00+00:00",
-   "flags": [
-    "down_3pct",
-    "review_valuation"
-   ],
-   "target_returns_pct": [
-    -0.3,
-    69.85,
-    158.47
-   ],
    "eps_revision_pct": 4.97,
    "method": "next FY EPS sensitivity, fixed review PE",
-   "next_fy_pe": 8.15,
-   "sensitivity_usd": [
-    265.96,
-    332.45,
-    398.94
-   ],
-   "screen_gap_pct": 145.51,
    "validation": {
-    "checked": "2026-12-22T19:05:33.337545+00:00",
+    "checked": "2026-12-22T19:35:36.485118+00:00",
     "gaps": [],
     "issuer_snapshot": "2026-12-18",
     "issuer": {
@@ -818,7 +800,7 @@
      "eps": 16.62,
      "within_5pct": true
     },
-    "quote_batch": "2026-12-22T19:05:31.414199+00:00",
+    "quote_batch": "2026-12-22T19:35:35.165791+00:00",
     "stress": {
      "pe_if_eps_falls_pct": {
       "25": 10.86,
@@ -827,7 +809,25 @@
      },
      "provider_fcf_yield_pct": 2.38
     }
-   }
+   },
+   "price": 135.3988037109375,
+   "bar": "2026-12-22T19:35:00+00:00",
+   "flags": [
+    "down_3pct",
+    "review_valuation"
+   ],
+   "target_returns_pct": [
+    -0.29,
+    69.87,
+    158.5
+   ],
+   "next_fy_pe": 8.15,
+   "sensitivity_usd": [
+    265.96,
+    332.45,
+    398.94
+   ],
+   "screen_gap_pct": 145.53
   },
   "MU": {
    "symbol": "MU",
@@ -868,28 +868,10 @@
     "vs200": -0.3,
     "relative_volume": 0.85
    },
-   "price": 771.8599853515625,
-   "bar": "2026-12-22T19:05:00+00:00",
-   "flags": [
-    "down_3pct",
-    "review_valuation"
-   ],
-   "target_returns_pct": [
-    -53.23,
-    55.47,
-    288.67
-   ],
    "eps_revision_pct": -1.2,
    "method": "next FY EPS sensitivity, fixed review PE",
-   "next_fy_pe": 3.74,
-   "sensitivity_usd": [
-    825.25,
-    1031.57,
-    1237.88
-   ],
-   "screen_gap_pct": 33.65,
    "validation": {
-    "checked": "2026-12-22T19:05:33.337545+00:00",
+    "checked": "2026-12-22T19:35:36.485118+00:00",
     "gaps": [],
     "issuer_snapshot": "2026-12-18",
     "issuer": {
@@ -927,16 +909,34 @@
      "eps": 206.31,
      "within_5pct": true
     },
-    "quote_batch": "2026-12-22T19:05:31.414199+00:00",
+    "quote_batch": "2026-12-22T19:35:35.165791+00:00",
     "stress": {
      "pe_if_eps_falls_pct": {
       "25": 4.99,
-      "50": 7.48,
-      "75": 14.96
+      "50": 7.49,
+      "75": 14.98
      },
-     "provider_fcf_yield_pct": 5.423
+     "provider_fcf_yield_pct": 5.418
     }
-   }
+   },
+   "price": 772.5599975585938,
+   "bar": "2026-12-22T19:35:00+00:00",
+   "flags": [
+    "down_3pct",
+    "review_valuation"
+   ],
+   "target_returns_pct": [
+    -53.27,
+    55.33,
+    288.32
+   ],
+   "next_fy_pe": 3.74,
+   "sensitivity_usd": [
+    825.25,
+    1031.57,
+    1237.88
+   ],
+   "screen_gap_pct": 33.53
   },
   "DELL": {
    "symbol": "DELL",
@@ -977,27 +977,10 @@
     "vs200": -3.24,
     "relative_volume": 0.54
    },
-   "price": 346.2300109863281,
-   "bar": "2026-12-22T19:05:00+00:00",
-   "flags": [
-    "review_valuation"
-   ],
-   "target_returns_pct": [
-    -6.13,
-    44.41,
-    102.18
-   ],
    "eps_revision_pct": 7.41,
    "method": "next FY EPS sensitivity, fixed review PE",
-   "next_fy_pe": 11.32,
-   "sensitivity_usd": [
-    244.76,
-    305.95,
-    367.14
-   ],
-   "screen_gap_pct": -11.63,
    "validation": {
-    "checked": "2026-12-22T19:05:33.337545+00:00",
+    "checked": "2026-12-22T19:35:36.485118+00:00",
     "gaps": [
      "forecast difference"
     ],
@@ -1037,16 +1020,33 @@
      "eps": 34.93,
      "within_5pct": false
     },
-    "quote_batch": "2026-12-22T19:05:31.414199+00:00",
+    "quote_batch": "2026-12-22T19:35:35.165791+00:00",
     "stress": {
      "pe_if_eps_falls_pct": {
       "25": 15.09,
-      "50": 22.63,
-      "75": 45.27
+      "50": 22.64,
+      "75": 45.28
      },
-     "provider_fcf_yield_pct": 2.382
+     "provider_fcf_yield_pct": 2.381
     }
-   }
+   },
+   "price": 346.29998779296875,
+   "bar": "2026-12-22T19:35:00+00:00",
+   "flags": [
+    "review_valuation"
+   ],
+   "target_returns_pct": [
+    -6.15,
+    44.38,
+    102.14
+   ],
+   "next_fy_pe": 11.32,
+   "sensitivity_usd": [
+    244.76,
+    305.95,
+    367.14
+   ],
+   "screen_gap_pct": -11.65
   },
   "IBM": {
    "symbol": "IBM",
@@ -1087,25 +1087,10 @@
     "vs200": 14.62,
     "relative_volume": 0.9
    },
-   "price": 282.0299072265625,
-   "bar": "2026-12-22T19:05:00+00:00",
-   "flags": [],
-   "target_returns_pct": [
-    -38.3,
-    -3.29,
-    22.33
-   ],
    "eps_revision_pct": 0.15,
    "method": "next FY EPS sensitivity, fixed review PE",
-   "next_fy_pe": 21.27,
-   "sensitivity_usd": [
-    190.93,
-    238.66,
-    286.39
-   ],
-   "screen_gap_pct": -15.38,
    "validation": {
-    "checked": "2026-12-22T19:05:33.337545+00:00",
+    "checked": "2026-12-22T19:35:36.485118+00:00",
     "gaps": [],
     "issuer_snapshot": "2026-12-18",
     "issuer": {
@@ -1143,16 +1128,31 @@
      "eps": 13.26,
      "within_5pct": true
     },
-    "quote_batch": "2026-12-22T19:05:31.414199+00:00",
+    "quote_batch": "2026-12-22T19:35:35.165791+00:00",
     "stress": {
      "pe_if_eps_falls_pct": {
-      "25": 28.36,
-      "50": 42.54,
-      "75": 85.08
+      "25": 28.25,
+      "50": 42.38,
+      "75": 84.76
      },
-     "provider_fcf_yield_pct": 4.635
+     "provider_fcf_yield_pct": 4.653
     }
-   }
+   },
+   "price": 280.9599914550781,
+   "bar": "2026-12-22T19:35:00+00:00",
+   "flags": [],
+   "target_returns_pct": [
+    -38.07,
+    -2.92,
+    22.79
+   ],
+   "next_fy_pe": 21.19,
+   "sensitivity_usd": [
+    190.93,
+    238.66,
+    286.39
+   ],
+   "screen_gap_pct": -15.06
   },
   "MSTR": {
    "symbol": "MSTR",
@@ -1193,23 +1193,10 @@
     "vs200": -53.92,
     "relative_volume": 1.13
    },
-   "price": 58.04999923706055,
-   "bar": "2026-12-22T19:05:00+00:00",
-   "flags": [],
-   "target_returns_pct": [
-    29.2,
-    210.08,
-    649.35
-   ],
    "eps_revision_pct": 17.55,
    "method": "NAV required",
-   "stages": {
-    "53": -8.7,
-    "45": -22.48,
-    "35": -39.71
-   },
    "validation": {
-    "checked": "2026-12-22T19:05:33.337545+00:00",
+    "checked": "2026-12-22T19:35:36.485118+00:00",
     "gaps": [
      "net_income: mismatch",
      "forecast difference"
@@ -1250,10 +1237,23 @@
      "eps": 17.24,
      "within_5pct": false
     },
-    "quote_batch": "2026-12-22T19:05:31.414199+00:00",
+    "quote_batch": "2026-12-22T19:35:35.165791+00:00",
     "stress": {
-     "provider_fcf_yield_pct": -12.814
+     "provider_fcf_yield_pct": -12.745
     }
+   },
+   "price": 58.3650016784668,
+   "bar": "2026-12-22T19:35:00+00:00",
+   "flags": [],
+   "target_returns_pct": [
+    28.5,
+    208.4,
+    645.31
+   ],
+   "stages": {
+    "53": -9.19,
+    "45": -22.9,
+    "35": -40.03
    }
   },
   "TSLA": {
@@ -1295,19 +1295,10 @@
     "vs200": 3.29,
     "relative_volume": 0.73
    },
-   "price": 392.5249938964844,
-   "bar": "2026-12-22T19:05:00+00:00",
-   "flags": [],
-   "target_returns_pct": [
-    -67.36,
-    9.55,
-    52.86
-   ],
    "eps_revision_pct": 0.05,
    "method": "analyst range and sales multiple, validate business scenarios",
-   "price_sales": 14.98,
    "validation": {
-    "checked": "2026-12-22T19:05:33.337545+00:00",
+    "checked": "2026-12-22T19:35:36.485118+00:00",
     "gaps": [],
     "issuer_snapshot": "2026-12-18",
     "issuer": {
@@ -1345,16 +1336,25 @@
      "eps": 2.16,
      "within_5pct": true
     },
-    "quote_batch": "2026-12-22T19:05:31.414199+00:00",
+    "quote_batch": "2026-12-22T19:35:35.165791+00:00",
     "stress": {
      "implied_pe_at_net_margin_pct": {
-      "10": 149.8,
-      "20": 74.9,
-      "30": 49.93
+      "10": 149.7,
+      "20": 74.85,
+      "30": 49.9
      },
      "provider_fcf_yield_pct": 0.336
     }
-   }
+   },
+   "price": 392.1300048828125,
+   "bar": "2026-12-22T19:35:00+00:00",
+   "flags": [],
+   "target_returns_pct": [
+    -67.33,
+    9.66,
+    53.01
+   ],
+   "price_sales": 14.97
   },
   "SPCX": {
    "symbol": "SPCX",
@@ -1397,19 +1397,10 @@
     "vs200": 5.52,
     "relative_volume": 0.93
    },
-   "price": 149.90499877929688,
-   "bar": "2026-12-22T19:05:00+00:00",
-   "flags": [],
-   "target_returns_pct": [
-    -53.3,
-    56.77,
-    433.67
-   ],
    "eps_revision_pct": -5.29,
    "method": "analyst range and sales multiple, validate business scenarios",
-   "price_sales": 63.54,
    "validation": {
-    "checked": "2026-12-22T19:05:33.337545+00:00",
+    "checked": "2026-12-22T19:35:36.485118+00:00",
     "gaps": [
      "forecast difference"
     ],
@@ -1449,15 +1440,24 @@
      "eps": 3.33,
      "within_5pct": false
     },
-    "quote_batch": "2026-12-22T19:05:31.414199+00:00",
+    "quote_batch": "2026-12-22T19:35:35.165791+00:00",
     "stress": {
      "implied_pe_at_net_margin_pct": {
-      "10": 635.4,
-      "20": 317.7,
-      "30": 211.8
+      "10": 638.6,
+      "20": 319.3,
+      "30": 212.87
      }
     }
-   }
+   },
+   "price": 150.66000366210938,
+   "bar": "2026-12-22T19:35:00+00:00",
+   "flags": [],
+   "target_returns_pct": [
+    -53.54,
+    55.98,
+    431.0
+   ],
+   "price_sales": 63.86
   },
   "ANT": {
    "symbol": "ANT",
@@ -1500,21 +1500,10 @@
     "vs200": 31.5,
     "relative_volume": 0.97
    },
-   "price": 136.4799041748047,
-   "bar": "2026-12-22T19:05:00+00:00",
-   "flags": [
-    "down_3pct"
-   ],
-   "target_returns_pct": [
-    -34.06,
-    9.91,
-    119.81
-   ],
    "eps_revision_pct": -388.67,
    "method": "analyst range and sales multiple, validate business scenarios",
-   "price_sales": 51.71,
    "validation": {
-    "checked": "2026-12-22T19:05:33.337545+00:00",
+    "checked": "2026-12-22T19:35:36.485118+00:00",
     "gaps": [
      "revenue: no comparable filing",
      "net_income: no comparable filing",
@@ -1535,15 +1524,26 @@
      "eps": -0.39,
      "within_5pct": false
     },
-    "quote_batch": "2026-12-22T19:05:31.414199+00:00",
+    "quote_batch": "2026-12-22T19:35:35.165791+00:00",
     "stress": {
      "implied_pe_at_net_margin_pct": {
-      "10": 517.1,
-      "20": 258.55,
-      "30": 172.37
+      "10": 517.3,
+      "20": 258.65,
+      "30": 172.43
      }
     }
-   }
+   },
+   "price": 136.5500030517578,
+   "bar": "2026-12-22T19:35:00+00:00",
+   "flags": [
+    "down_3pct"
+   ],
+   "target_returns_pct": [
+    -34.09,
+    9.85,
+    119.7
+   ],
+   "price_sales": 51.73
   }
  },
  "gaps": {},
