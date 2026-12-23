@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "collected_at": "2026-12-23T17:30:41.668051+00:00",
+  "collected_at": "2026-12-23T18:00:41.127466+00:00",
   "indicators": {
     "whale_balance": {
       "status": "ok",
-      "retrieved": "2026-12-23T12:00:38.380222+00:00",
+      "retrieved": "2026-12-23T18:00:41.127466+00:00",
       "source": "https://charts.bgeometrics.com/files/coin_10k_1k.json",
       "cohort": "addresses holding 1000 to 10000 BTC",
       "unit": "BTC",
@@ -18,7 +18,7 @@
     },
     "mvrv": {
       "status": "ok",
-      "retrieved": "2026-12-23T12:00:38.380222+00:00",
+      "retrieved": "2026-12-23T18:00:41.127466+00:00",
       "source": "https://algoros.ai/bitcoin/mvrv-realized-price/",
       "date": "2026-12-22",
       "ratio": 0.964,
@@ -27,7 +27,7 @@
     },
     "stablecoins": {
       "status": "ok",
-      "retrieved": "2026-12-23T12:00:38.380222+00:00",
+      "retrieved": "2026-12-23T18:00:41.127466+00:00",
       "sources": [
         "https://stablecoins.llama.fi/stablecoincharts/all?stablecoin=1",
         "https://stablecoins.llama.fi/stablecoincharts/all?stablecoin=2"
@@ -60,18 +60,18 @@
     },
     "cme_basis": {
       "status": "ok",
-      "retrieved": "2026-12-23T17:30:41.668051+00:00",
+      "retrieved": "2026-12-23T18:00:41.127466+00:00",
       "sources": [
         "https://query1.finance.yahoo.com/v8/finance/chart/BTCF27.CME?range=5d&interval=1h",
         "https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD?range=5d&interval=5m"
       ],
       "contract": "BTCF27.CME",
-      "futures_usd": 47055.0,
-      "spot_usd": 46825.01,
-      "futures_asof": "2026-12-23T17:20:19+00:00",
-      "spot_asof": "2026-12-23T17:20:00+00:00",
-      "basis_usd": 229.99,
-      "basis_pct": 0.4912,
+      "futures_usd": 47255.0,
+      "spot_usd": 47027.98,
+      "futures_asof": "2026-12-23T17:50:40+00:00",
+      "spot_asof": "2026-12-23T17:50:00+00:00",
+      "basis_usd": 227.02,
+      "basis_pct": 0.4827,
       "method": "raw next-calendar-month premium, not annualized or official settlement"
     }
   },
