@@ -1,45 +1,45 @@
 {
   "schema": 1,
-  "collected_at": "2026-12-23T18:00:41.036930+00:00",
+  "collected_at": "2026-12-23T18:30:30.529137+00:00",
   "sources": {
     "price": {
       "source": "data/crypto_latest.json",
       "status": "ok",
-      "asof": "2026-12-23T17:59:52.000Z",
-      "btc_usd": 46810,
-      "return_pct_24h": 3.9631
+      "asof": "2026-12-23T18:29:53.000Z",
+      "btc_usd": 46897,
+      "return_pct_24h": 3.87274
     },
     "derivatives": {
       "source": "https://liqwall.com/coins/btc",
       "status": "ok",
-      "asof": "2026-12-23T17:52:00+00:00",
-      "btc_usd": 46757.0,
-      "long_liquidated_usd_24h": 87400000.0,
+      "asof": "2026-12-23T18:22:00+00:00",
+      "btc_usd": 46847.0,
+      "long_liquidated_usd_24h": 87500000.0,
       "short_liquidated_usd_24h": 160000000.0,
       "binance_funding_pct_8h": 0.01,
-      "average_funding_pct": 0.0084,
+      "average_funding_pct": 0.0076,
       "open_interest_usd": 21400000000.0,
-      "oi_change_pct_24h": 0.9
+      "oi_change_pct_24h": 0.5
     },
     "spot": {
       "source": "https://fmchart.com/markets/volume-overview/cvd-analytics/bitcoin/",
       "status": "ok",
-      "asof": "2026-12-23T17:55:00+00:00",
-      "taker_buy_btc_24h": 77970.0,
-      "taker_sell_btc_24h": 78290.0,
-      "net_taker_btc_24h": -326.68
+      "asof": "2026-12-23T18:25:00+00:00",
+      "taker_buy_btc_24h": 77980.0,
+      "taker_sell_btc_24h": 78300.0,
+      "net_taker_btc_24h": -317.28
     },
     "day": {
       "source": "https://fmchart.com/markets/volume-overview/cvd-analytics/bitcoin/",
       "status": "ok",
-      "asof": "2026-12-23T17:45:00+00:00",
-      "net_taker_btc_utc_day": -3608.68
+      "asof": "2026-12-23T18:15:00+00:00",
+      "net_taker_btc_utc_day": -3848.05
     }
   },
   "errors": [],
   "status": "ok",
   "spot_response_24h": {
     "status": "near_balance",
-    "imbalance_pct": -0.209
+    "imbalance_pct": -0.203
   }
 }
