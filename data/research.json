@@ -1,14 +1,15 @@
 {
- "session": "2026-12-22",
- "quote_batch": "2026-12-22T20:35:28.265551+00:00",
+ "session": "2026-12-23",
+ "quote_batch": "2026-12-23T14:35:34.765395+00:00",
  "source": "Yahoo Finance via yfinance. Retrieval date is not estimate revision date. Analyst low/median/high are not intrinsic values. Verify ADR, split, currency and earnings changes.",
  "review": [
+  "MSTR",
   "ANT",
   "KLAC",
-  "NVDA",
-  "ASML",
   "MU",
-  "DELL"
+  "ASML",
+  "DELL",
+  "NVDA"
  ],
  "rows": {
   "KLAC": {
@@ -17,16 +18,16 @@
     "Process control intensity",
     "wafer fab orders, China controls"
    ],
-   "retrieved": "2026-12-22T19:05:32.222001+00:00",
+   "retrieved": "2026-12-23T14:35:35.762020+00:00",
    "gaps": [],
    "name": "KLA Corporation",
    "report_currency": "USD",
    "freeCashflow": 2816840192.0,
    "operatingMargins": 0.4264,
-   "currentPrice": 137.9,
+   "currentPrice": 135.365,
    "numberOfAnalystOpinions": 26.0,
    "sales_ttm": 14505794560.0,
-   "shares": 1302962372.0377085,
+   "shares": 1302962457.7106342,
    "analyst_range_usd": [
     145.0,
     197.5,
@@ -44,16 +45,33 @@
    "estimate_count": 23.0,
    "eps_30d_ago": 7.10537,
    "technicals": {
-    "asof": 1797886801,
-    "drawdown": -52.16,
-    "vs50": -3.01,
-    "vs200": -18.94,
-    "relative_volume": 0.75
+    "asof": 1797973201,
+    "drawdown": -54.97,
+    "vs50": -8.12,
+    "vs200": -23.73,
+    "relative_volume": 0.91
    },
+   "price": 135.36500549316406,
+   "bar": "2026-12-23T14:35:00+00:00",
+   "flags": [
+    "review_valuation"
+   ],
+   "target_returns_pct": [
+    7.12,
+    45.9,
+    92.07
+   ],
    "eps_revision_pct": -0.8,
    "method": "next FY EPS sensitivity, fixed review PE",
+   "next_fy_pe": 19.2,
+   "sensitivity_usd": [
+    124.06,
+    155.07,
+    186.08
+   ],
+   "screen_gap_pct": 14.56,
    "validation": {
-    "checked": "2026-12-22T20:35:29.210815+00:00",
+    "checked": "2026-12-23T14:35:36.940800+00:00",
     "gaps": [],
     "issuer_snapshot": "2026-12-18",
     "issuer": {
@@ -91,34 +109,16 @@
      "eps": 7.05,
      "within_5pct": true
     },
-    "quote_batch": "2026-12-22T20:35:28.265551+00:00",
+    "quote_batch": "2026-12-23T14:35:34.765395+00:00",
     "stress": {
      "pe_if_eps_falls_pct": {
-      "25": 26.1,
-      "50": 39.15,
-      "75": 78.29
+      "25": 25.61,
+      "50": 38.41,
+      "75": 76.82
      },
-     "provider_fcf_yield_pct": 1.567
+     "provider_fcf_yield_pct": 1.597
     }
-   },
-   "price": 137.9600067138672,
-   "bar": "2026-12-22T20:35:00+00:00",
-   "flags": [
-    "down_3pct",
-    "review_valuation"
-   ],
-   "target_returns_pct": [
-    5.1,
-    43.16,
-    88.46
-   ],
-   "next_fy_pe": 19.57,
-   "sensitivity_usd": [
-    124.06,
-    155.07,
-    186.08
-   ],
-   "screen_gap_pct": 12.4
+   }
   },
   "ASML": {
    "symbol": "ASML",
@@ -126,20 +126,20 @@
     "EUV adoption",
     "bookings, export restrictions"
    ],
-   "retrieved": "2026-12-22T19:05:32.210814+00:00",
+   "retrieved": "2026-12-23T14:35:35.817144+00:00",
    "gaps": [],
    "name": "ASML Holding N.V.",
    "report_currency": "EUR",
    "freeCashflow": 10374124544.0,
    "operatingMargins": 0.38551998,
-   "currentPrice": 1346.62,
+   "currentPrice": 1338.475,
    "numberOfAnalystOpinions": 16.0,
    "sales_ttm": 39473500160.0,
-   "shares": 385417716.2970994,
+   "shares": 385417731.33752966,
    "analyst_range_usd": [
-    828.13104,
-    2060.4368,
-    2813.7068
+    825.8327,
+    2054.7183,
+    2805.8977
    ],
    "quarter_end": "2026-09-30",
    "revenue": 11662000000.0,
@@ -152,19 +152,36 @@
    "fy_end": "2027-12-31",
    "estimate_count": 27.0,
    "eps_30d_ago": 56.94492,
-   "eurusd": 1.0704345703125,
-   "fx_day": "2026-12-22",
+   "eurusd": 1.067463755607605,
+   "fx_day": "2026-12-23",
    "technicals": {
-    "asof": 1797886801,
-    "drawdown": -29.57,
-    "vs50": -4.0,
-    "vs200": -11.48,
-    "relative_volume": 0.76
+    "asof": 1797973201,
+    "drawdown": -32.5,
+    "vs50": -7.52,
+    "vs200": -15.19,
+    "relative_volume": 0.84
    },
+   "price": 1338.4749755859375,
+   "bar": "2026-12-23T14:35:00+00:00",
+   "flags": [
+    "review_valuation"
+   ],
+   "target_returns_pct": [
+    -38.3,
+    53.51,
+    109.63
+   ],
    "eps_revision_pct": 0.14,
    "method": "next FY EPS sensitivity, fixed review PE",
+   "next_fy_pe": 21.99,
+   "sensitivity_usd": [
+    1071.38,
+    1339.23,
+    1607.07
+   ],
+   "screen_gap_pct": 0.06,
    "validation": {
-    "checked": "2026-12-22T20:35:29.210815+00:00",
+    "checked": "2026-12-23T14:35:36.940800+00:00",
     "gaps": [
      "revenue: no comparable filing",
      "net_income: no comparable filing",
@@ -180,33 +197,15 @@
     "filing_snapshot": "2026-12-18",
     "quarter": {},
     "forecast_source": "https://stockanalysis.com/stocks/asml/forecast/",
-    "quote_batch": "2026-12-22T20:35:28.265551+00:00",
+    "quote_batch": "2026-12-23T14:35:34.765395+00:00",
     "stress": {
      "pe_if_eps_falls_pct": {
-      "25": 29.37,
-      "50": 44.06,
-      "75": 88.12
+      "25": 29.32,
+      "50": 43.98,
+      "75": 87.95
      }
     }
-   },
-   "price": 1344.8599853515625,
-   "bar": "2026-12-22T20:35:00+00:00",
-   "flags": [
-    "down_3pct",
-    "review_valuation"
-   ],
-   "target_returns_pct": [
-    -38.42,
-    53.21,
-    109.22
-   ],
-   "next_fy_pe": 22.03,
-   "sensitivity_usd": [
-    1074.36,
-    1342.96,
-    1611.55
-   ],
-   "screen_gap_pct": -0.14
+   }
   },
   "LLY": {
    "symbol": "LLY",
@@ -214,16 +213,16 @@
     "Metabolic therapies",
     "capacity, trial data, reimbursement"
    ],
-   "retrieved": "2026-12-22T19:05:32.213857+00:00",
+   "retrieved": "2026-12-23T14:35:35.760910+00:00",
    "gaps": [],
    "name": "Eli Lilly and Company",
    "report_currency": "USD",
    "freeCashflow": 9343699968.0,
    "operatingMargins": 0.51254004,
-   "currentPrice": 1324.875,
+   "currentPrice": 1332.065,
    "numberOfAnalystOpinions": 30.0,
    "sales_ttm": 86461997056.0,
-   "shares": 890744981.5567507,
+   "shares": 890744969.2800276,
    "analyst_range_usd": [
     960.0,
     1600.0,
@@ -241,16 +240,31 @@
    "estimate_count": 29.0,
    "eps_30d_ago": 50.87043,
    "technicals": {
-    "asof": 1797886977,
-    "drawdown": -10.9,
-    "vs50": -2.69,
-    "vs200": 14.16,
-    "relative_volume": 1.16
+    "asof": 1797973339,
+    "drawdown": -10.41,
+    "vs50": -2.35,
+    "vs200": 14.62,
+    "relative_volume": 0.77
    },
+   "price": 1332.06494140625,
+   "bar": "2026-12-23T14:35:00+00:00",
+   "flags": [],
+   "target_returns_pct": [
+    -27.93,
+    20.11,
+    34.75
+   ],
    "eps_revision_pct": 0.04,
    "method": "next FY EPS sensitivity, fixed review PE",
+   "next_fy_pe": 26.18,
+   "sensitivity_usd": [
+    1017.79,
+    1272.24,
+    1526.69
+   ],
+   "screen_gap_pct": -4.49,
    "validation": {
-    "checked": "2026-12-22T20:35:29.210815+00:00",
+    "checked": "2026-12-23T14:35:36.940800+00:00",
     "gaps": [],
     "issuer_snapshot": "2026-12-18",
     "issuer": {
@@ -288,31 +302,16 @@
      "eps": 51.11,
      "within_5pct": true
     },
-    "quote_batch": "2026-12-22T20:35:28.265551+00:00",
+    "quote_batch": "2026-12-23T14:35:34.765395+00:00",
     "stress": {
      "pe_if_eps_falls_pct": {
-      "25": 34.64,
-      "50": 51.95,
-      "75": 103.91
+      "25": 34.9,
+      "50": 52.35,
+      "75": 104.7
      },
-     "provider_fcf_yield_pct": 0.794
+     "provider_fcf_yield_pct": 0.787
     }
-   },
-   "price": 1321.949951171875,
-   "bar": "2026-12-22T20:35:00+00:00",
-   "flags": [],
-   "target_returns_pct": [
-    -27.38,
-    21.03,
-    35.78
-   ],
-   "next_fy_pe": 25.98,
-   "sensitivity_usd": [
-    1017.79,
-    1272.24,
-    1526.69
-   ],
-   "screen_gap_pct": -3.76
+   }
   },
   "ISRG": {
    "symbol": "ISRG",
@@ -320,16 +319,16 @@
     "Procedure growth",
     "placements, recurring margins"
    ],
-   "retrieved": "2026-12-22T19:05:32.292071+00:00",
+   "retrieved": "2026-12-23T14:35:35.827099+00:00",
    "gaps": [],
    "name": "Intuitive Surgical, Inc.",
    "report_currency": "USD",
    "freeCashflow": 3434800128.0,
    "operatingMargins": 0.31702,
-   "currentPrice": 429.88,
+   "currentPrice": 432.755,
    "numberOfAnalystOpinions": 32.0,
    "sales_ttm": 11578000384.0,
-   "shares": 346643713.9294687,
+   "shares": 346643726.1175492,
    "analyst_range_usd": [
     324.0,
     500.0,
@@ -347,16 +346,31 @@
    "estimate_count": 29.0,
    "eps_30d_ago": 12.46877,
    "technicals": {
-    "asof": 1797886801,
-    "drawdown": -28.81,
-    "vs50": -0.03,
-    "vs200": 2.33,
-    "relative_volume": 0.84
+    "asof": 1797973201,
+    "drawdown": -28.51,
+    "vs50": 0.37,
+    "vs200": 2.84,
+    "relative_volume": 0.82
    },
+   "price": 432.7550048828125,
+   "bar": "2026-12-23T14:35:00+00:00",
+   "flags": [],
+   "target_returns_pct": [
+    -25.13,
+    15.54,
+    58.29
+   ],
    "eps_revision_pct": 0.06,
    "method": "next FY EPS sensitivity, fixed review PE",
+   "next_fy_pe": 34.69,
+   "sensitivity_usd": [
+    329.37,
+    411.71,
+    494.05
+   ],
+   "screen_gap_pct": -4.86,
    "validation": {
-    "checked": "2026-12-22T20:35:29.210815+00:00",
+    "checked": "2026-12-23T14:35:36.940800+00:00",
     "gaps": [],
     "issuer_snapshot": "2026-12-18",
     "issuer": {
@@ -394,31 +408,16 @@
      "eps": 12.48,
      "within_5pct": true
     },
-    "quote_batch": "2026-12-22T20:35:28.265551+00:00",
+    "quote_batch": "2026-12-23T14:35:34.765395+00:00",
     "stress": {
      "pe_if_eps_falls_pct": {
-      "25": 46.06,
-      "50": 69.1,
-      "75": 138.19
+      "25": 46.25,
+      "50": 69.37,
+      "75": 138.75
      },
-     "provider_fcf_yield_pct": 2.299
+     "provider_fcf_yield_pct": 2.29
     }
-   },
-   "price": 431.0199890136719,
-   "bar": "2026-12-22T20:35:00+00:00",
-   "flags": [],
-   "target_returns_pct": [
-    -24.83,
-    16.0,
-    58.93
-   ],
-   "next_fy_pe": 34.55,
-   "sensitivity_usd": [
-    329.37,
-    411.71,
-    494.05
-   ],
-   "screen_gap_pct": -4.48
+   }
   },
   "ETN": {
    "symbol": "ETN",
@@ -426,16 +425,16 @@
     "Electrification",
     "orders, backlog conversion"
    ],
-   "retrieved": "2026-12-22T19:05:32.280130+00:00",
+   "retrieved": "2026-12-23T14:35:35.826127+00:00",
    "gaps": [],
    "name": "Eaton Corporation plc",
    "report_currency": "USD",
    "freeCashflow": 3034749952.0,
    "operatingMargins": 0.17721,
-   "currentPrice": 329.19,
+   "currentPrice": 328.245,
    "numberOfAnalystOpinions": 26.0,
    "sales_ttm": 31984001024.0,
-   "shares": 388500007.02329963,
+   "shares": 388500006.51952046,
    "analyst_range_usd": [
     333.0,
     446.69,
@@ -453,16 +452,31 @@
    "estimate_count": 18.0,
    "eps_30d_ago": 16.54222,
    "technicals": {
-    "asof": 1797886802,
-    "drawdown": -29.49,
-    "vs50": -5.3,
-    "vs200": -14.2,
-    "relative_volume": 0.72
+    "asof": 1797973203,
+    "drawdown": -31.08,
+    "vs50": -6.95,
+    "vs200": -16.12,
+    "relative_volume": 0.96
    },
+   "price": 328.2449951171875,
+   "bar": "2026-12-23T14:35:00+00:00",
+   "flags": [],
+   "target_returns_pct": [
+    1.45,
+    36.08,
+    69.39
+   ],
    "eps_revision_pct": -1.1,
    "method": "next FY EPS sensitivity, fixed review PE",
+   "next_fy_pe": 20.06,
+   "sensitivity_usd": [
+    248.67,
+    310.84,
+    373.01
+   ],
+   "screen_gap_pct": -5.3,
    "validation": {
-    "checked": "2026-12-22T20:35:29.210815+00:00",
+    "checked": "2026-12-23T14:35:36.940800+00:00",
     "gaps": [],
     "issuer_snapshot": "2026-12-18",
     "issuer": {
@@ -500,31 +514,16 @@
      "eps": 16.36,
      "within_5pct": true
     },
-    "quote_batch": "2026-12-22T20:35:28.265551+00:00",
+    "quote_batch": "2026-12-23T14:35:34.765395+00:00",
     "stress": {
      "pe_if_eps_falls_pct": {
-      "25": 26.81,
-      "50": 40.21,
-      "75": 80.42
+      "25": 26.75,
+      "50": 40.13,
+      "75": 80.25
      },
-     "provider_fcf_yield_pct": 2.375
+     "provider_fcf_yield_pct": 2.38
     }
-   },
-   "price": 328.9200134277344,
-   "bar": "2026-12-22T20:35:00+00:00",
-   "flags": [],
-   "target_returns_pct": [
-    1.24,
-    35.81,
-    69.04
-   ],
-   "next_fy_pe": 20.1,
-   "sensitivity_usd": [
-    248.67,
-    310.84,
-    373.01
-   ],
-   "screen_gap_pct": -5.5
+   }
   },
   "GEV": {
    "symbol": "GEV",
@@ -532,16 +531,16 @@
     "Grid and turbine buildout",
     "backlog, service margins"
    ],
-   "retrieved": "2026-12-22T19:05:32.338192+00:00",
+   "retrieved": "2026-12-23T14:35:35.884416+00:00",
    "gaps": [],
    "name": "GE Vernova Inc.",
    "report_currency": "USD",
    "freeCashflow": 22098874368.0,
    "operatingMargins": 0.08218,
-   "currentPrice": 799.4,
+   "currentPrice": 795.01,
    "numberOfAnalystOpinions": 33.0,
    "sales_ttm": 44039999488.0,
-   "shares": 264677084.45334002,
+   "shares": 264677078.79900882,
    "analyst_range_usd": [
     498.0,
     1100.0,
@@ -559,16 +558,31 @@
    "estimate_count": 23.0,
    "eps_30d_ago": 26.23496,
    "technicals": {
-    "asof": 1797886802,
-    "drawdown": -31.25,
-    "vs50": 0.6,
-    "vs200": -12.95,
-    "relative_volume": 0.63
+    "asof": 1797973202,
+    "drawdown": -33.17,
+    "vs50": -1.77,
+    "vs200": -15.4,
+    "relative_volume": 0.73
    },
+   "price": 795.010009765625,
+   "bar": "2026-12-23T14:35:00+00:00",
+   "flags": [],
+   "target_returns_pct": [
+    -37.36,
+    38.36,
+    76.1
+   ],
    "eps_revision_pct": 0.05,
    "method": "next FY EPS sensitivity, fixed review PE",
+   "next_fy_pe": 30.29,
+   "sensitivity_usd": [
+    566.94,
+    708.67,
+    850.41
+   ],
+   "screen_gap_pct": -10.86,
    "validation": {
-    "checked": "2026-12-22T20:35:29.210815+00:00",
+    "checked": "2026-12-23T14:35:36.940800+00:00",
     "gaps": [],
     "issuer_snapshot": "2026-12-18",
     "issuer": {
@@ -606,31 +620,16 @@
      "eps": 26.52,
      "within_5pct": true
     },
-    "quote_batch": "2026-12-22T20:35:28.265551+00:00",
+    "quote_batch": "2026-12-23T14:35:34.765395+00:00",
     "stress": {
      "pe_if_eps_falls_pct": {
-      "25": 40.59,
-      "50": 60.88,
-      "75": 121.76
+      "25": 40.39,
+      "50": 60.58,
+      "75": 121.16
      },
-     "provider_fcf_yield_pct": 10.45
+     "provider_fcf_yield_pct": 10.502
     }
-   },
-   "price": 798.9896240234375,
-   "bar": "2026-12-22T20:35:00+00:00",
-   "flags": [],
-   "target_returns_pct": [
-    -37.67,
-    37.67,
-    75.22
-   ],
-   "next_fy_pe": 30.44,
-   "sensitivity_usd": [
-    566.94,
-    708.67,
-    850.41
-   ],
-   "screen_gap_pct": -11.3
+   }
   },
   "CEG": {
    "symbol": "CEG",
@@ -638,16 +637,16 @@
     "Nuclear capacity",
     "contract pricing, regulatory costs"
    ],
-   "retrieved": "2026-12-22T19:05:32.344486+00:00",
+   "retrieved": "2026-12-23T14:35:35.883440+00:00",
    "gaps": [],
    "name": "Constellation Energy Corporation",
    "report_currency": "USD",
    "freeCashflow": -5374000128.0,
    "operatingMargins": 0.17944999,
-   "currentPrice": 278.97,
+   "currentPrice": 279.215,
    "numberOfAnalystOpinions": 24.0,
    "sales_ttm": 34250000384.0,
-   "shares": 351608527.4832419,
+   "shares": 351608508.8265315,
    "analyst_range_usd": [
     238.0,
     345.0,
@@ -665,16 +664,31 @@
    "estimate_count": 24.0,
    "eps_30d_ago": 13.38236,
    "technicals": {
-    "asof": 1797886801,
-    "drawdown": -25.83,
-    "vs50": 8.48,
-    "vs200": 2.77,
-    "relative_volume": 0.79
+    "asof": 1797973201,
+    "drawdown": -26.07,
+    "vs50": 8.27,
+    "vs200": 2.51,
+    "relative_volume": 0.69
    },
+   "price": 279.0199890136719,
+   "bar": "2026-12-23T14:35:00+00:00",
+   "flags": [],
+   "target_returns_pct": [
+    -14.7,
+    23.65,
+    43.36
+   ],
    "eps_revision_pct": -0.0,
    "method": "next FY EPS sensitivity, fixed review PE",
+   "next_fy_pe": 20.85,
+   "sensitivity_usd": [
+    192.71,
+    240.88,
+    289.06
+   ],
+   "screen_gap_pct": -13.67,
    "validation": {
-    "checked": "2026-12-22T20:35:29.210815+00:00",
+    "checked": "2026-12-23T14:35:36.940800+00:00",
     "gaps": [
      "revenue: no comparable filing",
      "net_income: no comparable filing"
@@ -694,31 +708,16 @@
      "eps": 13.38,
      "within_5pct": true
     },
-    "quote_batch": "2026-12-22T20:35:28.265551+00:00",
+    "quote_batch": "2026-12-23T14:35:34.765395+00:00",
     "stress": {
      "pe_if_eps_falls_pct": {
-      "25": 27.85,
-      "50": 41.77,
-      "75": 83.55
+      "25": 27.8,
+      "50": 41.7,
+      "75": 83.4
      },
-     "provider_fcf_yield_pct": -5.468
+     "provider_fcf_yield_pct": -5.478
     }
-   },
-   "price": 279.510009765625,
-   "bar": "2026-12-22T20:35:00+00:00",
-   "flags": [],
-   "target_returns_pct": [
-    -14.85,
-    23.43,
-    43.11
-   ],
-   "next_fy_pe": 20.89,
-   "sensitivity_usd": [
-    192.71,
-    240.88,
-    289.06
-   ],
-   "screen_gap_pct": -13.82
+   }
   },
   "NVDA": {
    "symbol": "NVDA",
@@ -726,16 +725,16 @@
     "AI accelerators",
     "hyperscaler capex, gross margin"
    ],
-   "retrieved": "2026-12-22T19:05:32.415298+00:00",
+   "retrieved": "2026-12-23T14:35:35.939314+00:00",
    "gaps": [],
    "name": "NVIDIA Corporation",
    "report_currency": "USD",
    "freeCashflow": 77337624576.0,
    "operatingMargins": 0.66082,
-   "currentPrice": 135.4142,
+   "currentPrice": 134.46,
    "numberOfAnalystOpinions": 58.0,
    "sales_ttm": 361808003072.0,
-   "shares": 23999999451.75617,
+   "shares": 24000000654.94571,
    "analyst_range_usd": [
     135.0,
     230.0,
@@ -753,16 +752,33 @@
    "estimate_count": 56.0,
    "eps_30d_ago": 15.83513,
    "technicals": {
-    "asof": 1797886800,
-    "drawdown": -41.88,
-    "vs50": -18.78,
-    "vs200": -28.9,
-    "relative_volume": 1.04
+    "asof": 1797973200,
+    "drawdown": -44.56,
+    "vs50": -21.73,
+    "vs200": -32.11,
+    "relative_volume": 0.89
    },
+   "price": 134.48500061035156,
+   "bar": "2026-12-23T14:35:00+00:00",
+   "flags": [
+    "review_valuation"
+   ],
+   "target_returns_pct": [
+    0.38,
+    71.02,
+    160.25
+   ],
    "eps_revision_pct": 4.97,
    "method": "next FY EPS sensitivity, fixed review PE",
+   "next_fy_pe": 8.09,
+   "sensitivity_usd": [
+    265.96,
+    332.45,
+    398.94
+   ],
+   "screen_gap_pct": 147.2,
    "validation": {
-    "checked": "2026-12-22T20:35:29.210815+00:00",
+    "checked": "2026-12-23T14:35:36.940800+00:00",
     "gaps": [],
     "issuer_snapshot": "2026-12-18",
     "issuer": {
@@ -800,34 +816,16 @@
      "eps": 16.62,
      "within_5pct": true
     },
-    "quote_batch": "2026-12-22T20:35:28.265551+00:00",
+    "quote_batch": "2026-12-23T14:35:34.765395+00:00",
     "stress": {
      "pe_if_eps_falls_pct": {
-      "25": 10.83,
-      "50": 16.25,
-      "75": 32.49
+      "25": 10.79,
+      "50": 16.18,
+      "75": 32.36
      },
-     "provider_fcf_yield_pct": 2.386
+     "provider_fcf_yield_pct": 2.396
     }
-   },
-   "price": 135.03500366210938,
-   "bar": "2026-12-22T20:35:00+00:00",
-   "flags": [
-    "down_3pct",
-    "review_valuation"
-   ],
-   "target_returns_pct": [
-    -0.03,
-    70.33,
-    159.19
-   ],
-   "next_fy_pe": 8.12,
-   "sensitivity_usd": [
-    265.96,
-    332.45,
-    398.94
-   ],
-   "screen_gap_pct": 146.2
+   }
   },
   "MU": {
    "symbol": "MU",
@@ -835,43 +833,60 @@
     "HBM adoption",
     "memory pricing, capex, normalized cycle EPS"
    ],
-   "retrieved": "2026-12-22T19:05:32.394617+00:00",
+   "retrieved": "2026-12-23T14:35:35.945373+00:00",
    "gaps": [],
    "name": "Micron Technology, Inc.",
    "report_currency": "USD",
    "freeCashflow": 47328374784.0,
    "operatingMargins": 0.79695,
-   "currentPrice": 771.86,
-   "numberOfAnalystOpinions": 45.0,
+   "currentPrice": 762.5824,
+   "numberOfAnalystOpinions": 46.0,
    "sales_ttm": 183157997568.0,
-   "shares": 1130655114.9483066,
+   "shares": 1130655125.699203,
    "analyst_range_usd": [
     361.0,
-    1200.0,
+    1175.0,
     3000.0
    ],
    "quarter_end": "2026-11-30",
    "revenue": 63613000000.0,
    "net_income": 47211000000.0,
    "eps": {
-    "0y": 180.42284,
-    "+1y": 206.31323
+    "0y": 180.21565,
+    "+1y": 205.7411
    },
    "eps_currency": "USD",
    "fy_end": "2028-08-31",
-   "estimate_count": 38.0,
+   "estimate_count": 39.0,
    "eps_30d_ago": 208.82883,
    "technicals": {
-    "asof": 1797886801,
-    "drawdown": -36.25,
-    "vs50": 1.03,
-    "vs200": -0.3,
-    "relative_volume": 0.85
+    "asof": 1797973201,
+    "drawdown": -38.33,
+    "vs50": -1.7,
+    "vs200": -3.81,
+    "relative_volume": 0.86
    },
-   "eps_revision_pct": -1.2,
+   "price": 762.72998046875,
+   "bar": "2026-12-23T14:35:00+00:00",
+   "flags": [
+    "review_valuation"
+   ],
+   "target_returns_pct": [
+    -52.67,
+    54.05,
+    293.32
+   ],
+   "eps_revision_pct": -1.48,
    "method": "next FY EPS sensitivity, fixed review PE",
+   "next_fy_pe": 3.71,
+   "sensitivity_usd": [
+    822.96,
+    1028.71,
+    1234.45
+   ],
+   "screen_gap_pct": 34.87,
    "validation": {
-    "checked": "2026-12-22T20:35:29.210815+00:00",
+    "checked": "2026-12-23T14:35:36.940800+00:00",
     "gaps": [],
     "issuer_snapshot": "2026-12-18",
     "issuer": {
@@ -906,37 +921,19 @@
     "forecast_source": "https://stockanalysis.com/stocks/mu/forecast/",
     "forecast": {
      "fy": "2028",
-     "eps": 206.31,
+     "eps": 205.74,
      "within_5pct": true
     },
-    "quote_batch": "2026-12-22T20:35:28.265551+00:00",
+    "quote_batch": "2026-12-23T14:35:34.765395+00:00",
     "stress": {
      "pe_if_eps_falls_pct": {
-      "25": 4.98,
-      "50": 7.47,
-      "75": 14.94
+      "25": 4.94,
+      "50": 7.41,
+      "75": 14.83
      },
-     "provider_fcf_yield_pct": 5.431
+     "provider_fcf_yield_pct": 5.488
     }
-   },
-   "price": 770.7050170898438,
-   "bar": "2026-12-22T20:35:00+00:00",
-   "flags": [
-    "down_3pct",
-    "review_valuation"
-   ],
-   "target_returns_pct": [
-    -53.16,
-    55.7,
-    289.25
-   ],
-   "next_fy_pe": 3.74,
-   "sensitivity_usd": [
-    825.25,
-    1031.57,
-    1237.88
-   ],
-   "screen_gap_pct": 33.85
+   }
   },
   "DELL": {
    "symbol": "DELL",
@@ -944,16 +941,16 @@
     "AI servers",
     "gross margins, working capital"
    ],
-   "retrieved": "2026-12-22T19:05:32.398771+00:00",
+   "retrieved": "2026-12-23T14:35:35.996238+00:00",
    "gaps": [],
    "name": "Dell Technologies Inc.",
    "report_currency": "USD",
    "freeCashflow": 5141374976.0,
    "operatingMargins": 0.11321,
-   "currentPrice": 346.23,
+   "currentPrice": 347.04,
    "numberOfAnalystOpinions": 26.0,
    "sales_ttm": 179129008128.0,
-   "shares": 623532176.5069462,
+   "shares": 623532153.8035961,
    "analyst_range_usd": [
     325.0,
     500.0,
@@ -971,16 +968,33 @@
    "estimate_count": 9.0,
    "eps_30d_ago": 28.48325,
    "technicals": {
-    "asof": 1797887021,
-    "drawdown": -40.27,
-    "vs50": -7.75,
-    "vs200": -3.24,
-    "relative_volume": 0.54
+    "asof": 1797973365,
+    "drawdown": -41.44,
+    "vs50": -8.46,
+    "vs200": -5.4,
+    "relative_volume": 0.58
    },
+   "price": 347.2799987792969,
+   "bar": "2026-12-23T14:35:00+00:00",
+   "flags": [
+    "review_valuation"
+   ],
+   "target_returns_pct": [
+    -6.42,
+    43.98,
+    101.57
+   ],
    "eps_revision_pct": 7.41,
    "method": "next FY EPS sensitivity, fixed review PE",
+   "next_fy_pe": 11.35,
+   "sensitivity_usd": [
+    244.76,
+    305.95,
+    367.14
+   ],
+   "screen_gap_pct": -11.9,
    "validation": {
-    "checked": "2026-12-22T20:35:29.210815+00:00",
+    "checked": "2026-12-23T14:35:36.940800+00:00",
     "gaps": [
      "forecast difference"
     ],
@@ -1020,33 +1034,16 @@
      "eps": 34.93,
      "within_5pct": false
     },
-    "quote_batch": "2026-12-22T20:35:28.265551+00:00",
+    "quote_batch": "2026-12-23T14:35:34.765395+00:00",
     "stress": {
      "pe_if_eps_falls_pct": {
-      "25": 15.09,
-      "50": 22.63,
-      "75": 45.27
+      "25": 15.13,
+      "50": 22.7,
+      "75": 45.4
      },
-     "provider_fcf_yield_pct": 2.381
+     "provider_fcf_yield_pct": 2.374
     }
-   },
-   "price": 346.260009765625,
-   "bar": "2026-12-22T20:35:00+00:00",
-   "flags": [
-    "review_valuation"
-   ],
-   "target_returns_pct": [
-    -6.14,
-    44.4,
-    102.16
-   ],
-   "next_fy_pe": 11.32,
-   "sensitivity_usd": [
-    244.76,
-    305.95,
-    367.14
-   ],
-   "screen_gap_pct": -11.64
+   }
   },
   "IBM": {
    "symbol": "IBM",
@@ -1054,16 +1051,16 @@
     "Enterprise software",
     "organic growth, cash conversion"
    ],
-   "retrieved": "2026-12-22T19:05:32.445134+00:00",
+   "retrieved": "2026-12-23T14:35:36.003308+00:00",
    "gaps": [],
    "name": "International Business Machines Corporation",
    "report_currency": "USD",
    "freeCashflow": 12354875392.0,
    "operatingMargins": 0.18383,
-   "currentPrice": 282.0299,
+   "currentPrice": 281.8199,
    "numberOfAnalystOpinions": 24.0,
    "sales_ttm": 69868003328.0,
-   "shares": 945120870.4325322,
+   "shares": 945120810.9008625,
    "analyst_range_usd": [
     174.0,
     272.745,
@@ -1081,16 +1078,31 @@
    "estimate_count": 25.0,
    "eps_30d_ago": 13.23863,
    "technicals": {
-    "asof": 1797886803,
-    "drawdown": -15.35,
-    "vs50": 12.48,
-    "vs200": 14.62,
-    "relative_volume": 0.9
+    "asof": 1797973202,
+    "drawdown": -15.55,
+    "vs50": 11.72,
+    "vs200": 14.29,
+    "relative_volume": 0.91
    },
+   "price": 281.6300048828125,
+   "bar": "2026-12-23T14:35:00+00:00",
+   "flags": [],
+   "target_returns_pct": [
+    -38.22,
+    -3.15,
+    22.5
+   ],
    "eps_revision_pct": 0.15,
    "method": "next FY EPS sensitivity, fixed review PE",
+   "next_fy_pe": 21.24,
+   "sensitivity_usd": [
+    190.93,
+    238.66,
+    286.39
+   ],
+   "screen_gap_pct": -15.26,
    "validation": {
-    "checked": "2026-12-22T20:35:29.210815+00:00",
+    "checked": "2026-12-23T14:35:36.940800+00:00",
     "gaps": [],
     "issuer_snapshot": "2026-12-18",
     "issuer": {
@@ -1128,31 +1140,16 @@
      "eps": 13.26,
      "within_5pct": true
     },
-    "quote_batch": "2026-12-22T20:35:28.265551+00:00",
+    "quote_batch": "2026-12-23T14:35:34.765395+00:00",
     "stress": {
      "pe_if_eps_falls_pct": {
-      "25": 28.18,
-      "50": 42.27,
-      "75": 84.54
+      "25": 28.32,
+      "50": 42.48,
+      "75": 84.96
      },
-     "provider_fcf_yield_pct": 4.665
+     "provider_fcf_yield_pct": 4.642
     }
-   },
-   "price": 280.2099914550781,
-   "bar": "2026-12-22T20:35:00+00:00",
-   "flags": [],
-   "target_returns_pct": [
-    -37.9,
-    -2.66,
-    23.12
-   ],
-   "next_fy_pe": 21.13,
-   "sensitivity_usd": [
-    190.93,
-    238.66,
-    286.39
-   ],
-   "screen_gap_pct": -14.83
+   }
   },
   "MSTR": {
    "symbol": "MSTR",
@@ -1160,16 +1157,16 @@
     "Bitcoin per diluted share",
     "debt, preferreds, issuance, mNAV"
    ],
-   "retrieved": "2026-12-22T19:05:32.460464+00:00",
+   "retrieved": "2026-12-23T14:35:36.057079+00:00",
    "gaps": [],
    "name": "Strategy Inc",
    "report_currency": "USD",
    "freeCashflow": -3240532992.0,
    "operatingMargins": -11.00134,
-   "currentPrice": 58.06,
+   "currentPrice": 58.63,
    "numberOfAnalystOpinions": 15.0,
    "sales_ttm": 495083008.0,
-   "shares": 435632739.6486393,
+   "shares": 435632759.2017738,
    "analyst_range_usd": [
     75.0,
     180.0,
@@ -1187,16 +1184,31 @@
    "estimate_count": 8.0,
    "eps_30d_ago": 21.34548,
    "technicals": {
-    "asof": 1797886801,
-    "drawdown": -70.57,
-    "vs50": -45.8,
-    "vs200": -53.92,
-    "relative_volume": 1.13
+    "asof": 1797973201,
+    "drawdown": -68.78,
+    "vs50": -41.44,
+    "vs200": -50.97,
+    "relative_volume": 1.49
    },
+   "price": 58.689998626708984,
+   "bar": "2026-12-23T14:35:00+00:00",
+   "flags": [
+    "down_3pct"
+   ],
+   "target_returns_pct": [
+    27.79,
+    206.7,
+    641.18
+   ],
    "eps_revision_pct": 17.55,
    "method": "NAV required",
+   "stages": {
+    "53": -9.7,
+    "45": -23.33,
+    "35": -40.36
+   },
    "validation": {
-    "checked": "2026-12-22T20:35:29.210815+00:00",
+    "checked": "2026-12-23T14:35:36.940800+00:00",
     "gaps": [
      "net_income: mismatch",
      "forecast difference"
@@ -1237,23 +1249,10 @@
      "eps": 17.24,
      "within_5pct": false
     },
-    "quote_batch": "2026-12-22T20:35:28.265551+00:00",
+    "quote_batch": "2026-12-23T14:35:34.765395+00:00",
     "stress": {
-     "provider_fcf_yield_pct": -12.535
+     "provider_fcf_yield_pct": -12.675
     }
-   },
-   "price": 59.345001220703125,
-   "bar": "2026-12-22T20:35:00+00:00",
-   "flags": [],
-   "target_returns_pct": [
-    26.38,
-    203.31,
-    633.0
-   ],
-   "stages": {
-    "53": -10.69,
-    "45": -24.17,
-    "35": -41.02
    }
   },
   "TSLA": {
@@ -1262,16 +1261,16 @@
     "Energy and autonomy",
     "auto margins, paid deployment, cash burn"
    ],
-   "retrieved": "2026-12-22T19:05:32.484745+00:00",
+   "retrieved": "2026-12-23T14:35:36.097890+00:00",
    "gaps": [],
    "name": "Tesla, Inc.",
    "report_currency": "USD",
    "freeCashflow": 5210999808.0,
    "operatingMargins": 0.03403,
-   "currentPrice": 392.54,
+   "currentPrice": 386.95,
    "numberOfAnalystOpinions": 43.0,
    "sales_ttm": 103569997824.0,
-   "shares": 3952758077.994599,
+   "shares": 3952758238.325365,
    "analyst_range_usd": [
     128.11,
     430.0,
@@ -1289,16 +1288,25 @@
    "estimate_count": 34.0,
    "eps_30d_ago": 2.15922,
    "technicals": {
-    "asof": 1797886801,
-    "drawdown": -21.51,
-    "vs50": 2.6,
-    "vs200": 3.29,
-    "relative_volume": 0.73
+    "asof": 1797973200,
+    "drawdown": -20.29,
+    "vs50": 2.72,
+    "vs200": 3.46,
+    "relative_volume": 0.5
    },
+   "price": 387.114990234375,
+   "bar": "2026-12-23T14:35:00+00:00",
+   "flags": [],
+   "target_returns_pct": [
+    -66.91,
+    11.08,
+    54.99
+   ],
    "eps_revision_pct": 0.05,
    "method": "analyst range and sales multiple, validate business scenarios",
+   "price_sales": 14.77,
    "validation": {
-    "checked": "2026-12-22T20:35:29.210815+00:00",
+    "checked": "2026-12-23T14:35:36.940800+00:00",
     "gaps": [],
     "issuer_snapshot": "2026-12-18",
     "issuer": {
@@ -1336,25 +1344,16 @@
      "eps": 2.16,
      "within_5pct": true
     },
-    "quote_batch": "2026-12-22T20:35:28.265551+00:00",
+    "quote_batch": "2026-12-23T14:35:34.765395+00:00",
     "stress": {
      "implied_pe_at_net_margin_pct": {
-      "10": 149.5,
-      "20": 74.75,
-      "30": 49.83
+      "10": 147.7,
+      "20": 73.85,
+      "30": 49.23
      },
-     "provider_fcf_yield_pct": 0.337
+     "provider_fcf_yield_pct": 0.341
     }
-   },
-   "price": 391.625,
-   "bar": "2026-12-22T20:35:00+00:00",
-   "flags": [],
-   "target_returns_pct": [
-    -67.29,
-    9.8,
-    53.21
-   ],
-   "price_sales": 14.95
+   }
   },
   "SPCX": {
    "symbol": "SPCX",
@@ -1362,16 +1361,16 @@
     "Launch economics and Starlink",
     "subscribers, launch cost, capex"
    ],
-   "retrieved": "2026-12-22T19:05:32.513313+00:00",
+   "retrieved": "2026-12-23T14:35:36.060562+00:00",
    "gaps": [],
    "name": "Space Exploration Technologies Corp.",
    "report_currency": "USD",
    "freeCashflow": null,
    "operatingMargins": 0.01794,
-   "currentPrice": 149.905,
+   "currentPrice": 153.12,
    "numberOfAnalystOpinions": 40.0,
    "sales_ttm": 32042999808.0,
-   "shares": 13581064123.75838,
+   "shares": 13581063971.577847,
    "analyst_range_usd": [
     70.0,
     235.0,
@@ -1381,26 +1380,35 @@
    "revenue": 14575000000.0,
    "net_income": 4404000000.0,
    "eps": {
-    "0y": 0.29354,
-    "+1y": 3.98278
+    "0y": 0.29326,
+    "+1y": 3.98197
    },
    "eps_currency": "USD",
    "fy_end": "2027-12-31",
    "estimate_count": 37.0,
-   "eps_30d_ago": 4.20509,
+   "eps_30d_ago": 4.23494,
    "quarter_fcf": -9972000000.0,
    "cash_period": "2026-09-30",
    "technicals": {
-    "asof": 1797886800,
-    "drawdown": -32.74,
-    "vs50": 6.86,
-    "vs200": 5.52,
-    "relative_volume": 0.93
+    "asof": 1797973201,
+    "drawdown": -33.37,
+    "vs50": 6.02,
+    "vs200": 4.48,
+    "relative_volume": 0.82
    },
-   "eps_revision_pct": -5.29,
+   "price": 153.32000732421875,
+   "bar": "2026-12-23T14:35:00+00:00",
+   "flags": [],
+   "target_returns_pct": [
+    -54.34,
+    53.27,
+    421.78
+   ],
+   "eps_revision_pct": -5.97,
    "method": "analyst range and sales multiple, validate business scenarios",
+   "price_sales": 64.98,
    "validation": {
-    "checked": "2026-12-22T20:35:29.210815+00:00",
+    "checked": "2026-12-23T14:35:36.940800+00:00",
     "gaps": [
      "forecast difference"
     ],
@@ -1440,24 +1448,15 @@
      "eps": 3.33,
      "within_5pct": false
     },
-    "quote_batch": "2026-12-22T20:35:28.265551+00:00",
+    "quote_batch": "2026-12-23T14:35:34.765395+00:00",
     "stress": {
      "implied_pe_at_net_margin_pct": {
-      "10": 636.5,
-      "20": 318.25,
-      "30": 212.17
+      "10": 649.8,
+      "20": 324.9,
+      "30": 216.6
      }
     }
-   },
-   "price": 150.1699981689453,
-   "bar": "2026-12-22T20:35:00+00:00",
-   "flags": [],
-   "target_returns_pct": [
-    -53.39,
-    56.49,
-    432.73
-   ],
-   "price_sales": 63.65
+   }
   },
   "ANT": {
    "symbol": "ANT",
@@ -1465,16 +1464,16 @@
     "Enterprise AI",
     "Claude adoption, inference costs, dilution"
    ],
-   "retrieved": "2026-12-22T19:05:32.508307+00:00",
+   "retrieved": "2026-12-23T14:35:36.149497+00:00",
    "gaps": [],
    "name": "Anthropic, PBC",
    "report_currency": "USD",
    "freeCashflow": null,
    "operatingMargins": -0.11609,
-   "currentPrice": 136.4511,
+   "currentPrice": 144.03,
    "numberOfAnalystOpinions": 45.0,
    "sales_ttm": 35282001920.0,
-   "shares": 13366642660.997236,
+   "shares": 13366643023.147955,
    "analyst_range_usd": [
     90.0,
     150.0,
@@ -1494,20 +1493,30 @@
    "quarter_fcf": 242000000.0,
    "cash_period": "2026-09-30",
    "technicals": {
-    "asof": 1797886801,
-    "drawdown": -4.8,
-    "vs50": 31.5,
-    "vs200": 31.5,
-    "relative_volume": 0.97
+    "asof": 1797973201,
+    "drawdown": -11.63,
+    "vs50": 20.34,
+    "vs200": 20.34,
+    "relative_volume": 0.7
    },
+   "price": 144.0399932861328,
+   "bar": "2026-12-23T14:35:00+00:00",
+   "flags": [
+    "up_3pct"
+   ],
+   "target_returns_pct": [
+    -37.52,
+    4.14,
+    108.28
+   ],
    "eps_revision_pct": -388.67,
    "method": "analyst range and sales multiple, validate business scenarios",
+   "price_sales": 54.57,
    "validation": {
-    "checked": "2026-12-22T20:35:29.210815+00:00",
+    "checked": "2026-12-23T14:35:36.940800+00:00",
     "gaps": [
      "revenue: no comparable filing",
-     "net_income: no comparable filing",
-     "forecast difference"
+     "net_income: no comparable filing"
     ],
     "issuer_snapshot": "2026-12-18",
     "issuer": {
@@ -1521,29 +1530,18 @@
     "forecast_source": "https://stockanalysis.com/stocks/ant/forecast/",
     "forecast": {
      "fy": "2027",
-     "eps": -0.39,
-     "within_5pct": false
+     "eps": -0.42,
+     "within_5pct": true
     },
-    "quote_batch": "2026-12-22T20:35:28.265551+00:00",
+    "quote_batch": "2026-12-23T14:35:34.765395+00:00",
     "stress": {
      "implied_pe_at_net_margin_pct": {
-      "10": 519.2,
-      "20": 259.6,
-      "30": 173.07
+      "10": 545.7,
+      "20": 272.85,
+      "30": 181.9
      }
     }
-   },
-   "price": 137.0417938232422,
-   "bar": "2026-12-22T20:35:00+00:00",
-   "flags": [
-    "down_3pct"
-   ],
-   "target_returns_pct": [
-    -34.33,
-    9.46,
-    118.91
-   ],
-   "price_sales": 51.92
+   }
   }
  },
  "gaps": {},
@@ -1570,8 +1568,7 @@
   ],
   "ANT": [
    "revenue: no comparable filing",
-   "net_income: no comparable filing",
-   "forecast difference"
+   "net_income: no comparable filing"
   ]
  }
 }
