@@ -22,11 +22,11 @@ class Test(unittest.TestCase):
         self.assertEqual(set(m.TICKERS),set("KLAC ASML ISRG LLY ETN GEV CEG NVDA MU DELL IBM MSTR TSLA SPCX ANT NTRA TTMI BEAM U RLAY".split()))
 
     def test_new_growth(self):
-        for s,limit in (("TTMI",65),("U",44),("BEAM",None),("RLAY",None)):
-            for p in ((limit or 20), (limit or 20)+0.01):
+        for s,limit in (("TTMI",65),("U",48),("BEAM",None),("RLAY",22)):
+            for p in ((limit or 20)-0.01, (limit or 20), (limit or 20)+0.01):
                 v=q(s,p,p)
                 m.screen(v,None,prev)
-                self.assertEqual("review_entry" in v["flags"],p==limit)
+                self.assertEqual("review_entry" in v["flags"],limit is not None and p<=limit)
                 self.assertIsNone(v["review_pe"])
 
     def test_natera(self):

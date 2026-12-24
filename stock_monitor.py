@@ -72,7 +72,9 @@ def screen(q, row, prev_session):
     else:
         issues.append("missing prior close")
     if symbol in ("TSLA", "SPCX", "ANT", "NTRA", "TTMI", "U", "BEAM", "RLAY"):
-        if symbol in ("U", "TTMI") and q["price"] <= {"U":44, "TTMI":65}[symbol]:
+        levels = {"U":48, "TTMI":65, "RLAY":22}
+        q["review_level_usd"] = levels.get(symbol)
+        if symbol in levels and q["price"] <= levels[symbol]:
             flags.append("review_entry")
         if symbol == "NTRA" and q["price"] <= 275:
             flags.append("review_diagnostics")
