@@ -1,47 +1,47 @@
 {
   "schema": 1,
-  "collected_at": "2026-12-24T21:30:27.468250+00:00",
+  "collected_at": "2026-12-24T21:55:46.155165+00:00",
   "sources": {
     "price": {
       "source": "data/crypto_latest.json",
       "status": "ok",
-      "asof": "2026-12-24T21:29:45.000Z",
-      "btc_usd": 48487,
-      "return_pct_24h": 3.4133
+      "asof": "2026-12-24T21:54:55.000Z",
+      "btc_usd": 48531,
+      "return_pct_24h": 3.49922
     },
     "derivatives": {
       "source": "https://liqwall.com/coins/btc",
       "status": "ok",
-      "asof": "2026-12-24T21:22:00+00:00",
-      "btc_usd": 48462.0,
+      "asof": "2026-12-24T21:52:00+00:00",
+      "btc_usd": 48423.0,
       "long_liquidated_usd_24h": 36900000.0,
       "short_liquidated_usd_24h": 111000000.0,
-      "binance_funding_pct_8h": 0.01,
-      "average_funding_pct": 0.0052,
+      "binance_funding_pct_8h": 0.0082,
+      "average_funding_pct": 0.0045,
       "open_interest_usd": 22000000000.0,
       "oi_change_pct_24h": -0.3
     },
     "spot": {
       "source": "https://fmchart.com/markets/volume-overview/cvd-analytics/bitcoin/",
       "status": "ok",
-      "asof": "2026-12-24T21:25:00+00:00",
-      "taker_buy_btc_24h": 73990.0,
-      "taker_sell_btc_24h": 65920.0,
-      "net_taker_btc_24h": 8067.52
+      "asof": "2026-12-24T21:50:00+00:00",
+      "taker_buy_btc_24h": 74280.0,
+      "taker_sell_btc_24h": 66020.0,
+      "net_taker_btc_24h": 8262.55
     },
     "day": {
       "source": "https://fmchart.com/markets/volume-overview/cvd-analytics/bitcoin/",
       "status": "ok",
-      "asof": "2026-12-24T21:15:00+00:00",
-      "net_taker_btc_utc_day": 7590.16
+      "asof": "2026-12-24T21:45:00+00:00",
+      "net_taker_btc_utc_day": 7782.11
     }
   },
   "errors": [],
   "status": "ok",
   "spot_response_24h": {
     "status": "watch_only",
-    "imbalance_pct": 5.766,
-    "return_pct_per_1000_abs_net_btc": 0.423,
+    "imbalance_pct": 5.889,
+    "return_pct_per_1000_abs_net_btc": 0.424,
     "flow": "net_buy",
     "pattern": "aligned"
   }
