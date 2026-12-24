@@ -10,7 +10,7 @@ from zoneinfo import ZoneInfo
 import pandas_market_calendars as mcal
 import yfinance as yf
 
-TICKERS = "KLAC ASML LLY ISRG ETN GEV CEG NVDA MU DELL IBM MSTR TSLA SPCX ANT NTRA".split()
+TICKERS = "KLAC ASML LLY ISRG ETN GEV CEG NVDA MU DELL IBM MSTR TSLA SPCX ANT NTRA TTMI BEAM U RLAY".split()
 OUT = Path(os.getenv("OUTPUT_DIR", "data"))
 ET = ZoneInfo("America/New_York")
 UTC = timezone.utc
@@ -71,7 +71,9 @@ def screen(q, row, prev_session):
             flags.append("down_3pct" if move < 0 else "up_3pct")
     else:
         issues.append("missing prior close")
-    if symbol in ("TSLA", "SPCX", "ANT", "NTRA"):
+    if symbol in ("TSLA", "SPCX", "ANT", "NTRA", "TTMI", "U", "BEAM", "RLAY"):
+        if symbol in ("U", "TTMI") and q["price"] <= {"U":44, "TTMI":65}[symbol]:
+            flags.append("review_entry")
         if symbol == "NTRA" and q["price"] <= 275:
             flags.append("review_diagnostics")
         q["category"] = "Transformational Growth"

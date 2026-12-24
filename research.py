@@ -23,6 +23,10 @@ THESIS={
 "MSTR":("Bitcoin per diluted share","debt, preferreds, issuance, mNAV"),
 "TSLA":("Energy and autonomy","auto margins, paid deployment, cash burn"),
 "SPCX":("Launch economics and Starlink","subscribers, launch cost, capex"),
+"TTMI":("AI networking and defense PCBs","order quality, capex, FCF, acquisition leverage, adjusted vs GAAP EPS"),
+"U":("Unity Vector advertising and engine","ad growth, cash conversion, share compensation and dilution"),
+"BEAM":("Risto-cel and pipeline","FDA filing, safety, financing and cash runway"),
+"RLAY":("Zovegalisib","registrational results, response durability, dilution and runway"),
 "NTRA":("Serial ctDNA monitoring","Signatera clinical volume, reimbursement, competition, cash flow and dilution"),
 "ANT":("Enterprise AI","Claude adoption, inference costs, dilution")}
 def num(x):
@@ -118,6 +122,8 @@ def value(s,r,q):
     if s=="MSTR":
         r["method"]="NAV required"
         r["stages"]=q.get("move_to_stage_pct")
+    elif s in ("BEAM","RLAY"):
+        r["method"]="clinical milestones and cash runway, risk-adjusted pipeline value"
     elif s in PE_REVIEW:
         r["method"]="next FY EPS sensitivity, fixed review PE"
         if eps and eps>0 and currency=="USD":
