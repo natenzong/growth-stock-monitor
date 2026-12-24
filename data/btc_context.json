@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "collected_at": "2026-12-24T17:30:46.833534+00:00",
+  "collected_at": "2026-12-24T17:38:05.487577+00:00",
   "indicators": {
     "whale_balance": {
       "status": "ok",
@@ -60,21 +60,41 @@
     },
     "cme_basis": {
       "status": "ok",
-      "retrieved": "2026-12-24T17:30:46.833534+00:00",
+      "retrieved": "2026-12-24T17:38:05.487577+00:00",
       "sources": [
         "https://query1.finance.yahoo.com/v8/finance/chart/BTCF27.CME?range=5d&interval=1h",
         "https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD?range=5d&interval=5m"
       ],
       "contract": "BTCF27.CME",
-      "futures_usd": 50120.0,
-      "spot_usd": 49847.62,
-      "futures_asof": "2026-12-24T17:20:41+00:00",
-      "spot_asof": "2026-12-24T17:20:00+00:00",
-      "basis_usd": 272.38,
-      "basis_pct": 0.5464,
+      "futures_usd": 50035.0,
+      "spot_usd": 49719.55,
+      "futures_asof": "2026-12-24T17:27:54+00:00",
+      "spot_asof": "2026-12-24T17:25:00+00:00",
+      "basis_usd": 315.45,
+      "basis_pct": 0.6345,
       "method": "raw next-calendar-month premium, not annualized or official settlement"
     }
   },
   "missing": [],
+  "recovery": {
+    "source": "https://algoros.ai/bitcoin/mvrv-realized-price/",
+    "status": "ok",
+    "stage": 0,
+    "streak": 0,
+    "history": [
+      {
+        "date": "2026-12-23",
+        "close_usd": 47013.0,
+        "realized_price_usd": 49541.0,
+        "ratio": 0.949
+      }
+    ],
+    "review_only": true,
+    "asof": "2026-12-23",
+    "verified_days": 0,
+    "lower_bound": false,
+    "next_days": 1,
+    "gap_pct": -5.1028
+  },
   "status": "ok"
 }
