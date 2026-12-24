@@ -101,6 +101,49 @@ def basis(get,now):
                 basis_usd=round(fut-spot,2),basis_pct=round(100*(fut/spot-1),4),
                 method="raw next-calendar-month premium, not annualized or official settlement")
 
+DAY=dt.timedelta(days=1)
+
+def recovery(row,previous,now):
+    """Use only completed UTC observations. Keep a dated audit trail across runs."""
+    yesterday=now.astimezone(UTC).date()-DAY
+    history={}
+    def add(r):
+        day=dt.date.fromisoformat(r["date"])
+        close,rp,ratio=(positive(r[k]) for k in ("close_usd","realized_price_usd","ratio"))
+        if day>yesterday or abs(close/rp-ratio)>.002:
+            raise ValueError("unfinished close or inconsistent ratio")
+        history[day]=dict(date=day.isoformat(),close_usd=close,realized_price_usd=rp,ratio=ratio)
+        return day
+    out=dict(source=MVRV,status="partial",stage=None,streak=None,history=[],review_only=True)
+    try:
+        old=previous.get("recovery",{})
+        if old.get("source")==MVRV:
+            for record in old.get("history",[]): add(record)
+        else:
+            seed=previous.get("indicators",{}).get("mvrv",{})
+            if seed.get("status")=="ok" and seed.get("source")==MVRV:
+                add(seed)
+        if row.get("status")!="ok" or row.get("source")!=MVRV:
+            raise ValueError("daily MVRV unavailable")
+        day=add(row)
+        if day!=yesterday: raise ValueError("awaiting latest completed UTC date")
+        for expired in sorted(history)[:-60]: del history[expired]
+        cursor=day
+        while cursor in history and history[cursor]["close_usd"]>history[cursor]["realized_price_usd"]:
+            cursor-=DAY
+        n=(day-cursor).days
+        out.update(asof=day.isoformat(),verified_days=n)
+        if cursor not in history and n<30:
+            raise ValueError("missing preceding daily close, streak unconfirmed")
+        stage=sum(n>=x for x in (1,7,14,30))
+        out.update(status="ok",stage=stage,streak=n,lower_bound=cursor not in history,
+                   next_days=next((x for x in (1,7,14,30) if x>n),None),
+                   gap_pct=round(100*(history[day]["close_usd"]/history[day]["realized_price_usd"]-1),4))
+    except (ValueError,KeyError,TypeError,AttributeError,OverflowError) as exc:
+        out["reason"]=str(exc)[:100]
+    out["history"]=[history[d] for d in sorted(history)[-60:]]
+    return out
+
 JOBS={"whale_balance":whales,"mvrv":mvrv,"stablecoins":stable,"cme_basis":basis}
 def collect(get=read,now=None,previous=None):
     now=now or dt.datetime.now(UTC)
@@ -110,7 +153,7 @@ def collect(get=read,now=None,previous=None):
             try:
                 age=(now-dt.datetime.fromisoformat(prior["retrieved"])).total_seconds()
                 fresh(dt.date.fromisoformat((prior["combined"] if k=="stablecoins" else prior)["date"]),now)
-                if 0<=age<21600: return prior
+                if 0<=age<21600 and (k!="mvrv" or prior["date"]==(now.date()-DAY).isoformat()): return prior
             except (KeyError,TypeError,ValueError): pass
         for attempt in range(2):
             try:
@@ -122,7 +165,9 @@ def collect(get=read,now=None,previous=None):
     with ThreadPoolExecutor(max_workers=4) as pool:
         rows=dict(zip(JOBS,pool.map(run,JOBS)))
     missing=[k for k,v in rows.items() if v["status"]!="ok"]
-    return dict(schema=1,collected_at=now.isoformat(),indicators=rows,missing=missing,
+    rec=recovery(rows["mvrv"],previous or {},now)
+    if rec["status"]!="ok" and "mvrv" not in missing: missing.append("recovery")
+    return dict(schema=1,collected_at=now.isoformat(),indicators=rows,missing=missing,recovery=rec,
                 status="partial" if missing else "ok")
 
 if __name__=="__main__":

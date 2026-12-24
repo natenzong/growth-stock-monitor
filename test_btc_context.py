@@ -54,3 +54,43 @@ class Context(unittest.TestCase):
         self.assertRaises(ValueError,b.mvrv,self.get,self.now)
     def test_roll(self):
         self.assertEqual(b.contract(self.now.replace(month=1,year=2027)),'BTCG27.CME')
+
+class Recovery(unittest.TestCase):
+    start=dt.datetime(2026,12,1,tzinfo=b.UTC)
+    def push(self,prev,i,close=101,rp=100,status="ok",offset=1):
+        day=self.start+i*b.DAY
+        row=dict(date=day.date().isoformat(),status=status,source=b.MVRV,
+                 close_usd=close,realized_price_usd=rp,ratio=close/rp)
+        return b.recovery(row,{"recovery":prev},day+offset*b.DAY)
+    def test_levels_and_repeats(self):
+        r=self.push({},0,99)
+        for i in range(1,68):
+            r=self.push(r,i)
+            self.assertEqual(self.push(r,i)["stage"],r["stage"])
+            self.assertEqual(r["stage"],1+(i>=7)+(i>=14)+(i>=30))
+        self.assertTrue(r["lower_bound"])
+        self.assertEqual(len(r["history"]),60)
+        self.assertEqual(self.push(r,68,101,102)["stage"],0)
+    def test_reset_and_correction(self):
+        r=self.push(self.push({},0,99),1)
+        self.assertEqual(r["stage"],1)
+        r=self.push(r,1,101,101)
+        self.assertEqual(r["streak"],0)
+        self.assertEqual(self.push(r,2)["streak"],1)
+    def test_gaps(self):
+        r=self.push({},0,99)
+        for bad in [self.push(r,2),self.push(r,1,status="missing"),
+                    self.push(r,1,offset=0),self.push(r,1,offset=2),self.push({},1)]:
+            self.assertIsNone(bad["stage"])
+        r=self.push(r,1,status="missing")
+        self.assertEqual(self.push(r,1)["stage"],1)
+    def test_choppy_market(self):
+        r={}
+        i=0
+        for days in (7,23,3,2,30):
+            r=self.push(r,i,99)
+            for j in range(days):
+                i+=1
+                r=self.push(r,i)
+            self.assertEqual(r["stage"]==4,days==30)
+            i+=1
