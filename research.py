@@ -23,6 +23,7 @@ THESIS={
 "MSTR":("Bitcoin per diluted share","debt, preferreds, issuance, mNAV"),
 "TSLA":("Energy and autonomy","auto margins, paid deployment, cash burn"),
 "SPCX":("Launch economics and Starlink","subscribers, launch cost, capex"),
+"NTRA":("Serial ctDNA monitoring","Signatera clinical volume, reimbursement, competition, cash flow and dilution"),
 "ANT":("Enterprise AI","Claude adoption, inference costs, dilution")}
 def num(x):
     try:

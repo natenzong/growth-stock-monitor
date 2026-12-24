@@ -18,8 +18,15 @@ def q(sym="MU",p=95,close=100):
 
 class Test(unittest.TestCase):
     def test_universe(self):
-        self.assertEqual(len(m.TICKERS),15)
-        self.assertEqual(set(m.TICKERS),set("KLAC ASML ISRG LLY ETN GEV CEG NVDA MU DELL IBM MSTR TSLA SPCX ANT".split()))
+        self.assertEqual(len(m.TICKERS),16)
+        self.assertEqual(set(m.TICKERS),set("KLAC ASML ISRG LLY ETN GEV CEG NVDA MU DELL IBM MSTR TSLA SPCX ANT NTRA".split()))
+
+    def test_natera(self):
+        for p in (275, 275.01):
+            v=q("NTRA",p,p)
+            m.screen(v,None,prev)
+            self.assertEqual("review_diagnostics" in v["flags"], p<=275)
+            self.assertIsNone(v["review_pe"])
 
     def test_scenario_quotes(self):
         for sym in ("TSLA","SPCX","ANT"):

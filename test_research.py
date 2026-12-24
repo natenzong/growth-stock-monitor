@@ -17,7 +17,7 @@ class Research(unittest.TestCase):
         self.assertNotIn("next_fy_pe",self.v)
         self.assertTrue(self.v["gaps"])
     def test_scenarios(self):
-        for s in ("ANT","SPCX","TSLA","MSTR"):
+        for s in ("ANT","SPCX","TSLA","MSTR","NTRA"):
             r.value(s,self.v,self.q)
             self.assertNotIn("next_fy_pe",self.v)
     def test_invalid(self):
