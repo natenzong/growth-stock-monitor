@@ -1,48 +1,43 @@
 {
   "schema": 1,
-  "collected_at": "2026-12-24T00:00:42.246196+00:00",
+  "collected_at": "2026-12-24T00:30:38.326891+00:00",
   "sources": {
     "price": {
       "source": "data/crypto_latest.json",
       "status": "ok",
-      "asof": "2026-12-23T23:59:48.000Z",
-      "btc_usd": 46997,
-      "return_pct_24h": -2.13444
+      "asof": "2026-12-24T00:29:44.000Z",
+      "btc_usd": 47105,
+      "return_pct_24h": -1.00535
     },
     "derivatives": {
       "source": "https://liqwall.com/coins/btc",
       "status": "ok",
-      "asof": "2026-12-23T23:52:00+00:00",
-      "btc_usd": 47093.0,
-      "long_liquidated_usd_24h": 72600000.0,
-      "short_liquidated_usd_24h": 17800000.0,
+      "asof": "2026-12-24T00:22:00+00:00",
+      "btc_usd": 47088.0,
+      "long_liquidated_usd_24h": 68600000.0,
+      "short_liquidated_usd_24h": 17700000.0,
       "binance_funding_pct_8h": 0.01,
-      "average_funding_pct": 0.0071,
+      "average_funding_pct": 0.007,
       "open_interest_usd": 21400000000.0,
       "oi_change_pct_24h": 3.1
     },
     "spot": {
       "source": "https://fmchart.com/markets/volume-overview/cvd-analytics/bitcoin/",
-      "status": "ok",
-      "asof": "2026-12-23T23:55:00+00:00",
-      "taker_buy_btc_24h": 52630.0,
-      "taker_sell_btc_24h": 56660.0,
-      "net_taker_btc_24h": -4031.53
+      "status": "missing",
+      "error": "ValueError: missing or changed source field"
     },
     "day": {
       "source": "https://fmchart.com/markets/volume-overview/cvd-analytics/bitcoin/",
       "status": "ok",
-      "asof": "2026-12-23T23:45:00+00:00",
-      "net_taker_btc_utc_day": -4114.04
+      "asof": "2026-12-24T00:15:00+00:00",
+      "net_taker_btc_utc_day": 41.75
     }
   },
-  "errors": [],
-  "status": "ok",
+  "errors": [
+    "spot"
+  ],
+  "status": "partial",
   "spot_response_24h": {
-    "status": "watch_only",
-    "imbalance_pct": -3.689,
-    "return_pct_per_1000_abs_net_btc": -0.529,
-    "flow": "net_sell",
-    "pattern": "aligned"
+    "status": "unavailable"
   }
 }
