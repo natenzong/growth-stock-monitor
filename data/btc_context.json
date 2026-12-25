@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "collected_at": "2026-12-25T01:00:35.225405+00:00",
+  "collected_at": "2026-12-25T01:30:29.685328+00:00",
   "indicators": {
     "whale_balance": {
       "status": "ok",
-      "retrieved": "2026-12-24T19:30:27.830822+00:00",
+      "retrieved": "2026-12-25T01:30:29.685328+00:00",
       "source": "https://charts.bgeometrics.com/files/coin_10k_1k.json",
       "cohort": "addresses holding 1000 to 10000 BTC",
       "unit": "BTC",
@@ -18,81 +18,89 @@
     },
     "mvrv": {
       "status": "ok",
-      "retrieved": "2026-12-25T01:00:35.225405+00:00",
+      "retrieved": "2026-12-25T01:30:29.685328+00:00",
       "source": "https://algoros.ai/bitcoin/mvrv-realized-price/",
-      "date": "2026-12-23",
-      "ratio": 0.949,
-      "close_usd": 47013.0,
-      "realized_price_usd": 49541.0
+      "date": "2026-12-24",
+      "ratio": 0.993,
+      "close_usd": 49187.0,
+      "realized_price_usd": 49512.0
     },
     "stablecoins": {
       "status": "ok",
-      "retrieved": "2026-12-24T19:30:27.830822+00:00",
+      "retrieved": "2026-12-25T01:30:29.685328+00:00",
       "sources": [
         "https://stablecoins.llama.fi/stablecoincharts/all?stablecoin=1",
         "https://stablecoins.llama.fi/stablecoincharts/all?stablecoin=2"
       ],
       "unit": "circulating tokens, combined at par, not market value",
       "combined": {
-        "date": "2026-12-24",
-        "level": 238328837134.79,
-        "change_7d": -2565514698.21,
-        "pct_7d": -1.065,
-        "change_30d": -5898941549.21,
-        "pct_30d": -2.4153
+        "date": "2026-12-25",
+        "level": 238856681559.08,
+        "change_7d": -2070132169.92,
+        "pct_7d": -0.8592,
+        "change_30d": -4590207289.92,
+        "pct_30d": -1.8855
       },
       "USDT": {
-        "date": "2026-12-24",
-        "level": 169665234152.64,
-        "change_7d": -2028781915.36,
-        "pct_7d": -1.1816,
-        "change_30d": -5193949983.36,
-        "pct_30d": -2.9704
+        "date": "2026-12-25",
+        "level": 169651414146.4,
+        "change_7d": -2003601882.6,
+        "pct_7d": -1.1672,
+        "change_30d": -4754315058.6,
+        "pct_30d": -2.726
       },
       "USDC": {
-        "date": "2026-12-24",
-        "level": 68663602982.15,
-        "change_7d": -536732782.85,
-        "pct_7d": -0.7756,
-        "change_30d": -704991565.85,
-        "pct_30d": -1.0163
+        "date": "2026-12-25",
+        "level": 69205267412.68,
+        "change_7d": -66530287.32,
+        "pct_7d": -0.096,
+        "change_30d": 164107768.68,
+        "pct_30d": 0.2377
       }
     },
     "cme_basis": {
       "status": "ok",
-      "retrieved": "2026-12-25T01:00:35.225405+00:00",
+      "retrieved": "2026-12-25T01:30:29.685328+00:00",
       "sources": [
         "https://query1.finance.yahoo.com/v8/finance/chart/BTCF27.CME?range=5d&interval=1h",
         "https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD?range=5d&interval=5m"
       ],
       "contract": "BTCF27.CME",
       "futures_usd": 49810.0,
-      "spot_usd": 49145.17,
-      "futures_asof": "2026-12-25T00:41:04+00:00",
-      "spot_asof": "2026-12-25T00:40:00+00:00",
-      "basis_usd": 664.83,
-      "basis_pct": 1.3528,
+      "spot_usd": 49357.43,
+      "futures_asof": "2026-12-25T01:08:03+00:00",
+      "spot_asof": "2026-12-25T01:05:00+00:00",
+      "basis_usd": 452.57,
+      "basis_pct": 0.9169,
       "method": "raw next-calendar-month premium, not annualized or official settlement"
     }
   },
-  "missing": [
-    "recovery"
-  ],
+  "missing": [],
   "recovery": {
     "source": "https://algoros.ai/bitcoin/mvrv-realized-price/",
-    "status": "partial",
-    "stage": null,
-    "streak": null,
+    "status": "ok",
+    "stage": 0,
+    "streak": 0,
     "history": [
       {
         "date": "2026-12-23",
         "close_usd": 47013.0,
         "realized_price_usd": 49541.0,
         "ratio": 0.949
+      },
+      {
+        "date": "2026-12-24",
+        "close_usd": 49187.0,
+        "realized_price_usd": 49512.0,
+        "ratio": 0.993
       }
     ],
     "review_only": true,
-    "reason": "awaiting latest completed UTC date"
+    "asof": "2026-12-24",
+    "verified_days": 0,
+    "lower_bound": false,
+    "next_days": 1,
+    "gap_pct": -0.6564
   },
-  "status": "partial"
+  "status": "ok"
 }
