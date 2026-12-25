@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "collected_at": "2026-12-25T20:30:29.237362+00:00",
+  "collected_at": "2026-12-25T21:00:34.034225+00:00",
   "indicators": {
     "whale_balance": {
       "status": "ok",
-      "retrieved": "2026-12-25T14:30:29.578264+00:00",
+      "retrieved": "2026-12-25T21:00:34.034225+00:00",
       "source": "https://charts.bgeometrics.com/files/coin_10k_1k.json",
       "cohort": "addresses holding 1000 to 10000 BTC",
       "unit": "BTC",
@@ -18,7 +18,7 @@
     },
     "mvrv": {
       "status": "ok",
-      "retrieved": "2026-12-25T14:30:29.578264+00:00",
+      "retrieved": "2026-12-25T21:00:34.034225+00:00",
       "source": "https://algoros.ai/bitcoin/mvrv-realized-price/",
       "date": "2026-12-24",
       "ratio": 0.993,
@@ -27,7 +27,7 @@
     },
     "stablecoins": {
       "status": "ok",
-      "retrieved": "2026-12-25T14:30:29.578264+00:00",
+      "retrieved": "2026-12-25T21:00:34.034225+00:00",
       "sources": [
         "https://stablecoins.llama.fi/stablecoincharts/all?stablecoin=1",
         "https://stablecoins.llama.fi/stablecoincharts/all?stablecoin=2"
@@ -60,18 +60,18 @@
     },
     "cme_basis": {
       "status": "ok",
-      "retrieved": "2026-12-25T20:30:29.237362+00:00",
+      "retrieved": "2026-12-25T21:00:34.034225+00:00",
       "sources": [
         "https://query1.finance.yahoo.com/v8/finance/chart/BTCF27.CME?range=5d&interval=1h",
         "https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD?range=5d&interval=5m"
       ],
       "contract": "BTCF27.CME",
       "futures_usd": 49810.0,
-      "spot_usd": 49426.97,
-      "futures_asof": "2026-12-25T19:40:20+00:00",
-      "spot_asof": "2026-12-25T19:40:00+00:00",
-      "basis_usd": 383.03,
-      "basis_pct": 0.7749,
+      "spot_usd": 49382.51,
+      "futures_asof": "2026-12-25T20:49:39+00:00",
+      "spot_asof": "2026-12-25T20:45:00+00:00",
+      "basis_usd": 427.49,
+      "basis_pct": 0.8657,
       "method": "raw next-calendar-month premium, not annualized or official settlement"
     }
   },
