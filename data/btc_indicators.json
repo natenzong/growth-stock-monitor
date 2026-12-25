@@ -1,47 +1,47 @@
 {
   "schema": 1,
-  "collected_at": "2026-12-25T06:00:43.083997+00:00",
+  "collected_at": "2026-12-25T06:30:32.293000+00:00",
   "sources": {
     "price": {
       "source": "data/crypto_latest.json",
       "status": "ok",
-      "asof": "2026-12-25T05:59:58.000Z",
-      "btc_usd": 49630,
-      "return_pct_24h": 3.99339
+      "asof": "2026-12-25T06:29:53.000Z",
+      "btc_usd": 49737,
+      "return_pct_24h": 4.031
     },
     "derivatives": {
       "source": "https://liqwall.com/coins/btc",
       "status": "ok",
-      "asof": "2026-12-25T05:52:00+00:00",
+      "asof": "2026-12-25T06:22:00+00:00",
       "btc_usd": 49755.0,
       "long_liquidated_usd_24h": 39400000.0,
-      "short_liquidated_usd_24h": 116000000.0,
+      "short_liquidated_usd_24h": 115000000.0,
       "binance_funding_pct_8h": 0.01,
-      "average_funding_pct": 0.0055,
+      "average_funding_pct": 0.0053,
       "open_interest_usd": 22800000000.0,
-      "oi_change_pct_24h": -1.8
+      "oi_change_pct_24h": -2.6
     },
     "spot": {
       "source": "https://fmchart.com/markets/volume-overview/cvd-analytics/bitcoin/",
       "status": "ok",
-      "asof": "2026-12-25T05:55:00+00:00",
-      "taker_buy_btc_24h": 77940.0,
-      "taker_sell_btc_24h": 70060.0,
-      "net_taker_btc_24h": 7881.65
+      "asof": "2026-12-25T06:25:00+00:00",
+      "taker_buy_btc_24h": 77430.0,
+      "taker_sell_btc_24h": 69530.0,
+      "net_taker_btc_24h": 7904.4
     },
     "day": {
       "source": "https://fmchart.com/markets/volume-overview/cvd-analytics/bitcoin/",
       "status": "ok",
-      "asof": "2026-12-25T05:45:00+00:00",
-      "net_taker_btc_utc_day": 829.25
+      "asof": "2026-12-25T06:15:00+00:00",
+      "net_taker_btc_utc_day": 928.71
     }
   },
   "errors": [],
   "status": "ok",
   "spot_response_24h": {
     "status": "watch_only",
-    "imbalance_pct": 5.325,
-    "return_pct_per_1000_abs_net_btc": 0.507,
+    "imbalance_pct": 5.379,
+    "return_pct_per_1000_abs_net_btc": 0.51,
     "flow": "net_buy",
     "pattern": "aligned"
   }
