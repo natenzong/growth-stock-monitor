@@ -1,48 +1,43 @@
 {
   "schema": 1,
-  "collected_at": "2026-12-25T03:00:38.721915+00:00",
+  "collected_at": "2026-12-25T03:30:33.124834+00:00",
   "sources": {
     "price": {
       "source": "data/crypto_latest.json",
       "status": "ok",
-      "asof": "2026-12-25T02:59:50.000Z",
-      "btc_usd": 49348,
-      "return_pct_24h": 4.7374
+      "asof": "2026-12-25T03:29:51.000Z",
+      "btc_usd": 49241,
+      "return_pct_24h": 4.71772
     },
     "derivatives": {
       "source": "https://liqwall.com/coins/btc",
       "status": "ok",
-      "asof": "2026-12-25T02:52:00+00:00",
-      "btc_usd": 49522.0,
-      "long_liquidated_usd_24h": 38700000.0,
+      "asof": "2026-12-25T03:22:00+00:00",
+      "btc_usd": 49322.0,
+      "long_liquidated_usd_24h": 39300000.0,
       "short_liquidated_usd_24h": 124000000.0,
       "binance_funding_pct_8h": 0.01,
-      "average_funding_pct": 0.0062,
-      "open_interest_usd": 22400000000.0,
-      "oi_change_pct_24h": -3.3
+      "average_funding_pct": 0.0065,
+      "open_interest_usd": 22300000000.0,
+      "oi_change_pct_24h": -3.1
     },
     "spot": {
       "source": "https://fmchart.com/markets/volume-overview/cvd-analytics/bitcoin/",
-      "status": "ok",
-      "asof": "2026-12-25T02:55:00+00:00",
-      "taker_buy_btc_24h": 79110.0,
-      "taker_sell_btc_24h": 70600.0,
-      "net_taker_btc_24h": 8507.1
+      "status": "missing",
+      "error": "HTTPError"
     },
     "day": {
       "source": "https://fmchart.com/markets/volume-overview/cvd-analytics/bitcoin/",
-      "status": "ok",
-      "asof": "2026-12-25T02:45:00+00:00",
-      "net_taker_btc_utc_day": 333.63
+      "status": "missing",
+      "error": "HTTPError"
     }
   },
-  "errors": [],
-  "status": "ok",
+  "errors": [
+    "spot",
+    "day"
+  ],
+  "status": "partial",
   "spot_response_24h": {
-    "status": "watch_only",
-    "imbalance_pct": 5.682,
-    "return_pct_per_1000_abs_net_btc": 0.557,
-    "flow": "net_buy",
-    "pattern": "aligned"
+    "status": "unavailable"
   }
 }
