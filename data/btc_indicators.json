@@ -1,48 +1,48 @@
 {
   "schema": 1,
-  "collected_at": "2026-12-26T15:00:37.184292+00:00",
+  "collected_at": "2026-12-26T15:30:28.200202+00:00",
   "sources": {
     "price": {
       "source": "data/crypto_latest.json",
       "status": "ok",
-      "asof": "2026-12-26T14:59:45.000Z",
-      "btc_usd": 49286,
-      "return_pct_24h": -0.31908
+      "asof": "2026-12-26T15:29:53.000Z",
+      "btc_usd": 49403,
+      "return_pct_24h": 0.23133
     },
     "derivatives": {
       "source": "https://liqwall.com/coins/btc",
       "status": "ok",
-      "asof": "2026-12-26T14:52:00+00:00",
-      "btc_usd": 49349.0,
-      "long_liquidated_usd_24h": 39000000.0,
+      "asof": "2026-12-26T15:22:00+00:00",
+      "btc_usd": 49308.0,
+      "long_liquidated_usd_24h": 34200000.0,
       "short_liquidated_usd_24h": 25100000.0,
-      "binance_funding_pct_8h": 0.0009,
-      "average_funding_pct": 0.0024,
+      "binance_funding_pct_8h": 0.0019,
+      "average_funding_pct": 0.0027,
       "open_interest_usd": 22200000000.0,
-      "oi_change_pct_24h": -1.1
+      "oi_change_pct_24h": -2.4
     },
     "spot": {
       "source": "https://fmchart.com/markets/volume-overview/cvd-analytics/bitcoin/",
       "status": "ok",
-      "asof": "2026-12-26T14:55:00+00:00",
-      "taker_buy_btc_24h": 40100.0,
-      "taker_sell_btc_24h": 40840.0,
-      "net_taker_btc_24h": -739.48
+      "asof": "2026-12-26T15:25:00+00:00",
+      "taker_buy_btc_24h": 39210.0,
+      "taker_sell_btc_24h": 39720.0,
+      "net_taker_btc_24h": -512.22
     },
     "day": {
       "source": "https://fmchart.com/markets/volume-overview/cvd-analytics/bitcoin/",
       "status": "ok",
-      "asof": "2026-12-26T14:45:00+00:00",
-      "net_taker_btc_utc_day": -1244.51
+      "asof": "2026-12-26T15:15:00+00:00",
+      "net_taker_btc_utc_day": -1267.14
     }
   },
   "errors": [],
   "status": "ok",
   "spot_response_24h": {
     "status": "watch_only",
-    "imbalance_pct": -0.914,
-    "return_pct_per_1000_abs_net_btc": -0.431,
+    "imbalance_pct": -0.649,
+    "return_pct_per_1000_abs_net_btc": 0.452,
     "flow": "net_sell",
-    "pattern": "aligned"
+    "pattern": "selling_absorbed"
   }
 }
