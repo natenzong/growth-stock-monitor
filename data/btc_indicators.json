@@ -1,45 +1,48 @@
 {
   "schema": 1,
-  "collected_at": "2026-12-26T19:30:30.729846+00:00",
+  "collected_at": "2026-12-26T20:00:39.323241+00:00",
   "sources": {
     "price": {
       "source": "data/crypto_latest.json",
       "status": "ok",
-      "asof": "2026-12-26T19:29:55.000Z",
-      "btc_usd": 49446,
-      "return_pct_24h": 0.13473
+      "asof": "2026-12-26T19:59:58.000Z",
+      "btc_usd": 49466,
+      "return_pct_24h": 0.05473
     },
     "derivatives": {
       "source": "https://liqwall.com/coins/btc",
       "status": "ok",
-      "asof": "2026-12-26T19:22:00+00:00",
-      "btc_usd": 49436.0,
-      "long_liquidated_usd_24h": 33200000.000000004,
+      "asof": "2026-12-26T19:52:00+00:00",
+      "btc_usd": 49439.0,
+      "long_liquidated_usd_24h": 33100000.0,
       "short_liquidated_usd_24h": 26700000.0,
       "binance_funding_pct_8h": 0.0026,
       "average_funding_pct": 0.0024,
       "open_interest_usd": 22300000000.0,
-      "oi_change_pct_24h": -2.1
+      "oi_change_pct_24h": -1.9
     },
     "spot": {
       "source": "https://fmchart.com/markets/volume-overview/cvd-analytics/bitcoin/",
       "status": "ok",
-      "asof": "2026-12-26T19:25:00+00:00",
-      "taker_buy_btc_24h": 38180.0,
-      "taker_sell_btc_24h": 38530.0,
-      "net_taker_btc_24h": -354.58
+      "asof": "2026-12-26T19:55:00+00:00",
+      "taker_buy_btc_24h": 37980.0,
+      "taker_sell_btc_24h": 38420.0,
+      "net_taker_btc_24h": -439.1
     },
     "day": {
       "source": "https://fmchart.com/markets/volume-overview/cvd-analytics/bitcoin/",
       "status": "ok",
-      "asof": "2026-12-26T19:15:00+00:00",
-      "net_taker_btc_utc_day": -1113.48
+      "asof": "2026-12-26T19:45:00+00:00",
+      "net_taker_btc_utc_day": -1162.27
     }
   },
   "errors": [],
   "status": "ok",
   "spot_response_24h": {
-    "status": "near_balance",
-    "imbalance_pct": -0.462
+    "status": "watch_only",
+    "imbalance_pct": -0.575,
+    "return_pct_per_1000_abs_net_btc": 0.125,
+    "flow": "net_sell",
+    "pattern": "selling_absorbed"
   }
 }
