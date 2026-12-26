@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "collected_at": "2026-12-26T05:00:32.711098+00:00",
+  "collected_at": "2026-12-26T05:30:44.193328+00:00",
   "indicators": {
     "whale_balance": {
       "status": "ok",
@@ -60,18 +60,18 @@
     },
     "cme_basis": {
       "status": "ok",
-      "retrieved": "2026-12-26T05:00:32.711098+00:00",
+      "retrieved": "2026-12-26T05:30:44.193328+00:00",
       "sources": [
         "https://query1.finance.yahoo.com/v8/finance/chart/BTCF27.CME?range=5d&interval=1h",
         "https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD?range=5d&interval=5m"
       ],
       "contract": "BTCF27.CME",
       "futures_usd": 49810.0,
-      "spot_usd": 48887.52,
-      "futures_asof": "2026-12-26T04:47:55+00:00",
-      "spot_asof": "2026-12-26T04:45:00+00:00",
-      "basis_usd": 922.48,
-      "basis_pct": 1.8869,
+      "spot_usd": 49036.49,
+      "futures_asof": "2026-12-26T05:05:13+00:00",
+      "spot_asof": "2026-12-26T05:05:00+00:00",
+      "basis_usd": 773.51,
+      "basis_pct": 1.5774,
       "method": "raw next-calendar-month premium, not annualized or official settlement"
     }
   },
