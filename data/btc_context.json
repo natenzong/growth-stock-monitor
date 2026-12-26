@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "collected_at": "2026-12-25T23:30:30.013230+00:00",
+  "collected_at": "2026-12-26T00:00:42.424616+00:00",
   "indicators": {
     "whale_balance": {
       "status": "ok",
@@ -18,7 +18,7 @@
     },
     "mvrv": {
       "status": "ok",
-      "retrieved": "2026-12-25T21:00:34.034225+00:00",
+      "retrieved": "2026-12-26T00:00:42.424616+00:00",
       "source": "https://algoros.ai/bitcoin/mvrv-realized-price/",
       "date": "2026-12-24",
       "ratio": 0.993,
@@ -60,27 +60,29 @@
     },
     "cme_basis": {
       "status": "ok",
-      "retrieved": "2026-12-25T23:30:30.013230+00:00",
+      "retrieved": "2026-12-26T00:00:42.424616+00:00",
       "sources": [
         "https://query1.finance.yahoo.com/v8/finance/chart/BTCF27.CME?range=5d&interval=1h",
         "https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD?range=5d&interval=5m"
       ],
       "contract": "BTCF27.CME",
       "futures_usd": 49810.0,
-      "spot_usd": 49984.62,
-      "futures_asof": "2026-12-25T23:14:51+00:00",
-      "spot_asof": "2026-12-25T23:10:00+00:00",
-      "basis_usd": -174.62,
-      "basis_pct": -0.3493,
+      "spot_usd": 49865.91,
+      "futures_asof": "2026-12-25T23:48:12+00:00",
+      "spot_asof": "2026-12-25T23:45:00+00:00",
+      "basis_usd": -55.91,
+      "basis_pct": -0.1121,
       "method": "raw next-calendar-month premium, not annualized or official settlement"
     }
   },
-  "missing": [],
+  "missing": [
+    "recovery"
+  ],
   "recovery": {
     "source": "https://algoros.ai/bitcoin/mvrv-realized-price/",
-    "status": "ok",
-    "stage": 0,
-    "streak": 0,
+    "status": "partial",
+    "stage": null,
+    "streak": null,
     "history": [
       {
         "date": "2026-12-23",
@@ -96,11 +98,7 @@
       }
     ],
     "review_only": true,
-    "asof": "2026-12-24",
-    "verified_days": 0,
-    "lower_bound": false,
-    "next_days": 1,
-    "gap_pct": -0.6564
+    "reason": "awaiting latest completed UTC date"
   },
-  "status": "ok"
+  "status": "partial"
 }
