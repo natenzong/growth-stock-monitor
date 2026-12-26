@@ -1,48 +1,45 @@
 {
   "schema": 1,
-  "collected_at": "2026-12-26T20:45:45.804978+00:00",
+  "collected_at": "2026-12-26T21:00:34.258110+00:00",
   "sources": {
     "price": {
       "source": "data/crypto_latest.json",
       "status": "ok",
-      "asof": "2026-12-26T20:44:53.000Z",
-      "btc_usd": 49407,
-      "return_pct_24h": 0.04083
+      "asof": "2026-12-26T20:59:49.000Z",
+      "btc_usd": 49395,
+      "return_pct_24h": 0.05488
     },
     "derivatives": {
       "source": "https://liqwall.com/coins/btc",
       "status": "ok",
-      "asof": "2026-12-26T20:42:00+00:00",
-      "btc_usd": 49393.0,
+      "asof": "2026-12-26T20:52:00+00:00",
+      "btc_usd": 49411.0,
       "long_liquidated_usd_24h": 33000000.0,
       "short_liquidated_usd_24h": 26700000.0,
-      "binance_funding_pct_8h": 0.0035,
-      "average_funding_pct": 0.0031,
+      "binance_funding_pct_8h": 0.0038,
+      "average_funding_pct": 0.0033,
       "open_interest_usd": 22300000000.0,
       "oi_change_pct_24h": -1.8
     },
     "spot": {
       "source": "https://fmchart.com/markets/volume-overview/cvd-analytics/bitcoin/",
       "status": "ok",
-      "asof": "2026-12-26T20:40:00+00:00",
-      "taker_buy_btc_24h": 38180.0,
-      "taker_sell_btc_24h": 38610.0,
-      "net_taker_btc_24h": -434.89
+      "asof": "2026-12-26T20:55:00+00:00",
+      "taker_buy_btc_24h": 38290.0,
+      "taker_sell_btc_24h": 38530.0,
+      "net_taker_btc_24h": -240.13
     },
     "day": {
       "source": "https://fmchart.com/markets/volume-overview/cvd-analytics/bitcoin/",
       "status": "ok",
-      "asof": "2026-12-26T20:30:00+00:00",
-      "net_taker_btc_utc_day": -1310.11
+      "asof": "2026-12-26T20:45:00+00:00",
+      "net_taker_btc_utc_day": -1269.56
     }
   },
   "errors": [],
   "status": "ok",
   "spot_response_24h": {
-    "status": "watch_only",
-    "imbalance_pct": -0.566,
-    "return_pct_per_1000_abs_net_btc": 0.094,
-    "flow": "net_sell",
-    "pattern": "selling_absorbed"
+    "status": "near_balance",
+    "imbalance_pct": -0.313
   }
 }
