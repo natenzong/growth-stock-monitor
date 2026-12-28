@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "collected_at": "2026-12-28T00:30:36.679233+00:00",
+  "collected_at": "2026-12-28T01:00:39.764166+00:00",
   "indicators": {
     "whale_balance": {
       "status": "ok",
@@ -18,7 +18,7 @@
     },
     "mvrv": {
       "status": "ok",
-      "retrieved": "2026-12-28T00:30:36.679233+00:00",
+      "retrieved": "2026-12-28T01:00:39.764166+00:00",
       "source": "https://algoros.ai/bitcoin/mvrv-realized-price/",
       "date": "2026-12-26",
       "ratio": 0.996,
@@ -60,18 +60,18 @@
     },
     "cme_basis": {
       "status": "ok",
-      "retrieved": "2026-12-28T00:30:36.679233+00:00",
+      "retrieved": "2026-12-28T01:00:39.764166+00:00",
       "sources": [
         "https://query1.finance.yahoo.com/v8/finance/chart/BTCF27.CME?range=5d&interval=1h",
         "https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD?range=5d&interval=5m"
       ],
       "contract": "BTCF27.CME",
-      "futures_usd": 49485.0,
-      "spot_usd": 49238.59,
-      "futures_asof": "2026-12-28T00:20:32+00:00",
-      "spot_asof": "2026-12-28T00:20:00+00:00",
-      "basis_usd": 246.41,
-      "basis_pct": 0.5004,
+      "futures_usd": 49325.0,
+      "spot_usd": 49060.01,
+      "futures_asof": "2026-12-28T00:47:03+00:00",
+      "spot_asof": "2026-12-28T00:45:00+00:00",
+      "basis_usd": 264.99,
+      "basis_pct": 0.5401,
       "method": "raw next-calendar-month premium, not annualized or official settlement"
     }
   },
