@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "collected_at": "2026-12-28T05:30:28.857811+00:00",
+  "collected_at": "2026-12-28T05:57:19.813586+00:00",
   "indicators": {
     "whale_balance": {
       "status": "ok",
-      "retrieved": "2026-12-27T23:30:35.657632+00:00",
+      "retrieved": "2026-12-28T05:57:19.813586+00:00",
       "source": "https://charts.bgeometrics.com/files/coin_10k_1k.json",
       "cohort": "addresses holding 1000 to 10000 BTC",
       "unit": "BTC",
       "interpretation": "address balance proxy only; custody and threshold migrations possible",
-      "date": "2026-12-26",
-      "level": 4219037.8322,
-      "change_7d": 33657.0238,
-      "pct_7d": 0.8042,
-      "change_30d": 24256.0068,
-      "pct_30d": 0.5782
+      "date": "2026-12-27",
+      "level": 4244590.2603,
+      "change_7d": 82799.0792,
+      "pct_7d": 1.9895,
+      "change_30d": 66519.806,
+      "pct_30d": 1.5921
     },
     "mvrv": {
       "status": "ok",
@@ -27,51 +27,51 @@
     },
     "stablecoins": {
       "status": "ok",
-      "retrieved": "2026-12-27T23:30:35.657632+00:00",
+      "retrieved": "2026-12-28T05:57:19.813586+00:00",
       "sources": [
         "https://stablecoins.llama.fi/stablecoincharts/all?stablecoin=1",
         "https://stablecoins.llama.fi/stablecoincharts/all?stablecoin=2"
       ],
       "unit": "circulating tokens, combined at par, not market value",
       "combined": {
-        "date": "2026-12-27",
-        "level": 238760357401.07,
-        "change_7d": -703984821.93,
-        "pct_7d": -0.294,
-        "change_30d": -4226914086.93,
-        "pct_30d": -1.7396
+        "date": "2026-12-28",
+        "level": 238809651037.66,
+        "change_7d": -645398183.34,
+        "pct_7d": -0.2695,
+        "change_30d": -4443527105.34,
+        "pct_30d": -1.8267
       },
       "USDT": {
-        "date": "2026-12-27",
-        "level": 169469422146.01,
-        "change_7d": -672510940.99,
+        "date": "2026-12-28",
+        "level": 169469422245.9,
+        "change_7d": -672510840.1,
         "pct_7d": -0.3953,
-        "change_30d": -4304436635.99,
-        "pct_30d": -2.477
+        "change_30d": -4397592433.1,
+        "pct_30d": -2.5293
       },
       "USDC": {
-        "date": "2026-12-27",
-        "level": 69290935255.06,
-        "change_7d": -31473880.94,
-        "pct_7d": -0.0454,
-        "change_30d": 77522549.06,
-        "pct_30d": 0.112
+        "date": "2026-12-28",
+        "level": 69340228791.76,
+        "change_7d": 27112656.76,
+        "pct_7d": 0.0391,
+        "change_30d": -45934672.24,
+        "pct_30d": -0.0662
       }
     },
     "cme_basis": {
       "status": "ok",
-      "retrieved": "2026-12-28T05:30:28.857811+00:00",
+      "retrieved": "2026-12-28T05:57:19.813586+00:00",
       "sources": [
         "https://query1.finance.yahoo.com/v8/finance/chart/BTCF27.CME?range=5d&interval=1h",
         "https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD?range=5d&interval=5m"
       ],
       "contract": "BTCF27.CME",
-      "futures_usd": 48490.0,
-      "spot_usd": 48276.32,
-      "futures_asof": "2026-12-28T05:19:57+00:00",
-      "spot_asof": "2026-12-28T05:15:00+00:00",
-      "basis_usd": 213.68,
-      "basis_pct": 0.4426,
+      "futures_usd": 48575.0,
+      "spot_usd": 48376.82,
+      "futures_asof": "2026-12-28T05:47:10+00:00",
+      "spot_asof": "2026-12-28T05:45:00+00:00",
+      "basis_usd": 198.18,
+      "basis_pct": 0.4097,
       "method": "raw next-calendar-month premium, not annualized or official settlement"
     }
   },
