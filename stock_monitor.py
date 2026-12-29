@@ -10,8 +10,13 @@ from zoneinfo import ZoneInfo
 import pandas_market_calendars as mcal
 import yfinance as yf
 
-ADDITIONAL_TICKERS = "VRTX TMO DHR BSX SYK HUM AVGO ANET VRT CIEN PWR POWL APH GOOGL MSFT AMZN PLTR AMD TSM META NVO BMNR COIN SPXC APP NAMS WVE NSIT SKY WDC STX NEM FOXA FOX SE RIOT".split()
+ADDITIONAL_TICKERS = "VRTX TMO DHR BSX SYK HUM AVGO ANET VRT CIEN PWR POWL APH".split()
 TICKERS = "KLAC ASML LLY ISRG ETN GEV CEG NVDA MU DELL IBM MSTR TSLA SPCX ANT NTRA TTMI BEAM U RLAY".split() + ADDITIONAL_TICKERS
+# Additional price coverage without changing the SEC issuer universe.
+QUOTE_ONLY = "GOOGL MSFT AMZN PLTR AMD TSM META NVO BMNR COIN SPXC APP NAMS WVE NSIT SKY WDC STX NEM FOXA FOX SE RIOT".split()
+QUOTE_TICKERS = TICKERS + QUOTE_ONLY
+if len(set(QUOTE_TICKERS)) != 56 or len(QUOTE_TICKERS) != 56:
+    raise ValueError("Expected 56 distinct equity symbols")
 OUT = Path(os.getenv("OUTPUT_DIR", "data"))
 ET = ZoneInfo("America/New_York")
 UTC = timezone.utc
@@ -86,6 +91,9 @@ def screen(q, row, prev_session):
         q["valuation_method"] = "separate BTC NAV and financing review"
         flags.extend("review_"+str(x) for x in (53,45,35) if q["price"] <= x)
         return
+    if symbol in QUOTE_ONLY:
+        q["valuation_method"] = "quote only"
+        return
     if symbol in ADDITIONAL_TICKERS:
         q["valuation_method"] = "research review without a fixed PE threshold"
         if symbol == "HUM" and q["price"] <= 415:
@@ -145,7 +153,7 @@ def enrich(q):
 def portfolio_checks(quotes):
     # Only public price inputs. A consumer joins positions privately.
     valid = {s:q for s,q in quotes.items() if q.get("status")=="ok"}
-    return dict(markable=list(valid), missing_marks=[s for s in TICKERS if s not in valid],
+    return dict(markable=list(valid), missing_marks=[s for s in QUOTE_TICKERS if s not in valid],
         missing_pnl=[s for s,q in valid.items() if q["pnl_per_share"] is None],
         review_queue=sorted((s for s,q in valid.items() if q["review_reasons"]),
                             key=lambda s:-abs(valid[s]["change_pct"] or 0)),
@@ -164,10 +172,10 @@ def publish(quotes, session):
     for q in quotes.values():
         if q["status"]=="ok":
             enrich(q)
-    missing = [s for s in TICKERS if quotes.get(s,{}).get("status")!="ok"]
+    missing = [s for s in QUOTE_TICKERS if quotes.get(s,{}).get("status")!="ok"]
     gaps = [s for s,q in quotes.items() if q.get("calculation_gaps")]
     result = dict(schema=2, collected_at=now.isoformat(), session=str(session.name.date()),
-                  portfolio_checks=portfolio_checks(quotes), expected=len(TICKERS), successful_quotes=len(TICKERS)-len(missing),
+                  portfolio_checks=portfolio_checks(quotes), expected=len(QUOTE_TICKERS), successful_quotes=len(QUOTE_TICKERS)-len(missing),
                   missing=missing, calculation_gaps=gaps, quotes=quotes,
                   status="partial" if missing or gaps else "ok",
                   review=[s for s,q in quotes.items() if q.get("flags")],
@@ -198,8 +206,8 @@ def main():
     except (OSError, ValueError):
         rows = {}
     with ThreadPoolExecutor(max_workers=3) as pool:
-        results = pool.map(lambda s:collect(s,session,days.iloc[-2],rows),TICKERS)
-        publish(dict(zip(TICKERS,results)),session)
+        results = pool.map(lambda s:collect(s,session,days.iloc[-2],rows),QUOTE_TICKERS)
+        publish(dict(zip(QUOTE_TICKERS,results)),session)
 
 
 if __name__ == "__main__":
