@@ -9,6 +9,19 @@ from stock_monitor import TICKERS, PE_REVIEW, OUT
 UTC=timezone.utc
 # Tickers are verified again by the consumer before acting.
 THESIS={
+"VRTX":("Cystic fibrosis and new therapies","launch uptake, pipeline risk and patent protection"),
+"TMO":("Life science tools","biopharma demand, organic growth and cash conversion"),
+"DHR":("Bioprocessing and diagnostics","orders, instrument utilization and margins"),
+"BSX":("Interventional devices","procedure growth, competition and safety"),
+"SYK":("Orthopedics and surgical equipment","procedure volumes, pricing and integration"),
+"HUM":("Medicare Advantage recovery","medical costs, plan pricing, Stars and reimbursement"),
+"AVGO":("Custom silicon and networking","customer concentration, software retention and cash flow"),
+"ANET":("Data center switching","cloud orders, customer concentration and gross margins"),
+"VRT":("Power and thermal management","backlog conversion, margins and working capital"),
+"CIEN":("Optical networking","carrier spending, cloud orders and cash conversion"),
+"PWR":("Grid construction","backlog, project execution and cash conversion"),
+"POWL":("Electrical distribution equipment","order conversion, project mix and margins"),
+"APH":("High-speed interconnects","organic growth, acquisitions and cash conversion"),
 "KLAC":("Process control intensity","wafer fab orders, China controls"),
 "ASML":("EUV adoption","bookings, export restrictions"),
 "ISRG":("Procedure growth","placements, recurring margins"),
