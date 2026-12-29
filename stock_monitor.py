@@ -10,7 +10,8 @@ from zoneinfo import ZoneInfo
 import pandas_market_calendars as mcal
 import yfinance as yf
 
-TICKERS = "KLAC ASML LLY ISRG ETN GEV CEG NVDA MU DELL IBM MSTR TSLA SPCX ANT NTRA TTMI BEAM U RLAY".split()
+ADDITIONAL_TICKERS = "VRTX TMO DHR BSX SYK HUM AVGO ANET VRT CIEN PWR POWL APH".split()
+TICKERS = "KLAC ASML LLY ISRG ETN GEV CEG NVDA MU DELL IBM MSTR TSLA SPCX ANT NTRA TTMI BEAM U RLAY".split() + ADDITIONAL_TICKERS
 OUT = Path(os.getenv("OUTPUT_DIR", "data"))
 ET = ZoneInfo("America/New_York")
 UTC = timezone.utc
@@ -84,6 +85,11 @@ def screen(q, row, prev_session):
     if symbol == "MSTR":
         q["valuation_method"] = "separate BTC NAV and financing review"
         flags.extend("review_"+str(x) for x in (53,45,35) if q["price"] <= x)
+        return
+    if symbol in ADDITIONAL_TICKERS:
+        q["valuation_method"] = "research review without a fixed PE threshold"
+        if symbol == "HUM" and q["price"] <= 415:
+            flags.append("review_entry")
         return
     if not row or not positive(row.get("forward_pe")):
         issues.append("missing or stale prior-session valuation")
