@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "collected_at": "2026-12-29T01:00:37.762072+00:00",
+  "collected_at": "2026-12-29T01:30:30.887007+00:00",
   "indicators": {
     "whale_balance": {
       "status": "ok",
@@ -18,12 +18,12 @@
     },
     "mvrv": {
       "status": "ok",
-      "retrieved": "2026-12-29T01:00:37.762072+00:00",
+      "retrieved": "2026-12-29T01:30:30.887007+00:00",
       "source": "https://algoros.ai/bitcoin/mvrv-realized-price/",
-      "date": "2026-12-27",
-      "ratio": 0.995,
-      "close_usd": 49251.0,
-      "realized_price_usd": 49499.0
+      "date": "2026-12-28",
+      "ratio": 0.992,
+      "close_usd": 48968.0,
+      "realized_price_usd": 49385.0
     },
     "stablecoins": {
       "status": "ok",
@@ -60,29 +60,27 @@
     },
     "cme_basis": {
       "status": "ok",
-      "retrieved": "2026-12-29T01:00:37.762072+00:00",
+      "retrieved": "2026-12-29T01:30:30.887007+00:00",
       "sources": [
         "https://query1.finance.yahoo.com/v8/finance/chart/BTCF27.CME?range=5d&interval=1h",
         "https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD?range=5d&interval=5m"
       ],
       "contract": "BTCF27.CME",
-      "futures_usd": 49255.0,
-      "spot_usd": 48963.05,
-      "futures_asof": "2026-12-29T00:49:22+00:00",
-      "spot_asof": "2026-12-29T00:45:00+00:00",
-      "basis_usd": 291.95,
-      "basis_pct": 0.5963,
+      "futures_usd": 49305.0,
+      "spot_usd": 49076.47,
+      "futures_asof": "2026-12-29T01:19:50+00:00",
+      "spot_asof": "2026-12-29T01:15:00+00:00",
+      "basis_usd": 228.53,
+      "basis_pct": 0.4657,
       "method": "raw next-calendar-month premium, not annualized or official settlement"
     }
   },
-  "missing": [
-    "recovery"
-  ],
+  "missing": [],
   "recovery": {
     "source": "https://algoros.ai/bitcoin/mvrv-realized-price/",
-    "status": "partial",
-    "stage": null,
-    "streak": null,
+    "status": "ok",
+    "stage": 0,
+    "streak": 0,
     "history": [
       {
         "date": "2026-12-23",
@@ -113,10 +111,20 @@
         "close_usd": 49251.0,
         "realized_price_usd": 49499.0,
         "ratio": 0.995
+      },
+      {
+        "date": "2026-12-28",
+        "close_usd": 48968.0,
+        "realized_price_usd": 49385.0,
+        "ratio": 0.992
       }
     ],
     "review_only": true,
-    "reason": "awaiting latest completed UTC date"
+    "asof": "2026-12-28",
+    "verified_days": 0,
+    "lower_bound": false,
+    "next_days": 1,
+    "gap_pct": -0.8444
   },
-  "status": "partial"
+  "status": "ok"
 }
