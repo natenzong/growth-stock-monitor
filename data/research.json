@@ -1,6 +1,6 @@
 {
  "session": "2026-12-29",
- "quote_batch": "2026-12-29T16:19:03.677401+00:00",
+ "quote_batch": "2026-12-29T16:29:13.343805+00:00",
  "source": "Yahoo Finance via yfinance. Retrieval date is not estimate revision date. Analyst low/median/high are not intrinsic values. Verify ADR, split, currency and earnings changes.",
  "review": [
   "MU",
@@ -15,21 +15,22 @@
     "Process control intensity",
     "wafer fab orders, China controls"
    ],
-   "retrieved": "2026-12-29T14:35:47.094109+00:00",
+   "retrieved": "2026-12-29T16:29:14.200954+00:00",
    "gaps": [],
    "name": "KLA Corporation",
    "report_currency": "USD",
    "freeCashflow": 2816840192.0,
    "operatingMargins": 0.4264,
-   "currentPrice": 140.87,
+   "currentPrice": 139.55,
    "numberOfAnalystOpinions": 26.0,
    "sales_ttm": 14505794560.0,
-   "shares": 1302962402.214808,
+   "shares": 1302962402.0064492,
    "analyst_range_usd": [
     145.0,
     197.5,
     260.0
    ],
+   "statement_version": 2,
    "quarter_end": "2026-09-30",
    "revenue": 4136015000.0,
    "net_income": 1548588000.0,
@@ -48,11 +49,29 @@
     "vs200": -21.84,
     "relative_volume": 0.48
    },
+   "price": 139.5800018310547,
+   "bar": "2026-12-29T16:28:00+00:00",
+   "flags": [
+    "review_valuation"
+   ],
+   "target_returns_pct": [
+    3.88,
+    41.5,
+    86.27
+   ],
    "eps_revision_pct": -0.8,
    "method": "next FY EPS sensitivity, fixed review PE",
+   "next_fy_pe": 19.8,
+   "sensitivity_usd": [
+    124.06,
+    155.07,
+    186.08
+   ],
+   "screen_gap_pct": 11.1,
    "validation": {
-    "checked": "2026-12-29T16:19:05.234720+00:00",
+    "checked": "2026-12-29T16:29:16.278031+00:00",
     "gaps": [],
+    "warnings": [],
     "issuer_snapshot": "2026-12-18",
     "issuer": {
      "cik": 319201,
@@ -60,6 +79,7 @@
      "exchange": "Nasdaq"
     },
     "filing_source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000319201.json",
+    "currency": "USD",
     "filing_snapshot": "2026-12-18",
     "quarter": {
      "revenue": {
@@ -83,39 +103,33 @@
       "accn": "0000319201-26-000034"
      }
     },
+    "sec_gaps": [],
+    "sec_status": "matched",
     "forecast_source": "https://stockanalysis.com/stocks/klac/forecast/",
     "forecast": {
      "fy": "2028",
      "eps": 7.05,
      "within_5pct": true
     },
-    "quote_batch": "2026-12-29T16:19:03.677401+00:00",
+    "quote_batch": "2026-12-29T16:29:13.343805+00:00",
     "stress": {
      "pe_if_eps_falls_pct": {
-      "25": 26.32,
-      "50": 39.48,
-      "75": 78.96
+      "25": 26.4,
+      "50": 39.6,
+      "75": 79.21
      },
-     "provider_fcf_yield_pct": 1.554
+     "provider_fcf_yield_pct": 1.549
     }
    },
-   "price": 139.13999938964844,
-   "bar": "2026-12-29T16:18:00+00:00",
-   "flags": [
-    "review_valuation"
-   ],
-   "target_returns_pct": [
-    4.21,
-    41.94,
-    86.86
-   ],
-   "next_fy_pe": 19.74,
-   "sensitivity_usd": [
-    124.06,
-    155.07,
-    186.08
-   ],
-   "screen_gap_pct": 11.45
+   "reported_quarter": {
+    "end": "2026-09-30",
+    "currency": "USD",
+    "revenue": 4136015000,
+    "net_income": 1548588000,
+    "gaap_eps": 1.18,
+    "source": "SEC",
+    "comparison": "matched"
+   }
   },
   "ASML": {
    "symbol": "ASML",
@@ -123,21 +137,22 @@
     "EUV adoption",
     "bookings, export restrictions"
    ],
-   "retrieved": "2026-12-29T14:35:47.091406+00:00",
+   "retrieved": "2026-12-29T16:29:14.211460+00:00",
    "gaps": [],
    "name": "ASML Holding N.V.",
    "report_currency": "EUR",
    "freeCashflow": 10374124544.0,
    "operatingMargins": 0.38551998,
-   "currentPrice": 1392.124,
+   "currentPrice": 1383.44,
    "numberOfAnalystOpinions": 17.0,
    "sales_ttm": 39473500160.0,
-   "shares": 385417745.89045227,
+   "shares": 385417706.77152604,
    "analyst_range_usd": [
-    826.7151,
-    2017.6426,
-    2808.896
+    824.42456,
+    2012.0525,
+    2801.1135
    ],
+   "statement_version": 2,
    "quarter_end": "2026-09-30",
    "revenue": 11662000000.0,
    "net_income": 4960400000.0,
@@ -149,7 +164,7 @@
    "fy_end": "2027-12-31",
    "estimate_count": 27.0,
    "eps_30d_ago": 56.94492,
-   "eurusd": 1.0686043500900269,
+   "eurusd": 1.0656436681747437,
    "fx_day": "2026-12-29",
    "technicals": {
     "asof": 1798491600,
@@ -158,51 +173,84 @@
     "vs200": -11.9,
     "relative_volume": 0.89
    },
+   "price": 1383.43994140625,
+   "bar": "2026-12-29T16:29:00+00:00",
+   "flags": [
+    "review_valuation"
+   ],
+   "target_returns_pct": [
+    -40.41,
+    45.44,
+    102.47
+   ],
    "eps_revision_pct": 0.14,
    "method": "next FY EPS sensitivity, fixed review PE",
+   "next_fy_pe": 22.77,
+   "sensitivity_usd": [
+    1069.56,
+    1336.95,
+    1604.33
+   ],
+   "screen_gap_pct": -3.36,
    "validation": {
-    "checked": "2026-12-29T16:19:05.234720+00:00",
+    "checked": "2026-12-29T16:29:16.278031+00:00",
     "gaps": [
-     "revenue: no comparable filing",
-     "net_income: no comparable filing",
      "forecast currency check needed"
     ],
-    "issuer_snapshot": "2026-12-18",
+    "warnings": [],
+    "issuer_snapshot": "2026-12-29",
     "issuer": {
      "cik": 937966,
      "name": "ASML HOLDING NV",
      "exchange": "Nasdaq"
     },
     "filing_source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000937966.json",
-    "filing_snapshot": "2026-12-18",
-    "quarter": {},
+    "currency": "EUR",
+    "supplement_source": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/financial_statementsxusx.htm",
+    "filing_snapshot": "2026-12-29",
+    "quarter": {
+     "revenue": {
+      "val": 11662000000,
+      "end": "2026-09-27",
+      "accn": "0001628280-26-065813",
+      "source": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/financial_statementsxusx.htm",
+      "within_1pct": true
+     },
+     "net_income": {
+      "val": 4960400000,
+      "end": "2026-09-27",
+      "accn": "0001628280-26-065813",
+      "source": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/financial_statementsxusx.htm",
+      "within_1pct": true
+     },
+     "gaap_eps": {
+      "val": 12.93,
+      "end": "2026-09-27",
+      "accn": "0001628280-26-065813",
+      "source": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/financial_statementsxusx.htm"
+     }
+    },
+    "sec_gaps": [],
+    "sec_status": "matched",
     "forecast_source": "https://stockanalysis.com/stocks/asml/forecast/",
-    "quote_batch": "2026-12-29T16:19:03.677401+00:00",
+    "quote_batch": "2026-12-29T16:29:13.343805+00:00",
     "stress": {
      "pe_if_eps_falls_pct": {
-      "25": 30.28,
-      "50": 45.43,
-      "75": 90.85
+      "25": 30.35,
+      "50": 45.53,
+      "75": 91.06
      }
     }
    },
-   "price": 1384.100341796875,
-   "bar": "2026-12-29T16:18:00+00:00",
-   "flags": [
-    "review_valuation"
-   ],
-   "target_returns_pct": [
-    -40.27,
-    45.77,
-    102.94
-   ],
-   "next_fy_pe": 22.71,
-   "sensitivity_usd": [
-    1072.53,
-    1340.66,
-    1608.79
-   ],
-   "screen_gap_pct": -3.14
+   "reported_quarter": {
+    "end": "2026-09-27",
+    "currency": "EUR",
+    "revenue": 11662000000,
+    "net_income": 4960400000,
+    "gaap_eps": 12.93,
+    "source": "SEC",
+    "comparison": "matched"
+   }
   },
   "LLY": {
    "symbol": "LLY",
@@ -210,21 +258,22 @@
     "Metabolic therapies",
     "capacity, trial data, reimbursement"
    ],
-   "retrieved": "2026-12-29T14:35:47.092900+00:00",
+   "retrieved": "2026-12-29T16:29:14.194862+00:00",
    "gaps": [],
    "name": "Eli Lilly and Company",
    "report_currency": "USD",
    "freeCashflow": 9343699968.0,
    "operatingMargins": 0.51254004,
-   "currentPrice": 1349.335,
+   "currentPrice": 1345.86,
    "numberOfAnalystOpinions": 30.0,
    "sales_ttm": 86461997056.0,
-   "shares": 890745043.1390277,
+   "shares": 890745000.5438902,
    "analyst_range_usd": [
     960.0,
     1600.0,
     1795.0
    ],
+   "statement_version": 2,
    "quarter_end": "2026-09-30",
    "revenue": 24397000000.0,
    "net_income": 6451000000.0,
@@ -243,11 +292,27 @@
     "vs200": 16.25,
     "relative_volume": 0.48
    },
+   "price": 1345.8599853515625,
+   "bar": "2026-12-29T16:29:00+00:00",
+   "flags": [],
+   "target_returns_pct": [
+    -28.67,
+    18.88,
+    33.37
+   ],
    "eps_revision_pct": -0.37,
    "method": "next FY EPS sensitivity, fixed review PE",
+   "next_fy_pe": 26.45,
+   "sensitivity_usd": [
+    1017.79,
+    1272.24,
+    1526.69
+   ],
+   "screen_gap_pct": -5.47,
    "validation": {
-    "checked": "2026-12-29T16:19:05.234720+00:00",
+    "checked": "2026-12-29T16:29:16.278031+00:00",
     "gaps": [],
+    "warnings": [],
     "issuer_snapshot": "2026-12-18",
     "issuer": {
      "cik": 59478,
@@ -255,6 +320,7 @@
      "exchange": "NYSE"
     },
     "filing_source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000059478.json",
+    "currency": "USD",
     "filing_snapshot": "2026-12-18",
     "quarter": {
      "revenue": {
@@ -278,37 +344,33 @@
       "accn": "0000059478-26-000108"
      }
     },
+    "sec_gaps": [],
+    "sec_status": "matched",
     "forecast_source": "https://stockanalysis.com/stocks/lly/forecast/",
     "forecast": {
      "fy": "2027",
      "eps": 50.89,
      "within_5pct": true
     },
-    "quote_batch": "2026-12-29T16:19:03.677401+00:00",
+    "quote_batch": "2026-12-29T16:29:13.343805+00:00",
     "stress": {
      "pe_if_eps_falls_pct": {
-      "25": 35.3,
-      "50": 52.94,
-      "75": 105.89
+      "25": 35.26,
+      "50": 52.89,
+      "75": 105.79
      },
      "provider_fcf_yield_pct": 0.779
     }
    },
-   "price": 1347.1700439453125,
-   "bar": "2026-12-29T16:18:00+00:00",
-   "flags": [],
-   "target_returns_pct": [
-    -28.74,
-    18.77,
-    33.24
-   ],
-   "next_fy_pe": 26.47,
-   "sensitivity_usd": [
-    1017.79,
-    1272.24,
-    1526.69
-   ],
-   "screen_gap_pct": -5.56
+   "reported_quarter": {
+    "end": "2026-09-30",
+    "currency": "USD",
+    "revenue": 24397000000,
+    "net_income": 6451000000,
+    "gaap_eps": 7.22,
+    "source": "SEC",
+    "comparison": "matched"
+   }
   },
   "ISRG": {
    "symbol": "ISRG",
@@ -316,21 +378,22 @@
     "Procedure growth",
     "placements, recurring margins"
    ],
-   "retrieved": "2026-12-29T14:35:47.139681+00:00",
+   "retrieved": "2026-12-29T16:29:14.287242+00:00",
    "gaps": [],
    "name": "Intuitive Surgical, Inc.",
    "report_currency": "USD",
    "freeCashflow": 3434800128.0,
    "operatingMargins": 0.31702,
-   "currentPrice": 434.915,
+   "currentPrice": 435.56,
    "numberOfAnalystOpinions": 32.0,
    "sales_ttm": 11578000384.0,
-   "shares": 346643722.32735133,
+   "shares": 346643701.3499862,
    "analyst_range_usd": [
     324.0,
     500.0,
     685.0
    ],
+   "statement_version": 2,
    "quarter_end": "2026-09-30",
    "revenue": 3048700000.0,
    "net_income": 522800000.0,
@@ -349,11 +412,27 @@
     "vs200": 4.16,
     "relative_volume": 0.48
    },
+   "price": 435.55999755859375,
+   "bar": "2026-12-29T16:29:00+00:00",
+   "flags": [],
+   "target_returns_pct": [
+    -25.61,
+    14.79,
+    57.27
+   ],
    "eps_revision_pct": 0.06,
    "method": "next FY EPS sensitivity, fixed review PE",
+   "next_fy_pe": 34.91,
+   "sensitivity_usd": [
+    329.37,
+    411.71,
+    494.05
+   ],
+   "screen_gap_pct": -5.48,
    "validation": {
-    "checked": "2026-12-29T16:19:05.234720+00:00",
+    "checked": "2026-12-29T16:29:16.278031+00:00",
     "gaps": [],
+    "warnings": [],
     "issuer_snapshot": "2026-12-18",
     "issuer": {
      "cik": 1035267,
@@ -361,6 +440,7 @@
      "exchange": "Nasdaq"
     },
     "filing_source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001035267.json",
+    "currency": "USD",
     "filing_snapshot": "2026-12-18",
     "quarter": {
      "revenue": {
@@ -384,37 +464,33 @@
       "accn": "0001035267-26-000071"
      }
     },
+    "sec_gaps": [],
+    "sec_status": "matched",
     "forecast_source": "https://stockanalysis.com/stocks/isrg/forecast/",
     "forecast": {
      "fy": "2027",
      "eps": 12.48,
      "within_5pct": true
     },
-    "quote_batch": "2026-12-29T16:19:03.677401+00:00",
+    "quote_batch": "2026-12-29T16:29:13.343805+00:00",
     "stress": {
      "pe_if_eps_falls_pct": {
-      "25": 46.54,
-      "50": 69.81,
-      "75": 139.61
+      "25": 46.55,
+      "50": 69.82,
+      "75": 139.65
      },
-     "provider_fcf_yield_pct": 2.276
+     "provider_fcf_yield_pct": 2.275
     }
    },
-   "price": 435.4525146484375,
-   "bar": "2026-12-29T16:18:00+00:00",
-   "flags": [],
-   "target_returns_pct": [
-    -25.59,
-    14.82,
-    57.31
-   ],
-   "next_fy_pe": 34.9,
-   "sensitivity_usd": [
-    329.37,
-    411.71,
-    494.05
-   ],
-   "screen_gap_pct": -5.45
+   "reported_quarter": {
+    "end": "2026-09-30",
+    "currency": "USD",
+    "revenue": 3048700000,
+    "net_income": 522800000,
+    "gaap_eps": 1.49,
+    "source": "SEC",
+    "comparison": "matched"
+   }
   },
   "ETN": {
    "symbol": "ETN",
@@ -422,21 +498,22 @@
     "Electrification",
     "orders, backlog conversion"
    ],
-   "retrieved": "2026-12-29T14:35:47.140887+00:00",
+   "retrieved": "2026-12-29T16:29:14.295197+00:00",
    "gaps": [],
    "name": "Eaton Corporation plc",
    "report_currency": "USD",
    "freeCashflow": 3034749952.0,
    "operatingMargins": 0.17721,
-   "currentPrice": 335.695,
+   "currentPrice": 332.965,
    "numberOfAnalystOpinions": 26.0,
    "sales_ttm": 31984001024.0,
-   "shares": 388500002.53801817,
+   "shares": 388499987.3980749,
    "analyst_range_usd": [
     333.0,
     446.69,
     556.0
    ],
+   "statement_version": 2,
    "quarter_end": "2026-09-30",
    "revenue": 8947000000.0,
    "net_income": 1078000000.0,
@@ -455,11 +532,27 @@
     "vs200": -14.36,
     "relative_volume": 0.51
    },
+   "price": 332.9649963378906,
+   "bar": "2026-12-29T16:29:00+00:00",
+   "flags": [],
+   "target_returns_pct": [
+    0.01,
+    34.16,
+    66.98
+   ],
    "eps_revision_pct": -1.1,
    "method": "next FY EPS sensitivity, fixed review PE",
+   "next_fy_pe": 20.35,
+   "sensitivity_usd": [
+    248.67,
+    310.84,
+    373.01
+   ],
+   "screen_gap_pct": -6.64,
    "validation": {
-    "checked": "2026-12-29T16:19:05.234720+00:00",
+    "checked": "2026-12-29T16:29:16.278031+00:00",
     "gaps": [],
+    "warnings": [],
     "issuer_snapshot": "2026-12-18",
     "issuer": {
      "cik": 1551182,
@@ -467,6 +560,7 @@
      "exchange": "NYSE"
     },
     "filing_source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001551182.json",
+    "currency": "USD",
     "filing_snapshot": "2026-12-18",
     "quarter": {
      "revenue": {
@@ -490,37 +584,33 @@
       "accn": "0001551182-26-000040"
      }
     },
+    "sec_gaps": [],
+    "sec_status": "matched",
     "forecast_source": "https://stockanalysis.com/stocks/etn/forecast/",
     "forecast": {
      "fy": "2027",
      "eps": 16.36,
      "within_5pct": true
     },
-    "quote_batch": "2026-12-29T16:19:03.677401+00:00",
+    "quote_batch": "2026-12-29T16:29:13.343805+00:00",
     "stress": {
      "pe_if_eps_falls_pct": {
-      "25": 27.1,
-      "50": 40.65,
-      "75": 81.31
+      "25": 27.14,
+      "50": 40.7,
+      "75": 81.41
      },
-     "provider_fcf_yield_pct": 2.349
+     "provider_fcf_yield_pct": 2.346
     }
    },
-   "price": 332.54998779296875,
-   "bar": "2026-12-29T16:18:00+00:00",
-   "flags": [],
-   "target_returns_pct": [
-    0.14,
-    34.32,
-    67.19
-   ],
-   "next_fy_pe": 20.33,
-   "sensitivity_usd": [
-    248.67,
-    310.84,
-    373.01
-   ],
-   "screen_gap_pct": -6.53
+   "reported_quarter": {
+    "end": "2026-09-30",
+    "currency": "USD",
+    "revenue": 8947000000,
+    "net_income": 1078000000,
+    "gaap_eps": 2.77,
+    "source": "SEC",
+    "comparison": "matched"
+   }
   },
   "GEV": {
    "symbol": "GEV",
@@ -528,21 +618,22 @@
     "Grid and turbine buildout",
     "backlog, service margins"
    ],
-   "retrieved": "2026-12-29T14:35:47.181634+00:00",
+   "retrieved": "2026-12-29T16:29:14.374622+00:00",
    "gaps": [],
    "name": "GE Vernova Inc.",
    "report_currency": "USD",
    "freeCashflow": 22098874368.0,
    "operatingMargins": 0.08218,
-   "currentPrice": 813.71,
+   "currentPrice": 811.125,
    "numberOfAnalystOpinions": 33.0,
    "sales_ttm": 44039999488.0,
-   "shares": 264677075.81325042,
+   "shares": 264677068.91046387,
    "analyst_range_usd": [
     498.0,
     1100.0,
     1400.0
    ],
+   "statement_version": 2,
    "quarter_end": "2026-09-30",
    "revenue": 12642000000.0,
    "net_income": 1291000000.0,
@@ -561,11 +652,27 @@
     "vs200": -13.57,
     "relative_volume": 0.42
    },
+   "price": 811.125,
+   "bar": "2026-12-29T16:28:00+00:00",
+   "flags": [],
+   "target_returns_pct": [
+    -38.6,
+    35.61,
+    72.6
+   ],
    "eps_revision_pct": 0.05,
    "method": "next FY EPS sensitivity, fixed review PE",
+   "next_fy_pe": 30.9,
+   "sensitivity_usd": [
+    566.94,
+    708.67,
+    850.41
+   ],
+   "screen_gap_pct": -12.63,
    "validation": {
-    "checked": "2026-12-29T16:19:05.234720+00:00",
+    "checked": "2026-12-29T16:29:16.278031+00:00",
     "gaps": [],
+    "warnings": [],
     "issuer_snapshot": "2026-12-18",
     "issuer": {
      "cik": 1996810,
@@ -573,6 +680,7 @@
      "exchange": "NYSE"
     },
     "filing_source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001996810.json",
+    "currency": "USD",
     "filing_snapshot": "2026-12-18",
     "quarter": {
      "revenue": {
@@ -596,37 +704,33 @@
       "accn": "0001996810-26-000163"
      }
     },
+    "sec_gaps": [],
+    "sec_status": "matched",
     "forecast_source": "https://stockanalysis.com/stocks/gev/forecast/",
     "forecast": {
      "fy": "2027",
      "eps": 26.52,
      "within_5pct": true
     },
-    "quote_batch": "2026-12-29T16:19:03.677401+00:00",
+    "quote_batch": "2026-12-29T16:29:13.343805+00:00",
     "stress": {
      "pe_if_eps_falls_pct": {
-      "25": 41.14,
-      "50": 61.7,
-      "75": 123.41
+      "25": 41.2,
+      "50": 61.81,
+      "75": 123.61
      },
-     "provider_fcf_yield_pct": 10.311
+     "provider_fcf_yield_pct": 10.294
     }
    },
-   "price": 809.780029296875,
-   "bar": "2026-12-29T16:18:00+00:00",
-   "flags": [],
-   "target_returns_pct": [
-    -38.5,
-    35.84,
-    72.89
-   ],
-   "next_fy_pe": 30.85,
-   "sensitivity_usd": [
-    566.94,
-    708.67,
-    850.41
-   ],
-   "screen_gap_pct": -12.49
+   "reported_quarter": {
+    "end": "2026-09-30",
+    "currency": "USD",
+    "revenue": 12642000000,
+    "net_income": 1291000000,
+    "gaap_eps": 4.81,
+    "source": "SEC",
+    "comparison": "matched"
+   }
   },
   "CEG": {
    "symbol": "CEG",
@@ -634,21 +738,22 @@
     "Nuclear capacity",
     "contract pricing, regulatory costs"
    ],
-   "retrieved": "2026-12-29T14:35:47.182559+00:00",
+   "retrieved": "2026-12-29T16:29:14.386803+00:00",
    "gaps": [],
    "name": "Constellation Energy Corporation",
    "report_currency": "USD",
    "freeCashflow": -5374000128.0,
    "operatingMargins": 0.17944999,
-   "currentPrice": 276.095,
+   "currentPrice": 279.555,
    "numberOfAnalystOpinions": 24.0,
    "sales_ttm": 34250000384.0,
-   "shares": 351608520.6034154,
+   "shares": 351608505.117061,
    "analyst_range_usd": [
     238.0,
     345.0,
     400.0
    ],
+   "statement_version": 2,
    "quarter_end": "2026-09-30",
    "revenue": 9550000000.0,
    "net_income": 1835000000.0,
@@ -667,54 +772,86 @@
     "vs200": 0.95,
     "relative_volume": 0.46
    },
+   "price": 279.55499267578125,
+   "bar": "2026-12-29T16:28:00+00:00",
+   "flags": [],
+   "target_returns_pct": [
+    -14.86,
+    23.41,
+    43.08
+   ],
    "eps_revision_pct": -0.0,
    "method": "next FY EPS sensitivity, fixed review PE",
+   "next_fy_pe": 20.89,
+   "sensitivity_usd": [
+    192.71,
+    240.88,
+    289.06
+   ],
+   "screen_gap_pct": -13.83,
    "validation": {
-    "checked": "2026-12-29T16:19:05.234720+00:00",
-    "gaps": [
-     "revenue: no comparable filing",
-     "net_income: no comparable filing"
-    ],
-    "issuer_snapshot": "2026-12-18",
+    "checked": "2026-12-29T16:29:16.278031+00:00",
+    "gaps": [],
+    "warnings": [],
+    "issuer_snapshot": "2026-12-29",
     "issuer": {
      "cik": 1868275,
      "name": "Constellation Energy Corp",
      "exchange": "Nasdaq"
     },
     "filing_source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001868275.json",
-    "filing_snapshot": "2026-12-18",
-    "quarter": {},
+    "currency": "USD",
+    "supplement_source": "https://www.sec.gov/Archives/edgar/data/1168165/000186827526000116/ceg-20261109991.htm",
+    "filing_snapshot": "2026-12-29",
+    "quarter": {
+     "revenue": {
+      "val": 9550000000,
+      "end": "2026-09-30",
+      "accn": "0001868275-26-000116",
+      "source": "https://www.sec.gov/Archives/edgar/data/1168165/000186827526000116/ceg-20261109991.htm",
+      "within_1pct": true
+     },
+     "net_income": {
+      "val": 1835000000,
+      "end": "2026-09-30",
+      "accn": "0001868275-26-000116",
+      "source": "https://www.sec.gov/Archives/edgar/data/1168165/000186827526000116/ceg-20261109991.htm",
+      "within_1pct": true
+     },
+     "gaap_eps": {
+      "val": 5.19,
+      "end": "2026-09-30",
+      "accn": "0001868275-26-000116",
+      "source": "https://www.sec.gov/Archives/edgar/data/1168165/000186827526000116/ceg-20261109991.htm"
+     }
+    },
+    "sec_gaps": [],
+    "sec_status": "matched",
     "forecast_source": "https://stockanalysis.com/stocks/ceg/forecast/",
     "forecast": {
      "fy": "2027",
      "eps": 13.38,
      "within_5pct": true
     },
-    "quote_batch": "2026-12-29T16:19:03.677401+00:00",
+    "quote_batch": "2026-12-29T16:29:13.343805+00:00",
     "stress": {
      "pe_if_eps_falls_pct": {
-      "25": 27.8,
-      "50": 41.71,
-      "75": 83.41
+      "25": 27.85,
+      "50": 41.78,
+      "75": 83.56
      },
-     "provider_fcf_yield_pct": -5.477
+     "provider_fcf_yield_pct": -5.467
     }
    },
-   "price": 279.07000732421875,
-   "bar": "2026-12-29T16:18:00+00:00",
-   "flags": [],
-   "target_returns_pct": [
-    -14.72,
-    23.62,
-    43.33
-   ],
-   "next_fy_pe": 20.85,
-   "sensitivity_usd": [
-    192.71,
-    240.88,
-    289.06
-   ],
-   "screen_gap_pct": -13.68
+   "reported_quarter": {
+    "end": "2026-09-30",
+    "currency": "USD",
+    "revenue": 9550000000,
+    "net_income": 1835000000,
+    "gaap_eps": 5.19,
+    "source": "SEC",
+    "comparison": "matched"
+   }
   },
   "NVDA": {
    "symbol": "NVDA",
@@ -722,21 +859,22 @@
     "AI accelerators",
     "hyperscaler capex, gross margin"
    ],
-   "retrieved": "2026-12-29T14:35:47.223255+00:00",
+   "retrieved": "2026-12-29T16:29:14.540318+00:00",
    "gaps": [],
    "name": "NVIDIA Corporation",
    "report_currency": "USD",
    "freeCashflow": 77337624576.0,
    "operatingMargins": 0.66082,
-   "currentPrice": 142.5932,
+   "currentPrice": 141.025,
    "numberOfAnalystOpinions": 59.0,
    "sales_ttm": 361808003072.0,
-   "shares": 23999999332.142067,
+   "shares": 23999999321.08491,
    "analyst_range_usd": [
     135.0,
     230.0,
     360.0
    ],
+   "statement_version": 2,
    "quarter_end": "2026-10-31",
    "revenue": 115844000000.0,
    "net_income": 65287000000.0,
@@ -755,11 +893,29 @@
     "vs200": -28.38,
     "relative_volume": 0.6
    },
+   "price": 141.0596923828125,
+   "bar": "2026-12-29T16:29:00+00:00",
+   "flags": [
+    "review_valuation"
+   ],
+   "target_returns_pct": [
+    -4.3,
+    63.05,
+    155.21
+   ],
    "eps_revision_pct": -0.25,
    "method": "next FY EPS sensitivity, fixed review PE",
+   "next_fy_pe": 8.48,
+   "sensitivity_usd": [
+    266.25,
+    332.81,
+    399.38
+   ],
+   "screen_gap_pct": 135.94,
    "validation": {
-    "checked": "2026-12-29T16:19:05.234720+00:00",
+    "checked": "2026-12-29T16:29:16.278031+00:00",
     "gaps": [],
+    "warnings": [],
     "issuer_snapshot": "2026-12-18",
     "issuer": {
      "cik": 1045810,
@@ -767,6 +923,7 @@
      "exchange": "Nasdaq"
     },
     "filing_source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+    "currency": "USD",
     "filing_snapshot": "2026-12-18",
     "quarter": {
      "revenue": {
@@ -790,13 +947,15 @@
       "accn": "0001045810-26-000101"
      }
     },
+    "sec_gaps": [],
+    "sec_status": "matched",
     "forecast_source": "https://stockanalysis.com/stocks/nvda/forecast/",
     "forecast": {
      "fy": "2028",
      "eps": 16.62,
      "within_5pct": true
     },
-    "quote_batch": "2026-12-29T16:19:03.677401+00:00",
+    "quote_batch": "2026-12-29T16:29:13.343805+00:00",
     "stress": {
      "pe_if_eps_falls_pct": {
       "25": 11.3,
@@ -806,23 +965,15 @@
      "provider_fcf_yield_pct": 2.284
     }
    },
-   "price": 141.05999755859375,
-   "bar": "2026-12-29T16:19:00+00:00",
-   "flags": [
-    "review_valuation"
-   ],
-   "target_returns_pct": [
-    -4.3,
-    63.05,
-    155.21
-   ],
-   "next_fy_pe": 8.48,
-   "sensitivity_usd": [
-    266.25,
-    332.81,
-    399.38
-   ],
-   "screen_gap_pct": 135.94
+   "reported_quarter": {
+    "end": "2026-10-25",
+    "currency": "USD",
+    "revenue": 115844000000,
+    "net_income": 65287000000,
+    "gaap_eps": 2.7,
+    "source": "SEC",
+    "comparison": "matched"
+   }
   },
   "MU": {
    "symbol": "MU",
@@ -830,21 +981,22 @@
     "HBM adoption",
     "memory pricing, capex, normalized cycle EPS"
    ],
-   "retrieved": "2026-12-29T14:35:47.223750+00:00",
+   "retrieved": "2026-12-29T16:29:14.475075+00:00",
    "gaps": [],
    "name": "Micron Technology, Inc.",
    "report_currency": "USD",
    "freeCashflow": 47328374784.0,
    "operatingMargins": 0.79695,
-   "currentPrice": 743.1506,
+   "currentPrice": 728.2118,
    "numberOfAnalystOpinions": 46.0,
    "sales_ttm": 183157997568.0,
-   "shares": 1130655102.0371914,
+   "shares": 1130655063.0681896,
    "analyst_range_usd": [
     361.0,
     1175.0,
     3000.0
    ],
+   "statement_version": 2,
    "quarter_end": "2026-11-30",
    "revenue": 63613000000.0,
    "net_income": 47211000000.0,
@@ -863,11 +1015,29 @@
     "vs200": -7.87,
     "relative_volume": 0.71
    },
+   "price": 728.2150268554688,
+   "bar": "2026-12-29T16:29:00+00:00",
+   "flags": [
+    "review_valuation"
+   ],
+   "target_returns_pct": [
+    -50.43,
+    61.35,
+    311.97
+   ],
    "eps_revision_pct": 0.37,
    "method": "next FY EPS sensitivity, fixed review PE",
+   "next_fy_pe": 3.54,
+   "sensitivity_usd": [
+    822.96,
+    1028.71,
+    1234.45
+   ],
+   "screen_gap_pct": 41.26,
    "validation": {
-    "checked": "2026-12-29T16:19:05.234720+00:00",
+    "checked": "2026-12-29T16:29:16.278031+00:00",
     "gaps": [],
+    "warnings": [],
     "issuer_snapshot": "2026-12-18",
     "issuer": {
      "cik": 723125,
@@ -875,6 +1045,7 @@
      "exchange": "Nasdaq"
     },
     "filing_source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json",
+    "currency": "USD",
     "filing_snapshot": "2026-12-18",
     "quarter": {
      "revenue": {
@@ -898,39 +1069,33 @@
       "accn": "0000723125-26-000044"
      }
     },
+    "sec_gaps": [],
+    "sec_status": "matched",
     "forecast_source": "https://stockanalysis.com/stocks/mu/forecast/",
     "forecast": {
      "fy": "2028",
      "eps": 205.74,
      "within_5pct": true
     },
-    "quote_batch": "2026-12-29T16:19:03.677401+00:00",
+    "quote_batch": "2026-12-29T16:29:13.343805+00:00",
     "stress": {
      "pe_if_eps_falls_pct": {
       "25": 4.72,
       "50": 7.08,
-      "75": 14.17
+      "75": 14.16
      },
-     "provider_fcf_yield_pct": 5.744
+     "provider_fcf_yield_pct": 5.748
     }
    },
-   "price": 728.8001098632812,
-   "bar": "2026-12-29T16:19:00+00:00",
-   "flags": [
-    "review_valuation"
-   ],
-   "target_returns_pct": [
-    -50.47,
-    61.22,
-    311.64
-   ],
-   "next_fy_pe": 3.54,
-   "sensitivity_usd": [
-    822.96,
-    1028.71,
-    1234.45
-   ],
-   "screen_gap_pct": 41.15
+   "reported_quarter": {
+    "end": "2026-12-03",
+    "currency": "USD",
+    "revenue": 63613000000,
+    "net_income": 47211000000,
+    "gaap_eps": 41.19,
+    "source": "SEC",
+    "comparison": "matched"
+   }
   },
   "DELL": {
    "symbol": "DELL",
@@ -938,21 +1103,22 @@
     "AI servers",
     "gross margins, working capital"
    ],
-   "retrieved": "2026-12-29T14:35:47.234181+00:00",
+   "retrieved": "2026-12-29T16:29:14.524335+00:00",
    "gaps": [],
    "name": "Dell Technologies Inc.",
    "report_currency": "USD",
    "freeCashflow": 5141374976.0,
    "operatingMargins": 0.11321,
-   "currentPrice": 362.5989,
+   "currentPrice": 357.88168,
    "numberOfAnalystOpinions": 26.0,
    "sales_ttm": 179129008128.0,
-   "shares": 623532153.4621313,
+   "shares": 623532155.5436981,
    "analyst_range_usd": [
     325.0,
     500.0,
     700.0
    ],
+   "statement_version": 2,
    "quarter_end": "2026-10-31",
    "revenue": 54937000000.0,
    "net_income": 5673000000.0,
@@ -971,13 +1137,29 @@
     "vs200": -3.82,
     "relative_volume": 0.54
    },
+   "price": 358.2074890136719,
+   "bar": "2026-12-29T16:29:00+00:00",
+   "flags": [],
+   "target_returns_pct": [
+    -9.27,
+    39.58,
+    95.42
+   ],
    "eps_revision_pct": 7.41,
    "method": "next FY EPS sensitivity, fixed review PE",
+   "next_fy_pe": 11.71,
+   "sensitivity_usd": [
+    244.76,
+    305.95,
+    367.14
+   ],
+   "screen_gap_pct": -14.59,
    "validation": {
-    "checked": "2026-12-29T16:19:05.234720+00:00",
+    "checked": "2026-12-29T16:29:16.278031+00:00",
     "gaps": [
      "forecast difference"
     ],
+    "warnings": [],
     "issuer_snapshot": "2026-12-18",
     "issuer": {
      "cik": 1571996,
@@ -985,6 +1167,7 @@
      "exchange": "NYSE"
     },
     "filing_source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001571996.json",
+    "currency": "USD",
     "filing_snapshot": "2026-12-18",
     "quarter": {
      "revenue": {
@@ -1008,37 +1191,33 @@
       "accn": "0001571996-26-000054"
      }
     },
+    "sec_gaps": [],
+    "sec_status": "matched",
     "forecast_source": "https://stockanalysis.com/stocks/dell/forecast/",
     "forecast": {
      "fy": "2028",
      "eps": 34.93,
      "within_5pct": false
     },
-    "quote_batch": "2026-12-29T16:19:03.677401+00:00",
+    "quote_batch": "2026-12-29T16:29:13.343805+00:00",
     "stress": {
      "pe_if_eps_falls_pct": {
-      "25": 15.65,
-      "50": 23.47,
-      "75": 46.95
+      "25": 15.61,
+      "50": 23.42,
+      "75": 46.83
      },
-     "provider_fcf_yield_pct": 2.296
+     "provider_fcf_yield_pct": 2.302
     }
    },
-   "price": 359.1099853515625,
-   "bar": "2026-12-29T16:18:00+00:00",
-   "flags": [],
-   "target_returns_pct": [
-    -9.5,
-    39.23,
-    94.93
-   ],
-   "next_fy_pe": 11.74,
-   "sensitivity_usd": [
-    244.76,
-    305.95,
-    367.14
-   ],
-   "screen_gap_pct": -14.8
+   "reported_quarter": {
+    "end": "2026-10-30",
+    "currency": "USD",
+    "revenue": 54937000000,
+    "net_income": 5673000000,
+    "gaap_eps": 8.82,
+    "source": "SEC",
+    "comparison": "matched"
+   }
   },
   "IBM": {
    "symbol": "IBM",
@@ -1046,21 +1225,22 @@
     "Enterprise software",
     "organic growth, cash conversion"
    ],
-   "retrieved": "2026-12-29T14:35:47.262548+00:00",
+   "retrieved": "2026-12-29T16:29:14.632370+00:00",
    "gaps": [],
    "name": "International Business Machines Corporation",
    "report_currency": "USD",
    "freeCashflow": 12354875392.0,
    "operatingMargins": 0.18383,
-   "currentPrice": 282.56,
+   "currentPrice": 283.565,
    "numberOfAnalystOpinions": 24.0,
    "sales_ttm": 69868003328.0,
-   "shares": 945120804.5300113,
+   "shares": 945120860.924303,
    "analyst_range_usd": [
     174.0,
     272.745,
     345.0
    ],
+   "statement_version": 2,
    "quarter_end": "2026-09-30",
    "revenue": 17103000000.0,
    "net_income": 2190000000.0,
@@ -1079,11 +1259,27 @@
     "vs200": 14.49,
     "relative_volume": 0.4
    },
+   "price": 283.56500244140625,
+   "bar": "2026-12-29T16:29:00+00:00",
+   "flags": [],
+   "target_returns_pct": [
+    -38.64,
+    -3.82,
+    21.67
+   ],
    "eps_revision_pct": 0.15,
    "method": "next FY EPS sensitivity, fixed review PE",
+   "next_fy_pe": 21.39,
+   "sensitivity_usd": [
+    190.93,
+    238.66,
+    286.39
+   ],
+   "screen_gap_pct": -15.84,
    "validation": {
-    "checked": "2026-12-29T16:19:05.234720+00:00",
+    "checked": "2026-12-29T16:29:16.278031+00:00",
     "gaps": [],
+    "warnings": [],
     "issuer_snapshot": "2026-12-18",
     "issuer": {
      "cik": 51143,
@@ -1091,6 +1287,7 @@
      "exchange": "NYSE"
     },
     "filing_source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000051143.json",
+    "currency": "USD",
     "filing_snapshot": "2026-12-18",
     "quarter": {
      "revenue": {
@@ -1114,37 +1311,33 @@
       "accn": "0000051143-26-000095"
      }
     },
+    "sec_gaps": [],
+    "sec_status": "matched",
     "forecast_source": "https://stockanalysis.com/stocks/ibm/forecast/",
     "forecast": {
      "fy": "2027",
      "eps": 13.26,
      "within_5pct": true
     },
-    "quote_batch": "2026-12-29T16:19:03.677401+00:00",
+    "quote_batch": "2026-12-29T16:29:13.343805+00:00",
     "stress": {
      "pe_if_eps_falls_pct": {
       "25": 28.52,
-      "50": 42.79,
-      "75": 85.57
+      "50": 42.77,
+      "75": 85.55
      },
-     "provider_fcf_yield_pct": 4.609
+     "provider_fcf_yield_pct": 4.61
     }
    },
-   "price": 283.6499938964844,
-   "bar": "2026-12-29T16:18:00+00:00",
-   "flags": [],
-   "target_returns_pct": [
-    -38.66,
-    -3.84,
-    21.63
-   ],
-   "next_fy_pe": 21.39,
-   "sensitivity_usd": [
-    190.93,
-    238.66,
-    286.39
-   ],
-   "screen_gap_pct": -15.86
+   "reported_quarter": {
+    "end": "2026-09-30",
+    "currency": "USD",
+    "revenue": 17103000000,
+    "net_income": 2190000000,
+    "gaap_eps": 2.3,
+    "source": "SEC",
+    "comparison": "matched"
+   }
   },
   "MSTR": {
    "symbol": "MSTR",
@@ -1152,21 +1345,22 @@
     "Bitcoin per diluted share",
     "debt, preferreds, issuance, mNAV"
    ],
-   "retrieved": "2026-12-29T14:35:47.265408+00:00",
+   "retrieved": "2026-12-29T16:29:14.622050+00:00",
    "gaps": [],
    "name": "Strategy Inc",
    "report_currency": "USD",
    "freeCashflow": -3240532992.0,
    "operatingMargins": -11.00134,
-   "currentPrice": 65.51,
+   "currentPrice": 62.02,
    "numberOfAnalystOpinions": 15.0,
    "sales_ttm": 495083008.0,
-   "shares": 440503510.30377036,
+   "shares": 440503501.0641728,
    "analyst_range_usd": [
     75.0,
     180.0,
     435.0
    ],
+   "statement_version": 2,
    "quarter_end": "2026-09-30",
    "revenue": 125427000.0,
    "net_income": 19118933000.0,
@@ -1185,67 +1379,88 @@
     "vs200": -48.84,
     "relative_volume": 1.0
    },
+   "price": 62.02000045776367,
+   "bar": "2026-12-29T16:29:00+00:00",
+   "flags": [],
+   "target_returns_pct": [
+    20.93,
+    190.23,
+    601.39
+   ],
    "eps_revision_pct": 17.55,
    "method": "NAV required",
+   "stages": {
+    "53": -14.54,
+    "45": -27.44,
+    "35": -43.57
+   },
    "validation": {
-    "checked": "2026-12-29T16:19:05.234720+00:00",
+    "checked": "2026-12-29T16:29:16.278031+00:00",
     "gaps": [
-     "net_income: mismatch",
      "forecast difference"
     ],
-    "issuer_snapshot": "2026-12-18",
+    "warnings": [
+     "Provider reports common income; reconciled to GAAP net income"
+    ],
+    "issuer_snapshot": "2026-12-29",
     "issuer": {
      "cik": 1050446,
      "name": "Strategy Inc",
      "exchange": "Nasdaq"
     },
     "filing_source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001050446.json",
-    "filing_snapshot": "2026-12-18",
+    "currency": "USD",
+    "supplement_source": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm",
+    "filing_snapshot": "2026-12-29",
     "quarter": {
      "revenue": {
       "val": 125427000,
       "end": "2026-09-30",
-      "filed": "2026-11-02",
       "accn": "0001050446-26-000060",
+      "source": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm",
       "within_1pct": true
      },
      "net_income": {
       "val": 19532972000,
       "end": "2026-09-30",
-      "filed": "2026-11-02",
       "accn": "0001050446-26-000060",
+      "source": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm",
       "within_1pct": false
      },
      "gaap_eps": {
       "val": 44.75,
       "end": "2026-09-30",
-      "filed": "2026-11-02",
-      "accn": "0001050446-26-000060"
+      "accn": "0001050446-26-000060",
+      "source": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm"
      }
     },
+    "common_income_bridge": {
+     "preferred_dividends": 419556000,
+     "repurchase_contribution": 5517000,
+     "common_income": 19118933000,
+     "source": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm"
+    },
+    "sec_gaps": [],
+    "sec_status": "reconciled",
     "forecast_source": "https://stockanalysis.com/stocks/mstr/forecast/",
     "forecast": {
      "fy": "2027",
      "eps": 17.24,
      "within_5pct": false
     },
-    "quote_batch": "2026-12-29T16:19:03.677401+00:00",
+    "quote_batch": "2026-12-29T16:29:13.343805+00:00",
     "stress": {
-     "provider_fcf_yield_pct": -11.873
+     "provider_fcf_yield_pct": -11.861
     }
    },
-   "price": 61.959999084472656,
-   "bar": "2026-12-29T16:18:00+00:00",
-   "flags": [],
-   "target_returns_pct": [
-    21.05,
-    190.51,
-    602.07
-   ],
-   "stages": {
-    "53": -14.46,
-    "45": -27.37,
-    "35": -43.51
+   "reported_quarter": {
+    "end": "2026-09-30",
+    "currency": "USD",
+    "revenue": 125427000,
+    "net_income": 19532972000,
+    "gaap_eps": 44.75,
+    "source": "SEC",
+    "comparison": "reconciled"
    }
   },
   "TSLA": {
@@ -1254,21 +1469,22 @@
     "Energy and autonomy",
     "auto margins, paid deployment, cash burn"
    ],
-   "retrieved": "2026-12-29T14:35:47.277399+00:00",
+   "retrieved": "2026-12-29T16:29:14.633241+00:00",
    "gaps": [],
    "name": "Tesla, Inc.",
    "report_currency": "USD",
    "freeCashflow": 5210999808.0,
    "operatingMargins": 0.03403,
-   "currentPrice": 386.0819,
+   "currentPrice": 385.3,
    "numberOfAnalystOpinions": 43.0,
    "sales_ttm": 103569997824.0,
-   "shares": 3952758042.6847253,
+   "shares": 3952758000.519076,
    "analyst_range_usd": [
     128.11,
     430.0,
     600.0
    ],
+   "statement_version": 2,
    "quarter_end": "2026-09-30",
    "revenue": 28046000000.0,
    "net_income": 787000000.0,
@@ -1287,11 +1503,21 @@
     "vs200": 1.82,
     "relative_volume": 0.61
    },
+   "price": 385.3196105957031,
+   "bar": "2026-12-29T16:29:00+00:00",
+   "flags": [],
+   "target_returns_pct": [
+    -66.75,
+    11.6,
+    55.71
+   ],
    "eps_revision_pct": 0.05,
    "method": "analyst range and sales multiple, validate business scenarios",
+   "price_sales": 14.71,
    "validation": {
-    "checked": "2026-12-29T16:19:05.234720+00:00",
+    "checked": "2026-12-29T16:29:16.278031+00:00",
     "gaps": [],
+    "warnings": [],
     "issuer_snapshot": "2026-12-18",
     "issuer": {
      "cik": 1318605,
@@ -1299,6 +1525,7 @@
      "exchange": "Nasdaq"
     },
     "filing_source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json",
+    "currency": "USD",
     "filing_snapshot": "2026-12-18",
     "quarter": {
      "revenue": {
@@ -1322,31 +1549,33 @@
       "accn": "0001628280-26-066775"
      }
     },
+    "sec_gaps": [],
+    "sec_status": "matched",
     "forecast_source": "https://stockanalysis.com/stocks/tsla/forecast/",
     "forecast": {
      "fy": "2027",
      "eps": 2.16,
      "within_5pct": true
     },
-    "quote_batch": "2026-12-29T16:19:03.677401+00:00",
+    "quote_batch": "2026-12-29T16:29:13.343805+00:00",
     "stress": {
      "implied_pe_at_net_margin_pct": {
-      "10": 147.2,
-      "20": 73.6,
-      "30": 49.07
+      "10": 147.1,
+      "20": 73.55,
+      "30": 49.03
      },
      "provider_fcf_yield_pct": 0.342
     }
    },
-   "price": 385.7300109863281,
-   "bar": "2026-12-29T16:18:00+00:00",
-   "flags": [],
-   "target_returns_pct": [
-    -66.79,
-    11.48,
-    55.55
-   ],
-   "price_sales": 14.72
+   "reported_quarter": {
+    "end": "2026-09-30",
+    "currency": "USD",
+    "revenue": 28046000000,
+    "net_income": 787000000,
+    "gaap_eps": 0.22,
+    "source": "SEC",
+    "comparison": "matched"
+   }
   },
   "SPCX": {
    "symbol": "SPCX",
@@ -1354,21 +1583,22 @@
     "Launch economics and Starlink",
     "subscribers, launch cost, capex"
    ],
-   "retrieved": "2026-12-29T14:35:47.302146+00:00",
+   "retrieved": "2026-12-29T16:29:14.714419+00:00",
    "gaps": [],
    "name": "Space Exploration Technologies Corp.",
    "report_currency": "USD",
    "freeCashflow": null,
    "operatingMargins": 0.01794,
-   "currentPrice": 153.91,
+   "currentPrice": 157.33,
    "numberOfAnalystOpinions": 40.0,
    "sales_ttm": 32042999808.0,
-   "shares": 13581064752.335781,
+   "shares": 13581064477.467741,
    "analyst_range_usd": [
     70.0,
     242.5,
     800.0
    ],
+   "statement_version": 2,
    "quarter_end": "2026-09-30",
    "revenue": 14575000000.0,
    "net_income": 4404000000.0,
@@ -1389,13 +1619,23 @@
     "vs200": 7.19,
     "relative_volume": 0.56
    },
+   "price": 157.3300018310547,
+   "bar": "2026-12-29T16:29:00+00:00",
+   "flags": [],
+   "target_returns_pct": [
+    -55.51,
+    54.13,
+    408.49
+   ],
    "eps_revision_pct": -5.96,
    "method": "analyst range and sales multiple, validate business scenarios",
+   "price_sales": 66.68,
    "validation": {
-    "checked": "2026-12-29T16:19:05.234720+00:00",
+    "checked": "2026-12-29T16:29:16.278031+00:00",
     "gaps": [
      "forecast difference"
     ],
+    "warnings": [],
     "issuer_snapshot": "2026-12-18",
     "issuer": {
      "cik": 1181412,
@@ -1403,6 +1643,7 @@
      "exchange": "Nasdaq"
     },
     "filing_source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json",
+    "currency": "USD",
     "filing_snapshot": "2026-12-18",
     "quarter": {
      "revenue": {
@@ -1426,30 +1667,32 @@
       "accn": "0001628280-26-066880"
      }
     },
+    "sec_gaps": [],
+    "sec_status": "matched",
     "forecast_source": "https://stockanalysis.com/stocks/spcx/forecast/",
     "forecast": {
      "fy": "2027",
      "eps": 3.33,
      "within_5pct": false
     },
-    "quote_batch": "2026-12-29T16:19:03.677401+00:00",
+    "quote_batch": "2026-12-29T16:29:13.343805+00:00",
     "stress": {
      "implied_pe_at_net_margin_pct": {
-      "10": 667.2,
-      "20": 333.6,
-      "30": 222.4
+      "10": 666.8,
+      "20": 333.4,
+      "30": 222.27
      }
     }
    },
-   "price": 157.42999267578125,
-   "bar": "2026-12-29T16:19:00+00:00",
-   "flags": [],
-   "target_returns_pct": [
-    -55.54,
-    54.04,
-    408.16
-   ],
-   "price_sales": 66.72
+   "reported_quarter": {
+    "end": "2026-09-30",
+    "currency": "USD",
+    "revenue": 14575000000,
+    "net_income": 4404000000,
+    "gaap_eps": 0.35,
+    "source": "SEC",
+    "comparison": "matched"
+   }
   },
   "ANT": {
    "symbol": "ANT",
@@ -1457,21 +1700,22 @@
     "Enterprise AI",
     "Claude adoption, inference costs, dilution"
    ],
-   "retrieved": "2026-12-29T14:35:47.303993+00:00",
+   "retrieved": "2026-12-29T16:29:14.723317+00:00",
    "gaps": [],
-   "name": "Anthropic, PBC Class A Common Stock",
+   "name": "Anthropic, PBC",
    "report_currency": "USD",
    "freeCashflow": null,
    "operatingMargins": -0.11609,
-   "currentPrice": 156.33,
+   "currentPrice": 155.61,
    "numberOfAnalystOpinions": 45.0,
    "sales_ttm": 35282001920.0,
-   "shares": 13366642573.632698,
+   "shares": 13366642708.92616,
    "analyst_range_usd": [
     90.0,
     150.0,
     300.0
    ],
+   "statement_version": 2,
    "quarter_end": "2026-09-30",
    "revenue": 16956000000.0,
    "net_income": 0.0,
@@ -1492,47 +1736,79 @@
     "vs200": 29.86,
     "relative_volume": 0.42
    },
+   "price": 155.60000610351562,
+   "bar": "2026-12-29T16:29:00+00:00",
+   "flags": [],
+   "target_returns_pct": [
+    -42.16,
+    -3.6,
+    92.8
+   ],
    "eps_revision_pct": -206.66,
    "method": "analyst range and sales multiple, validate business scenarios",
+   "price_sales": 58.95,
    "validation": {
-    "checked": "2026-12-29T16:19:05.234720+00:00",
+    "checked": "2026-12-29T16:29:16.278031+00:00",
     "gaps": [
-     "revenue: no comparable filing",
-     "net_income: no comparable filing"
+     "net_income: mismatch"
     ],
-    "issuer_snapshot": "2026-12-18",
+    "warnings": [
+     "Diluted GAAP EPS unavailable"
+    ],
+    "issuer_snapshot": "2026-12-29",
     "issuer": {
      "cik": 2130357,
      "name": "Anthropic, PBC",
      "exchange": "Nasdaq"
     },
     "filing_source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002130357.json",
-    "filing_snapshot": "2026-12-18",
-    "quarter": {},
+    "currency": "USD",
+    "supplement_source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+    "filing_snapshot": "2026-12-29",
+    "quarter": {
+     "revenue": {
+      "val": 16956000000,
+      "end": "2026-09-30",
+      "accn": "0001628280-26-074944",
+      "source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+      "within_1pct": true
+     },
+     "net_income": {
+      "val": -23291000000,
+      "end": "2026-09-30",
+      "accn": "0001628280-26-074944",
+      "source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+      "within_1pct": false
+     }
+    },
+    "sec_gaps": [
+     "net_income: mismatch"
+    ],
+    "sec_status": "review",
     "forecast_source": "https://stockanalysis.com/stocks/ant/forecast/",
     "forecast": {
      "fy": "2027",
      "eps": -0.42,
      "within_5pct": true
     },
-    "quote_batch": "2026-12-29T16:19:03.677401+00:00",
+    "quote_batch": "2026-12-29T16:29:13.343805+00:00",
     "stress": {
      "implied_pe_at_net_margin_pct": {
-      "10": 593.9,
-      "20": 296.95,
-      "30": 197.97
+      "10": 589.5,
+      "20": 294.75,
+      "30": 196.5
      }
     }
    },
-   "price": 156.77499389648438,
-   "bar": "2026-12-29T16:19:00+00:00",
-   "flags": [],
-   "target_returns_pct": [
-    -42.59,
-    -4.32,
-    91.36
-   ],
-   "price_sales": 59.39
+   "reported_quarter": {
+    "end": "2026-09-30",
+    "currency": "USD",
+    "revenue": 16956000000,
+    "net_income": -23291000000,
+    "gaap_eps": null,
+    "source": "SEC",
+    "comparison": "review"
+   }
   },
   "NTRA": {
    "symbol": "NTRA",
@@ -1540,21 +1816,22 @@
     "Serial ctDNA monitoring",
     "Signatera clinical volume, reimbursement, competition, cash flow and dilution"
    ],
-   "retrieved": "2026-12-29T14:35:47.328483+00:00",
+   "retrieved": "2026-12-29T16:29:14.724406+00:00",
    "gaps": [],
    "name": "Natera, Inc.",
    "report_currency": "USD",
    "freeCashflow": 84539376.0,
    "operatingMargins": -0.085360005,
-   "currentPrice": 310.38,
+   "currentPrice": 308.36,
    "numberOfAnalystOpinions": 23.0,
    "sales_ttm": 2908875008.0,
-   "shares": 145004536.47786584,
+   "shares": 145004523.5439097,
    "analyst_range_usd": [
     280.0,
     400.0,
     480.0
    ],
+   "statement_version": 2,
    "quarter_end": "2026-09-30",
    "revenue": 793981000.0,
    "net_income": -59912000.0,
@@ -1573,11 +1850,21 @@
     "vs200": 8.23,
     "relative_volume": 0.46
    },
+   "price": 308.3599853515625,
+   "bar": "2026-12-29T16:29:00+00:00",
+   "flags": [],
+   "target_returns_pct": [
+    -9.2,
+    29.72,
+    55.66
+   ],
    "eps_revision_pct": -57.01,
    "method": "analyst range and sales multiple, validate business scenarios",
+   "price_sales": 15.37,
    "validation": {
-    "checked": "2026-12-29T16:19:05.234720+00:00",
+    "checked": "2026-12-29T16:29:16.278031+00:00",
     "gaps": [],
+    "warnings": [],
     "issuer_snapshot": "2026-12-18",
     "issuer": {
      "cik": 1604821,
@@ -1585,6 +1872,7 @@
      "exchange": "Nasdaq"
     },
     "filing_source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001604821.json",
+    "currency": "USD",
     "filing_snapshot": "2026-12-18",
     "quarter": {
      "revenue": {
@@ -1608,31 +1896,33 @@
       "accn": "0001628280-26-071145"
      }
     },
+    "sec_gaps": [],
+    "sec_status": "matched",
     "forecast_source": "https://stockanalysis.com/stocks/ntra/forecast/",
     "forecast": {
      "fy": "2027",
      "eps": -0.54,
      "within_5pct": true
     },
-    "quote_batch": "2026-12-29T16:19:03.677401+00:00",
+    "quote_batch": "2026-12-29T16:29:13.343805+00:00",
     "stress": {
      "implied_pe_at_net_margin_pct": {
-      "10": 153.8,
-      "20": 76.9,
-      "30": 51.27
+      "10": 153.7,
+      "20": 76.85,
+      "30": 51.23
      },
      "provider_fcf_yield_pct": 0.189
     }
    },
-   "price": 308.4849853515625,
-   "bar": "2026-12-29T16:18:00+00:00",
-   "flags": [],
-   "target_returns_pct": [
-    -9.23,
-    29.67,
-    55.6
-   ],
-   "price_sales": 15.38
+   "reported_quarter": {
+    "end": "2026-09-30",
+    "currency": "USD",
+    "revenue": 793981000,
+    "net_income": -59912000,
+    "gaap_eps": -0.42,
+    "source": "SEC",
+    "comparison": "matched"
+   }
   },
   "TTMI": {
    "symbol": "TTMI",
@@ -1640,21 +1930,22 @@
     "AI networking and defense PCBs",
     "order quality, capex, FCF, acquisition leverage, adjusted vs GAAP EPS"
    ],
-   "retrieved": "2026-12-29T14:35:47.366796+00:00",
+   "retrieved": "2026-12-29T16:29:14.813417+00:00",
    "gaps": [],
    "name": "TTM Technologies, Inc.",
    "report_currency": "USD",
    "freeCashflow": 27334624.0,
    "operatingMargins": 0.11121,
-   "currentPrice": 68.15,
+   "currentPrice": 66.78,
    "numberOfAnalystOpinions": 5.0,
    "sales_ttm": 3828205056.0,
-   "shares": 105375520.1173881,
+   "shares": 105375518.89787361,
    "analyst_range_usd": [
     122.0,
     165.0,
     236.0
    ],
+   "statement_version": 2,
    "quarter_end": "2026-09-30",
    "revenue": 1203855000.0,
    "net_income": 84803000.0,
@@ -1673,11 +1964,21 @@
     "vs200": -44.02,
     "relative_volume": 0.43
    },
+   "price": 66.77999877929688,
+   "bar": "2026-12-29T16:29:00+00:00",
+   "flags": [],
+   "target_returns_pct": [
+    82.69,
+    147.08,
+    253.4
+   ],
    "eps_revision_pct": 0.0,
    "method": "analyst range and sales multiple, validate business scenarios",
+   "price_sales": 1.84,
    "validation": {
-    "checked": "2026-12-29T16:19:05.234720+00:00",
+    "checked": "2026-12-29T16:29:16.278031+00:00",
     "gaps": [],
+    "warnings": [],
     "issuer_snapshot": "2026-12-18",
     "issuer": {
      "cik": 1116942,
@@ -1685,6 +1986,7 @@
      "exchange": "Nasdaq"
     },
     "filing_source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001116942.json",
+    "currency": "USD",
     "filing_snapshot": "2026-12-18",
     "quarter": {
      "revenue": {
@@ -1708,31 +2010,33 @@
       "accn": "0001193125-26-435875"
      }
     },
+    "sec_gaps": [],
+    "sec_status": "matched",
     "forecast_source": "https://stockanalysis.com/stocks/ttmi/forecast/",
     "forecast": {
      "fy": "2027",
      "eps": 8.34,
      "within_5pct": true
     },
-    "quote_batch": "2026-12-29T16:19:03.677401+00:00",
+    "quote_batch": "2026-12-29T16:29:13.343805+00:00",
     "stress": {
      "implied_pe_at_net_margin_pct": {
       "10": 18.4,
       "20": 9.2,
       "30": 6.13
      },
-     "provider_fcf_yield_pct": 0.389
+     "provider_fcf_yield_pct": 0.388
     }
    },
-   "price": 66.7300033569336,
-   "bar": "2026-12-29T16:18:00+00:00",
-   "flags": [],
-   "target_returns_pct": [
-    82.83,
-    147.27,
-    253.66
-   ],
-   "price_sales": 1.84
+   "reported_quarter": {
+    "end": "2026-09-28",
+    "currency": "USD",
+    "revenue": 1203855000,
+    "net_income": 84803000,
+    "gaap_eps": 0.79,
+    "source": "SEC",
+    "comparison": "matched"
+   }
   },
   "BEAM": {
    "symbol": "BEAM",
@@ -1740,21 +2044,22 @@
     "Risto-cel and pipeline",
     "FDA filing, safety, financing and cash runway"
    ],
-   "retrieved": "2026-12-29T14:35:47.434152+00:00",
+   "retrieved": "2026-12-29T16:29:14.897096+00:00",
    "gaps": [],
    "name": "Beam Therapeutics Inc.",
    "report_currency": "USD",
    "freeCashflow": -262630256.0,
    "operatingMargins": -2.6767898,
-   "currentPrice": 26.6321,
+   "currentPrice": 26.34,
    "numberOfAnalystOpinions": 13.0,
    "sales_ttm": 146644000.0,
-   "shares": 103495647.43298501,
+   "shares": 103495648.89901291,
    "analyst_range_usd": [
     26.0,
     45.0,
     80.0
    ],
+   "statement_version": 2,
    "quarter_end": "2026-09-30",
    "revenue": 307000.0,
    "net_income": -134405000.0,
@@ -1773,11 +2078,20 @@
     "vs200": -5.44,
     "relative_volume": 0.51
    },
+   "price": 26.3700008392334,
+   "bar": "2026-12-29T16:27:00+00:00",
+   "flags": [],
+   "target_returns_pct": [
+    -1.4,
+    70.65,
+    203.38
+   ],
    "eps_revision_pct": -0.43,
    "method": "clinical milestones and cash runway, risk-adjusted pipeline value",
    "validation": {
-    "checked": "2026-12-29T16:19:05.234720+00:00",
+    "checked": "2026-12-29T16:29:16.278031+00:00",
     "gaps": [],
+    "warnings": [],
     "issuer_snapshot": "2026-12-18",
     "issuer": {
      "cik": 1745999,
@@ -1785,6 +2099,7 @@
      "exchange": "Nasdaq"
     },
     "filing_source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json",
+    "currency": "USD",
     "filing_snapshot": "2026-12-18",
     "quarter": {
      "revenue": {
@@ -1808,25 +2123,28 @@
       "accn": "0001193125-26-444455"
      }
     },
+    "sec_gaps": [],
+    "sec_status": "matched",
     "forecast_source": "https://stockanalysis.com/stocks/beam/forecast/",
     "forecast": {
      "fy": "2027",
      "eps": -5.14,
      "within_5pct": true
     },
-    "quote_batch": "2026-12-29T16:19:03.677401+00:00",
+    "quote_batch": "2026-12-29T16:29:13.343805+00:00",
     "stress": {
-     "provider_fcf_yield_pct": -9.608
+     "provider_fcf_yield_pct": -9.623
     }
    },
-   "price": 26.41010093688965,
-   "bar": "2026-12-29T16:18:00+00:00",
-   "flags": [],
-   "target_returns_pct": [
-    -1.55,
-    70.39,
-    202.91
-   ]
+   "reported_quarter": {
+    "end": "2026-09-30",
+    "currency": "USD",
+    "revenue": 307000,
+    "net_income": -134405000,
+    "gaap_eps": -1.28,
+    "source": "SEC",
+    "comparison": "matched"
+   }
   },
   "U": {
    "symbol": "U",
@@ -1834,21 +2152,22 @@
     "Unity Vector advertising and engine",
     "ad growth, cash conversion, share compensation and dilution"
    ],
-   "retrieved": "2026-12-29T14:35:47.438913+00:00",
+   "retrieved": "2026-12-29T16:29:14.970623+00:00",
    "gaps": [],
    "name": "Unity Software Inc.",
    "report_currency": "USD",
    "freeCashflow": 629643264.0,
    "operatingMargins": -0.02269,
-   "currentPrice": 54.1681,
+   "currentPrice": 54.01,
    "numberOfAnalystOpinions": 28.0,
    "sales_ttm": 2179887104.0,
-   "shares": 443828698.2929067,
+   "shares": 443828674.0973894,
    "analyst_range_usd": [
     49.0,
     63.0,
     74.0
    ],
+   "statement_version": 2,
    "quarter_end": "2026-09-30",
    "revenue": 622092000.0,
    "net_income": 121229000.0,
@@ -1867,11 +2186,21 @@
     "vs200": 49.44,
     "relative_volume": 0.95
    },
+   "price": 54.0099983215332,
+   "bar": "2026-12-29T16:29:00+00:00",
+   "flags": [],
+   "target_returns_pct": [
+    -9.28,
+    16.65,
+    37.01
+   ],
    "eps_revision_pct": -0.85,
    "method": "analyst range and sales multiple, validate business scenarios",
+   "price_sales": 11.0,
    "validation": {
-    "checked": "2026-12-29T16:19:05.234720+00:00",
+    "checked": "2026-12-29T16:29:16.278031+00:00",
     "gaps": [],
+    "warnings": [],
     "issuer_snapshot": "2026-12-18",
     "issuer": {
      "cik": 1810806,
@@ -1879,6 +2208,7 @@
      "exchange": "NYSE"
     },
     "filing_source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001810806.json",
+    "currency": "USD",
     "filing_snapshot": "2026-12-18",
     "quarter": {
      "revenue": {
@@ -1902,31 +2232,33 @@
       "accn": "0001810806-26-000055"
      }
     },
+    "sec_gaps": [],
+    "sec_status": "matched",
     "forecast_source": "https://stockanalysis.com/stocks/u/forecast/",
     "forecast": {
      "fy": "2027",
      "eps": 2.62,
      "within_5pct": true
     },
-    "quote_batch": "2026-12-29T16:19:03.677401+00:00",
+    "quote_batch": "2026-12-29T16:29:13.343805+00:00",
     "stress": {
      "implied_pe_at_net_margin_pct": {
-      "10": 110.3,
-      "20": 55.15,
-      "30": 36.77
+      "10": 110.0,
+      "20": 55.0,
+      "30": 36.67
      },
-     "provider_fcf_yield_pct": 2.62
+     "provider_fcf_yield_pct": 2.627
     }
    },
-   "price": 54.150001525878906,
-   "bar": "2026-12-29T16:19:00+00:00",
-   "flags": [],
-   "target_returns_pct": [
-    -9.51,
-    16.34,
-    36.66
-   ],
-   "price_sales": 11.03
+   "reported_quarter": {
+    "end": "2026-09-30",
+    "currency": "USD",
+    "revenue": 622092000,
+    "net_income": 121229000,
+    "gaap_eps": 0.25,
+    "source": "SEC",
+    "comparison": "matched"
+   }
   },
   "RLAY": {
    "symbol": "RLAY",
@@ -1934,24 +2266,25 @@
     "Zovegalisib",
     "registrational results, response durability, dilution and runway"
    ],
-   "retrieved": "2026-12-29T14:35:47.475051+00:00",
+   "retrieved": "2026-12-29T16:29:14.971591+00:00",
    "gaps": [],
    "name": "Relay Therapeutics, Inc.",
    "report_currency": "USD",
    "freeCashflow": -114642128.0,
    "operatingMargins": -30.511011,
-   "currentPrice": 25.295,
+   "currentPrice": 25.37,
    "numberOfAnalystOpinions": 12.0,
    "sales_ttm": 10350000.0,
-   "shares": 220959464.8744811,
+   "shares": 220959482.85376427,
    "analyst_range_usd": [
     26.0,
     30.5,
     53.0
    ],
-   "quarter_end": "2026-06-30",
-   "revenue": 350000.0,
-   "net_income": -83707000.0,
+   "statement_version": 2,
+   "quarter_end": "2026-09-30",
+   "revenue": 0.0,
+   "net_income": -81745000.0,
    "eps": {
     "0y": -1.55445,
     "+1y": -1.55106
@@ -1967,42 +2300,74 @@
     "vs200": 47.68,
     "relative_volume": 0.47
    },
+   "price": 25.3700008392334,
+   "bar": "2026-12-29T16:28:00+00:00",
+   "flags": [],
+   "target_returns_pct": [
+    2.48,
+    20.22,
+    108.91
+   ],
    "eps_revision_pct": 1.32,
    "method": "clinical milestones and cash runway, risk-adjusted pipeline value",
    "validation": {
-    "checked": "2026-12-29T16:19:05.234720+00:00",
-    "gaps": [
-     "revenue: no comparable filing",
-     "net_income: no comparable filing"
-    ],
-    "issuer_snapshot": "2026-12-18",
+    "checked": "2026-12-29T16:29:16.278031+00:00",
+    "gaps": [],
+    "warnings": [],
+    "issuer_snapshot": "2026-12-29",
     "issuer": {
      "cik": 1812364,
      "name": "Relay Therapeutics, Inc.",
      "exchange": "Nasdaq"
     },
     "filing_source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001812364.json",
-    "filing_snapshot": "2026-12-18",
-    "quarter": {},
+    "currency": "USD",
+    "supplement_source": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526447250/rlay-ex99_1.htm",
+    "filing_snapshot": "2026-12-29",
+    "quarter": {
+     "revenue": {
+      "val": 0,
+      "end": "2026-09-30",
+      "accn": "0001193125-26-447250",
+      "source": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526447250/rlay-ex99_1.htm",
+      "within_1pct": true
+     },
+     "net_income": {
+      "val": -81745000,
+      "end": "2026-09-30",
+      "accn": "0001193125-26-447250",
+      "source": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526447250/rlay-ex99_1.htm",
+      "within_1pct": true
+     },
+     "gaap_eps": {
+      "val": -0.37,
+      "end": "2026-09-30",
+      "accn": "0001193125-26-447250",
+      "source": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526447250/rlay-ex99_1.htm"
+     }
+    },
+    "sec_gaps": [],
+    "sec_status": "matched",
     "forecast_source": "https://stockanalysis.com/stocks/rlay/forecast/",
     "forecast": {
      "fy": "2027",
      "eps": -1.55,
      "within_5pct": true
     },
-    "quote_batch": "2026-12-29T16:19:03.677401+00:00",
+    "quote_batch": "2026-12-29T16:29:13.343805+00:00",
     "stress": {
-     "provider_fcf_yield_pct": -2.04
+     "provider_fcf_yield_pct": -2.045
     }
    },
-   "price": 25.434999465942383,
-   "bar": "2026-12-29T16:18:00+00:00",
-   "flags": [],
-   "target_returns_pct": [
-    2.22,
-    19.91,
-    108.37
-   ]
+   "reported_quarter": {
+    "end": "2026-09-30",
+    "currency": "USD",
+    "revenue": 0,
+    "net_income": -81745000,
+    "gaap_eps": -0.37,
+    "source": "SEC",
+    "comparison": "matched"
+   }
   },
   "VRTX": {
    "symbol": "VRTX",
@@ -2010,21 +2375,22 @@
     "Cystic fibrosis and new therapies",
     "launch uptake, pipeline risk and patent protection"
    ],
-   "retrieved": "2026-12-29T16:19:04.399703+00:00",
+   "retrieved": "2026-12-29T16:29:15.007308+00:00",
    "gaps": [],
    "name": "Vertex Pharmaceuticals Incorporated",
    "report_currency": "USD",
    "freeCashflow": 2337787392.0,
    "operatingMargins": 0.37792,
-   "currentPrice": 521.92,
+   "currentPrice": 521.39,
    "numberOfAnalystOpinions": 28.0,
    "sales_ttm": 12951600128.0,
-   "shares": 253537675.5364807,
+   "shares": 253537694.30177027,
    "analyst_range_usd": [
     350.0,
     619.5,
     725.0
    ],
+   "statement_version": 2,
    "quarter_end": "2026-09-30",
    "revenue": 3440800000.0,
    "net_income": 653600000.0,
@@ -2043,38 +2409,79 @@
     "vs200": 6.36,
     "relative_volume": 0.46
    },
-   "price": 521.9199829101562,
-   "bar": "2026-12-29T16:19:00+00:00",
+   "price": 521.3900146484375,
+   "bar": "2026-12-29T16:29:00+00:00",
    "flags": [],
    "target_returns_pct": [
-    -32.94,
-    18.7,
-    38.91
+    -32.87,
+    18.82,
+    39.05
    ],
    "eps_revision_pct": -0.09,
    "method": "analyst range and sales multiple, validate business scenarios",
-   "price_sales": 10.22,
+   "price_sales": 10.21,
    "validation": {
-    "checked": "2026-12-29T16:19:05.234720+00:00",
-    "gaps": [
-     "SEC ValueError"
-    ],
-    "issuer_snapshot": "2026-12-18",
+    "checked": "2026-12-29T16:29:16.278031+00:00",
+    "gaps": [],
+    "warnings": [],
+    "issuer_snapshot": "2026-12-29",
+    "issuer": {
+     "cik": 875320,
+     "name": "Vertex pharmaceuticals",
+     "exchange": "Nasdaq"
+    },
+    "filing_source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000875320.json",
+    "currency": "USD",
+    "supplement_source": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000291/vrtx-20260930.htm",
+    "filing_snapshot": "2026-12-29",
+    "quarter": {
+     "revenue": {
+      "val": 3440800000,
+      "end": "2026-09-30",
+      "accn": "0000875320-26-000291",
+      "source": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000291/vrtx-20260930.htm",
+      "within_1pct": true
+     },
+     "net_income": {
+      "val": 653600000,
+      "end": "2026-09-30",
+      "accn": "0000875320-26-000291",
+      "source": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000291/vrtx-20260930.htm",
+      "within_1pct": true
+     },
+     "gaap_eps": {
+      "val": 2.56,
+      "end": "2026-09-30",
+      "accn": "0000875320-26-000291",
+      "source": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000291/vrtx-20260930.htm"
+     }
+    },
+    "sec_gaps": [],
+    "sec_status": "matched",
     "forecast_source": "https://stockanalysis.com/stocks/vrtx/forecast/",
     "forecast": {
      "fy": "2027",
      "eps": 19.72,
      "within_5pct": true
     },
-    "quote_batch": "2026-12-29T16:19:03.677401+00:00",
+    "quote_batch": "2026-12-29T16:29:13.343805+00:00",
     "stress": {
      "implied_pe_at_net_margin_pct": {
-      "10": 102.2,
-      "20": 51.1,
-      "30": 34.07
+      "10": 102.1,
+      "20": 51.05,
+      "30": 34.03
      },
-     "provider_fcf_yield_pct": 1.767
+     "provider_fcf_yield_pct": 1.768
     }
+   },
+   "reported_quarter": {
+    "end": "2026-09-30",
+    "currency": "USD",
+    "revenue": 3440800000,
+    "net_income": 653600000,
+    "gaap_eps": 2.56,
+    "source": "SEC",
+    "comparison": "matched"
    }
   },
   "TMO": {
@@ -2083,21 +2490,22 @@
     "Life science tools",
     "biopharma demand, organic growth and cash conversion"
    ],
-   "retrieved": "2026-12-29T16:19:04.394434+00:00",
+   "retrieved": "2026-12-29T16:29:15.068346+00:00",
    "gaps": [],
    "name": "Thermo Fisher Scientific Inc.",
    "report_currency": "USD",
    "freeCashflow": 6441625088.0,
    "operatingMargins": 0.19062,
-   "currentPrice": 726.27,
+   "currentPrice": 726.77,
    "numberOfAnalystOpinions": 28.0,
    "sales_ttm": 47351001088.0,
-   "shares": 370515879.6811103,
+   "shares": 370515874.10597575,
    "analyst_range_usd": [
     590.0,
     775.5,
     850.0
    ],
+   "statement_version": 2,
    "quarter_end": "2026-09-30",
    "revenue": 12137000000.0,
    "net_income": 1721000000.0,
@@ -2116,38 +2524,79 @@
     "vs200": 25.56,
     "relative_volume": 0.39
    },
-   "price": 726.27001953125,
-   "bar": "2026-12-29T16:18:00+00:00",
+   "price": 726.77001953125,
+   "bar": "2026-12-29T16:29:00+00:00",
    "flags": [],
    "target_returns_pct": [
-    -18.76,
-    6.78,
-    17.04
+    -18.82,
+    6.71,
+    16.96
    ],
    "eps_revision_pct": 0.0,
    "method": "analyst range and sales multiple, validate business scenarios",
-   "price_sales": 5.68,
+   "price_sales": 5.69,
    "validation": {
-    "checked": "2026-12-29T16:19:05.234720+00:00",
-    "gaps": [
-     "SEC ValueError"
-    ],
-    "issuer_snapshot": "2026-12-18",
+    "checked": "2026-12-29T16:29:16.278031+00:00",
+    "gaps": [],
+    "warnings": [],
+    "issuer_snapshot": "2026-12-29",
+    "issuer": {
+     "cik": 97745,
+     "name": "thermo fisher",
+     "exchange": "NYSE"
+    },
+    "filing_source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000097745.json",
+    "currency": "USD",
+    "supplement_source": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000173/q32026earnings8kex99_1.htm",
+    "filing_snapshot": "2026-12-29",
+    "quarter": {
+     "revenue": {
+      "val": 12137000000,
+      "end": "2026-09-26",
+      "accn": "0000097745-26-000173",
+      "source": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000173/q32026earnings8kex99_1.htm",
+      "within_1pct": true
+     },
+     "net_income": {
+      "val": 1721000000,
+      "end": "2026-09-26",
+      "accn": "0000097745-26-000173",
+      "source": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000173/q32026earnings8kex99_1.htm",
+      "within_1pct": true
+     },
+     "gaap_eps": {
+      "val": 4.64,
+      "end": "2026-09-26",
+      "accn": "0000097745-26-000173",
+      "source": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000173/q32026earnings8kex99_1.htm"
+     }
+    },
+    "sec_gaps": [],
+    "sec_status": "matched",
     "forecast_source": "https://stockanalysis.com/stocks/tmo/forecast/",
     "forecast": {
      "fy": "2027",
      "eps": 27.79,
      "within_5pct": true
     },
-    "quote_batch": "2026-12-29T16:19:03.677401+00:00",
+    "quote_batch": "2026-12-29T16:29:13.343805+00:00",
     "stress": {
      "implied_pe_at_net_margin_pct": {
-      "10": 56.8,
-      "20": 28.4,
-      "30": 18.93
+      "10": 56.9,
+      "20": 28.45,
+      "30": 18.97
      },
-     "provider_fcf_yield_pct": 2.394
+     "provider_fcf_yield_pct": 2.392
     }
+   },
+   "reported_quarter": {
+    "end": "2026-09-26",
+    "currency": "USD",
+    "revenue": 12137000000,
+    "net_income": 1721000000,
+    "gaap_eps": 4.64,
+    "source": "SEC",
+    "comparison": "matched"
    }
   },
   "DHR": {
@@ -2156,21 +2605,22 @@
     "Bioprocessing and diagnostics",
     "orders, instrument utilization and margins"
    ],
-   "retrieved": "2026-12-29T16:19:04.395309+00:00",
+   "retrieved": "2026-12-29T16:29:15.475089+00:00",
    "gaps": [],
    "name": "Danaher Corporation",
    "report_currency": "USD",
    "freeCashflow": 4746250240.0,
    "operatingMargins": 0.2197,
-   "currentPrice": 238.9,
+   "currentPrice": 238.71,
    "numberOfAnalystOpinions": 23.0,
    "sales_ttm": 25607999488.0,
-   "shares": 703530811.6868982,
+   "shares": 703530854.3420887,
    "analyst_range_usd": [
     220.0,
     260.0,
     310.0
    ],
+   "statement_version": 2,
    "quarter_end": "2026-09-30",
    "revenue": 6554000000.0,
    "net_income": 1235000000.0,
@@ -2189,38 +2639,79 @@
     "vs200": 17.36,
     "relative_volume": 0.4
    },
-   "price": 238.89999389648438,
-   "bar": "2026-12-29T16:18:00+00:00",
+   "price": 238.7100067138672,
+   "bar": "2026-12-29T16:28:00+00:00",
    "flags": [],
    "target_returns_pct": [
-    -7.91,
-    8.83,
-    29.76
+    -7.84,
+    8.92,
+    29.86
    ],
    "eps_revision_pct": -0.04,
    "method": "analyst range and sales multiple, validate business scenarios",
    "price_sales": 6.56,
    "validation": {
-    "checked": "2026-12-29T16:19:05.234720+00:00",
-    "gaps": [
-     "SEC ValueError"
-    ],
-    "issuer_snapshot": "2026-12-18",
+    "checked": "2026-12-29T16:29:16.278031+00:00",
+    "gaps": [],
+    "warnings": [],
+    "issuer_snapshot": "2026-12-29",
+    "issuer": {
+     "cik": 313616,
+     "name": "Danaher",
+     "exchange": "NYSE"
+    },
+    "filing_source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000313616.json",
+    "currency": "USD",
+    "supplement_source": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000201/dhr-20261021xex991.htm",
+    "filing_snapshot": "2026-12-29",
+    "quarter": {
+     "revenue": {
+      "val": 6554000000,
+      "end": "2026-09-25",
+      "accn": "0000313616-26-000201",
+      "source": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000201/dhr-20261021xex991.htm",
+      "within_1pct": true
+     },
+     "net_income": {
+      "val": 1235000000,
+      "end": "2026-09-25",
+      "accn": "0000313616-26-000201",
+      "source": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000201/dhr-20261021xex991.htm",
+      "within_1pct": true
+     },
+     "gaap_eps": {
+      "val": 1.75,
+      "end": "2026-09-25",
+      "accn": "0000313616-26-000201",
+      "source": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000201/dhr-20261021xex991.htm"
+     }
+    },
+    "sec_gaps": [],
+    "sec_status": "matched",
     "forecast_source": "https://stockanalysis.com/stocks/dhr/forecast/",
     "forecast": {
      "fy": "2027",
      "eps": 9.32,
      "within_5pct": true
     },
-    "quote_batch": "2026-12-29T16:19:03.677401+00:00",
+    "quote_batch": "2026-12-29T16:29:13.343805+00:00",
     "stress": {
      "implied_pe_at_net_margin_pct": {
       "10": 65.6,
       "20": 32.8,
       "30": 21.87
      },
-     "provider_fcf_yield_pct": 2.824
+     "provider_fcf_yield_pct": 2.826
     }
+   },
+   "reported_quarter": {
+    "end": "2026-09-25",
+    "currency": "USD",
+    "revenue": 6554000000,
+    "net_income": 1235000000,
+    "gaap_eps": 1.75,
+    "source": "SEC",
+    "comparison": "matched"
    }
   },
   "BSX": {
@@ -2229,21 +2720,22 @@
     "Interventional devices",
     "procedure growth, competition and safety"
    ],
-   "retrieved": "2026-12-29T16:19:04.535780+00:00",
+   "retrieved": "2026-12-29T16:29:15.137872+00:00",
    "gaps": [],
    "name": "Boston Scientific Corporation",
    "report_currency": "USD",
    "freeCashflow": 2491875072.0,
    "operatingMargins": 0.19639,
-   "currentPrice": 46.315,
+   "currentPrice": 46.35,
    "numberOfAnalystOpinions": 29.0,
    "sales_ttm": 21070000128.0,
-   "shares": 1449473271.294397,
+   "shares": 1449473215.1024811,
    "analyst_range_usd": [
     41.0,
     49.0,
     60.0
    ],
+   "statement_version": 2,
    "quarter_end": "2026-09-30",
    "revenue": 5138000000.0,
    "net_income": 582000000.0,
@@ -2262,38 +2754,79 @@
     "vs200": -5.35,
     "relative_volume": 0.46
    },
-   "price": 46.314998626708984,
-   "bar": "2026-12-29T16:18:00+00:00",
+   "price": 46.38840103149414,
+   "bar": "2026-12-29T16:29:00+00:00",
    "flags": [],
    "target_returns_pct": [
-    -11.48,
-    5.8,
-    29.55
+    -11.62,
+    5.63,
+    29.34
    ],
    "eps_revision_pct": 0.03,
    "method": "analyst range and sales multiple, validate business scenarios",
    "price_sales": 3.19,
    "validation": {
-    "checked": "2026-12-29T16:19:05.234720+00:00",
-    "gaps": [
-     "SEC ValueError"
-    ],
-    "issuer_snapshot": "2026-12-18",
+    "checked": "2026-12-29T16:29:16.278031+00:00",
+    "gaps": [],
+    "warnings": [],
+    "issuer_snapshot": "2026-12-29",
+    "issuer": {
+     "cik": 885725,
+     "name": "boston scientific",
+     "exchange": "NYSE"
+    },
+    "filing_source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000885725.json",
+    "currency": "USD",
+    "supplement_source": "https://www.sec.gov/Archives/edgar/data/885725/000088572526000066/earningsrelease_live.htm",
+    "filing_snapshot": "2026-12-29",
+    "quarter": {
+     "revenue": {
+      "val": 5138000000,
+      "end": "2026-09-30",
+      "accn": "0000885725-26-000066",
+      "source": "https://www.sec.gov/Archives/edgar/data/885725/000088572526000066/earningsrelease_live.htm",
+      "within_1pct": true
+     },
+     "net_income": {
+      "val": 582000000,
+      "end": "2026-09-30",
+      "accn": "0000885725-26-000066",
+      "source": "https://www.sec.gov/Archives/edgar/data/885725/000088572526000066/earningsrelease_live.htm",
+      "within_1pct": true
+     },
+     "gaap_eps": {
+      "val": 0.4,
+      "end": "2026-09-30",
+      "accn": "0000885725-26-000066",
+      "source": "https://www.sec.gov/Archives/edgar/data/885725/000088572526000066/earningsrelease_live.htm"
+     }
+    },
+    "sec_gaps": [],
+    "sec_status": "matched",
     "forecast_source": "https://stockanalysis.com/stocks/bsx/forecast/",
     "forecast": {
      "fy": "2027",
      "eps": 3.13,
      "within_5pct": true
     },
-    "quote_batch": "2026-12-29T16:19:03.677401+00:00",
+    "quote_batch": "2026-12-29T16:29:13.343805+00:00",
     "stress": {
      "implied_pe_at_net_margin_pct": {
       "10": 31.9,
       "20": 15.95,
       "30": 10.63
      },
-     "provider_fcf_yield_pct": 3.712
+     "provider_fcf_yield_pct": 3.706
     }
+   },
+   "reported_quarter": {
+    "end": "2026-09-30",
+    "currency": "USD",
+    "revenue": 5138000000,
+    "net_income": 582000000,
+    "gaap_eps": 0.4,
+    "source": "SEC",
+    "comparison": "matched"
    }
   },
   "SYK": {
@@ -2302,21 +2835,22 @@
     "Orthopedics and surgical equipment",
     "procedure volumes, pricing and integration"
    ],
-   "retrieved": "2026-12-29T16:19:04.475728+00:00",
+   "retrieved": "2026-12-29T16:29:15.165813+00:00",
    "gaps": [],
    "name": "Stryker Corporation",
    "report_currency": "USD",
    "freeCashflow": 3702125056.0,
    "operatingMargins": 0.23966,
-   "currentPrice": 296.06,
+   "currentPrice": 295.91,
    "numberOfAnalystOpinions": 29.0,
    "sales_ttm": 26300000256.0,
-   "shares": 380691005.8771871,
+   "shares": 380691024.16275215,
    "analyst_range_usd": [
     265.0,
     341.0,
     410.0
    ],
+   "statement_version": 2,
    "quarter_end": "2026-09-30",
    "revenue": 6520000000.0,
    "net_income": 753000000.0,
@@ -2335,38 +2869,79 @@
     "vs200": -4.45,
     "relative_volume": 0.49
    },
-   "price": 296.05999755859375,
-   "bar": "2026-12-29T16:18:00+00:00",
+   "price": 295.9100036621094,
+   "bar": "2026-12-29T16:29:00+00:00",
    "flags": [],
    "target_returns_pct": [
-    -10.49,
-    15.18,
-    38.49
+    -10.45,
+    15.24,
+    38.56
    ],
    "eps_revision_pct": -0.1,
    "method": "analyst range and sales multiple, validate business scenarios",
-   "price_sales": 4.29,
+   "price_sales": 4.28,
    "validation": {
-    "checked": "2026-12-29T16:19:05.234720+00:00",
-    "gaps": [
-     "SEC ValueError"
-    ],
-    "issuer_snapshot": "2026-12-18",
+    "checked": "2026-12-29T16:29:16.278031+00:00",
+    "gaps": [],
+    "warnings": [],
+    "issuer_snapshot": "2026-12-29",
+    "issuer": {
+     "cik": 310764,
+     "name": "Stryker",
+     "exchange": "NYSE"
+    },
+    "filing_source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000310764.json",
+    "currency": "USD",
+    "supplement_source": "https://www.sec.gov/Archives/edgar/data/310764/000031076426000059/sykex991earningsq32026.htm",
+    "filing_snapshot": "2026-12-29",
+    "quarter": {
+     "revenue": {
+      "val": 6520000000,
+      "end": "2026-09-30",
+      "accn": "0000310764-26-000059",
+      "source": "https://www.sec.gov/Archives/edgar/data/310764/000031076426000059/sykex991earningsq32026.htm",
+      "within_1pct": true
+     },
+     "net_income": {
+      "val": 753000000,
+      "end": "2026-09-30",
+      "accn": "0000310764-26-000059",
+      "source": "https://www.sec.gov/Archives/edgar/data/310764/000031076426000059/sykex991earningsq32026.htm",
+      "within_1pct": true
+     },
+     "gaap_eps": {
+      "val": 1.96,
+      "end": "2026-09-30",
+      "accn": "0000310764-26-000059",
+      "source": "https://www.sec.gov/Archives/edgar/data/310764/000031076426000059/sykex991earningsq32026.htm"
+     }
+    },
+    "sec_gaps": [],
+    "sec_status": "matched",
     "forecast_source": "https://stockanalysis.com/stocks/syk/forecast/",
     "forecast": {
      "fy": "2027",
      "eps": 16.27,
      "within_5pct": true
     },
-    "quote_batch": "2026-12-29T16:19:03.677401+00:00",
+    "quote_batch": "2026-12-29T16:29:13.343805+00:00",
     "stress": {
      "implied_pe_at_net_margin_pct": {
-      "10": 42.9,
-      "20": 21.45,
-      "30": 14.3
+      "10": 42.8,
+      "20": 21.4,
+      "30": 14.27
      },
-     "provider_fcf_yield_pct": 3.285
+     "provider_fcf_yield_pct": 3.286
     }
+   },
+   "reported_quarter": {
+    "end": "2026-09-30",
+    "currency": "USD",
+    "revenue": 6520000000,
+    "net_income": 753000000,
+    "gaap_eps": 1.96,
+    "source": "SEC",
+    "comparison": "matched"
    }
   },
   "HUM": {
@@ -2375,21 +2950,22 @@
     "Medicare Advantage recovery",
     "medical costs, plan pricing, Stars and reimbursement"
    ],
-   "retrieved": "2026-12-29T16:19:04.484818+00:00",
+   "retrieved": "2026-12-29T16:29:15.230333+00:00",
    "gaps": [],
    "name": "Humana Inc.",
    "report_currency": "USD",
    "freeCashflow": 3292000000.0,
    "operatingMargins": 0.01822,
-   "currentPrice": 440.5,
+   "currentPrice": 441.62,
    "numberOfAnalystOpinions": 25.0,
    "sales_ttm": 154185007104.0,
-   "shares": 120103246.74687855,
+   "shares": 120103249.23690051,
    "analyst_range_usd": [
     400.0,
     535.0,
     621.0
    ],
+   "statement_version": 2,
    "quarter_end": "2026-09-30",
    "revenue": 41155000000.0,
    "net_income": 162000000.0,
@@ -2408,38 +2984,79 @@
     "vs200": 25.61,
     "relative_volume": 0.33
    },
-   "price": 440.5,
-   "bar": "2026-12-29T16:18:00+00:00",
+   "price": 441.6199951171875,
+   "bar": "2026-12-29T16:29:00+00:00",
    "flags": [],
    "target_returns_pct": [
-    -9.19,
-    21.45,
-    40.98
+    -9.42,
+    21.14,
+    40.62
    ],
    "eps_revision_pct": 10.5,
    "method": "analyst range and sales multiple, validate business scenarios",
    "price_sales": 0.34,
    "validation": {
-    "checked": "2026-12-29T16:19:05.234720+00:00",
-    "gaps": [
-     "SEC ValueError"
-    ],
-    "issuer_snapshot": "2026-12-18",
+    "checked": "2026-12-29T16:29:16.278031+00:00",
+    "gaps": [],
+    "warnings": [],
+    "issuer_snapshot": "2026-12-29",
+    "issuer": {
+     "cik": 49071,
+     "name": "Humana",
+     "exchange": "NYSE"
+    },
+    "filing_source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000049071.json",
+    "currency": "USD",
+    "supplement_source": "https://www.sec.gov/Archives/edgar/data/49071/000004907126000066/R4.htm",
+    "filing_snapshot": "2026-12-29",
+    "quarter": {
+     "revenue": {
+      "val": 41155000000,
+      "end": "2026-09-30",
+      "accn": "0000049071-26-000066",
+      "source": "https://www.sec.gov/Archives/edgar/data/49071/000004907126000066/R4.htm",
+      "within_1pct": true
+     },
+     "net_income": {
+      "val": 162000000,
+      "end": "2026-09-30",
+      "accn": "0000049071-26-000066",
+      "source": "https://www.sec.gov/Archives/edgar/data/49071/000004907126000066/R4.htm",
+      "within_1pct": true
+     },
+     "gaap_eps": {
+      "val": 1.33,
+      "end": "2026-09-30",
+      "accn": "0000049071-26-000066",
+      "source": "https://www.sec.gov/Archives/edgar/data/49071/000004907126000066/R4.htm"
+     }
+    },
+    "sec_gaps": [],
+    "sec_status": "matched",
     "forecast_source": "https://stockanalysis.com/stocks/hum/forecast/",
     "forecast": {
      "fy": "2027",
      "eps": 20.57,
      "within_5pct": true
     },
-    "quote_batch": "2026-12-29T16:19:03.677401+00:00",
+    "quote_batch": "2026-12-29T16:29:13.343805+00:00",
     "stress": {
      "implied_pe_at_net_margin_pct": {
       "10": 3.4,
       "20": 1.7,
       "30": 1.13
      },
-     "provider_fcf_yield_pct": 6.222
+     "provider_fcf_yield_pct": 6.207
     }
+   },
+   "reported_quarter": {
+    "end": "2026-09-30",
+    "currency": "USD",
+    "revenue": 41155000000,
+    "net_income": 162000000,
+    "gaap_eps": 1.33,
+    "source": "SEC",
+    "comparison": "matched"
    }
   },
   "AVGO": {
@@ -2448,21 +3065,22 @@
     "Custom silicon and networking",
     "customer concentration, software retention and cash flow"
    ],
-   "retrieved": "2026-12-29T16:19:04.551583+00:00",
+   "retrieved": "2026-12-29T16:29:15.335856+00:00",
    "gaps": [],
    "name": "Broadcom Inc.",
    "report_currency": "USD",
    "freeCashflow": 33230999552.0,
    "operatingMargins": 0.51745,
-   "currentPrice": 403.6,
+   "currentPrice": 403.0,
    "numberOfAnalystOpinions": 47.0,
    "sales_ttm": 106530996224.0,
-   "shares": 4783976663.151635,
+   "shares": 4783976437.836228,
    "analyst_range_usd": [
     350.0,
     490.0,
     690.0
    ],
+   "statement_version": 2,
    "quarter_end": "2026-10-31",
    "revenue": 35442000000.0,
    "net_income": 15719000000.0,
@@ -2481,34 +3099,76 @@
     "vs200": 9.41,
     "relative_volume": 0.52
    },
-   "price": 403.6499938964844,
-   "bar": "2026-12-29T16:19:00+00:00",
+   "price": 403.05999755859375,
+   "bar": "2026-12-29T16:29:00+00:00",
    "flags": [],
    "target_returns_pct": [
-    -13.29,
-    21.39,
-    70.94
+    -13.16,
+    21.57,
+    71.19
    ],
    "eps_revision_pct": 1.0,
    "method": "analyst range and sales multiple, validate business scenarios",
-   "price_sales": 18.13,
+   "price_sales": 18.1,
    "validation": {
-    "checked": "2026-12-29T16:19:05.234720+00:00",
+    "checked": "2026-12-29T16:29:16.278031+00:00",
     "gaps": [
-     "SEC ValueError",
      "forecast unmatched fiscal year or issuer"
     ],
-    "issuer_snapshot": "2026-12-18",
+    "warnings": [],
+    "issuer_snapshot": "2026-12-29",
+    "issuer": {
+     "cik": 1730168,
+     "name": "Broadcom",
+     "exchange": "Nasdaq"
+    },
+    "filing_source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001730168.json",
+    "currency": "USD",
+    "supplement_source": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+    "filing_snapshot": "2026-12-29",
+    "quarter": {
+     "revenue": {
+      "val": 35442000000,
+      "end": "2026-11-01",
+      "accn": "0001730168-26-000089",
+      "source": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+      "within_1pct": true
+     },
+     "net_income": {
+      "val": 15719000000,
+      "end": "2026-11-01",
+      "accn": "0001730168-26-000089",
+      "source": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+      "within_1pct": true
+     },
+     "gaap_eps": {
+      "val": 3.22,
+      "end": "2026-11-01",
+      "accn": "0001730168-26-000089",
+      "source": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
+     }
+    },
+    "sec_gaps": [],
+    "sec_status": "matched",
     "forecast_source": "https://stockanalysis.com/stocks/avgo/forecast/",
-    "quote_batch": "2026-12-29T16:19:03.677401+00:00",
+    "quote_batch": "2026-12-29T16:29:13.343805+00:00",
     "stress": {
      "implied_pe_at_net_margin_pct": {
-      "10": 181.3,
-      "20": 90.65,
-      "30": 60.43
+      "10": 181.0,
+      "20": 90.5,
+      "30": 60.33
      },
-     "provider_fcf_yield_pct": 1.721
+     "provider_fcf_yield_pct": 1.723
     }
+   },
+   "reported_quarter": {
+    "end": "2026-11-01",
+    "currency": "USD",
+    "revenue": 35442000000,
+    "net_income": 15719000000,
+    "gaap_eps": 3.22,
+    "source": "SEC",
+    "comparison": "matched"
    }
   },
   "ANET": {
@@ -2517,21 +3177,22 @@
     "Data center switching",
     "cloud orders, customer concentration and gross margins"
    ],
-   "retrieved": "2026-12-29T16:19:04.568677+00:00",
+   "retrieved": "2026-12-29T16:29:15.320223+00:00",
    "gaps": [],
    "name": "Arista Networks, Inc.",
    "report_currency": "USD",
    "freeCashflow": 3001337600.0,
    "operatingMargins": 0.43827,
-   "currentPrice": 235.6,
+   "currentPrice": 235.4,
    "numberOfAnalystOpinions": 29.0,
    "sales_ttm": 11890100224.0,
-   "shares": 1263402368.2173176,
+   "shares": 1263402395.5140188,
    "analyst_range_usd": [
     201.73,
     245.0,
     305.0
    ],
+   "statement_version": 2,
    "quarter_end": "2026-09-30",
    "revenue": 3657600000.0,
    "net_income": 1560400000.0,
@@ -2550,38 +3211,79 @@
     "vs200": 33.48,
     "relative_volume": 0.72
    },
-   "price": 235.60000610351562,
-   "bar": "2026-12-29T16:18:00+00:00",
+   "price": 235.39999389648438,
+   "bar": "2026-12-29T16:29:00+00:00",
    "flags": [],
    "target_returns_pct": [
-    -14.38,
-    3.99,
-    29.46
+    -14.3,
+    4.08,
+    29.57
    ],
    "eps_revision_pct": 0.48,
    "method": "analyst range and sales multiple, validate business scenarios",
-   "price_sales": 25.03,
+   "price_sales": 25.01,
    "validation": {
-    "checked": "2026-12-29T16:19:05.234720+00:00",
-    "gaps": [
-     "SEC ValueError"
-    ],
-    "issuer_snapshot": "2026-12-18",
+    "checked": "2026-12-29T16:29:16.278031+00:00",
+    "gaps": [],
+    "warnings": [],
+    "issuer_snapshot": "2026-12-29",
+    "issuer": {
+     "cik": 1596532,
+     "name": "Arista Networks",
+     "exchange": "NYSE"
+    },
+    "filing_source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001596532.json",
+    "currency": "USD",
+    "supplement_source": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000252/ex991q326-earningsrelease.htm",
+    "filing_snapshot": "2026-12-29",
+    "quarter": {
+     "revenue": {
+      "val": 3657600000,
+      "end": "2026-09-30",
+      "accn": "0001596532-26-000252",
+      "source": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000252/ex991q326-earningsrelease.htm",
+      "within_1pct": true
+     },
+     "net_income": {
+      "val": 1560400000,
+      "end": "2026-09-30",
+      "accn": "0001596532-26-000252",
+      "source": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000252/ex991q326-earningsrelease.htm",
+      "within_1pct": true
+     },
+     "gaap_eps": {
+      "val": 1.22,
+      "end": "2026-09-30",
+      "accn": "0001596532-26-000252",
+      "source": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000252/ex991q326-earningsrelease.htm"
+     }
+    },
+    "sec_gaps": [],
+    "sec_status": "matched",
     "forecast_source": "https://stockanalysis.com/stocks/anet/forecast/",
     "forecast": {
      "fy": "2027",
      "eps": 6.07,
      "within_5pct": true
     },
-    "quote_batch": "2026-12-29T16:19:03.677401+00:00",
+    "quote_batch": "2026-12-29T16:29:13.343805+00:00",
     "stress": {
      "implied_pe_at_net_margin_pct": {
-      "10": 250.3,
-      "20": 125.15,
-      "30": 83.43
+      "10": 250.1,
+      "20": 125.05,
+      "30": 83.37
      },
-     "provider_fcf_yield_pct": 1.008
+     "provider_fcf_yield_pct": 1.009
     }
+   },
+   "reported_quarter": {
+    "end": "2026-09-30",
+    "currency": "USD",
+    "revenue": 3657600000,
+    "net_income": 1560400000,
+    "gaap_eps": 1.22,
+    "source": "SEC",
+    "comparison": "matched"
    }
   },
   "VRT": {
@@ -2590,21 +3292,22 @@
     "Power and thermal management",
     "backlog conversion, margins and working capital"
    ],
-   "retrieved": "2026-12-29T16:19:04.616929+00:00",
+   "retrieved": "2026-12-29T16:29:15.408130+00:00",
    "gaps": [],
    "name": "Vertiv Holdings Co",
    "report_currency": "USD",
    "freeCashflow": 2962249984.0,
    "operatingMargins": 0.21107,
-   "currentPrice": 183.82,
+   "currentPrice": 184.09,
    "numberOfAnalystOpinions": 30.0,
    "sales_ttm": 13116600320.0,
-   "shares": 385060409.8792297,
+   "shares": 385060400.9777826,
    "analyst_range_usd": [
     190.0,
     325.0,
     416.0
    ],
+   "statement_version": 2,
    "quarter_end": "2026-09-30",
    "revenue": 4312800000.0,
    "net_income": 764500000.0,
@@ -2623,38 +3326,79 @@
     "vs200": -29.13,
     "relative_volume": 0.41
    },
-   "price": 183.82000732421875,
-   "bar": "2026-12-29T16:18:00+00:00",
+   "price": 184.08999633789062,
+   "bar": "2026-12-29T16:29:00+00:00",
    "flags": [],
    "target_returns_pct": [
-    3.36,
-    76.8,
-    126.31
+    3.21,
+    76.54,
+    125.98
    ],
    "eps_revision_pct": 0.23,
    "method": "analyst range and sales multiple, validate business scenarios",
    "price_sales": 5.4,
    "validation": {
-    "checked": "2026-12-29T16:19:05.234720+00:00",
-    "gaps": [
-     "SEC ValueError"
-    ],
-    "issuer_snapshot": "2026-12-18",
+    "checked": "2026-12-29T16:29:16.278031+00:00",
+    "gaps": [],
+    "warnings": [],
+    "issuer_snapshot": "2026-12-29",
+    "issuer": {
+     "cik": 1674101,
+     "name": "Vertiv",
+     "exchange": "NYSE"
+    },
+    "filing_source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001674101.json",
+    "currency": "USD",
+    "supplement_source": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067707/q32026exhibit991vrt10282026.htm",
+    "filing_snapshot": "2026-12-29",
+    "quarter": {
+     "revenue": {
+      "val": 4312800000,
+      "end": "2026-09-30",
+      "accn": "0001628280-26-067707",
+      "source": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067707/q32026exhibit991vrt10282026.htm",
+      "within_1pct": true
+     },
+     "net_income": {
+      "val": 764500000,
+      "end": "2026-09-30",
+      "accn": "0001628280-26-067707",
+      "source": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067707/q32026exhibit991vrt10282026.htm",
+      "within_1pct": true
+     },
+     "gaap_eps": {
+      "val": 1.95,
+      "end": "2026-09-30",
+      "accn": "0001628280-26-067707",
+      "source": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067707/q32026exhibit991vrt10282026.htm"
+     }
+    },
+    "sec_gaps": [],
+    "sec_status": "matched",
     "forecast_source": "https://stockanalysis.com/stocks/vrt/forecast/",
     "forecast": {
      "fy": "2027",
      "eps": 9.93,
      "within_5pct": true
     },
-    "quote_batch": "2026-12-29T16:19:03.677401+00:00",
+    "quote_batch": "2026-12-29T16:29:13.343805+00:00",
     "stress": {
      "implied_pe_at_net_margin_pct": {
       "10": 54.0,
       "20": 27.0,
       "30": 18.0
      },
-     "provider_fcf_yield_pct": 4.185
+     "provider_fcf_yield_pct": 4.179
     }
+   },
+   "reported_quarter": {
+    "end": "2026-09-30",
+    "currency": "USD",
+    "revenue": 4312800000,
+    "net_income": 764500000,
+    "gaap_eps": 1.95,
+    "source": "SEC",
+    "comparison": "matched"
    }
   },
   "CIEN": {
@@ -2663,21 +3407,22 @@
     "Optical networking",
     "carrier spending, cloud orders and cash conversion"
    ],
-   "retrieved": "2026-12-29T16:19:04.634347+00:00",
+   "retrieved": "2026-12-29T16:29:15.673657+00:00",
    "gaps": [],
    "name": "Ciena Corporation",
    "report_currency": "USD",
    "freeCashflow": 350984128.0,
    "operatingMargins": 0.15153,
-   "currentPrice": 262.44,
+   "currentPrice": 263.05,
    "numberOfAnalystOpinions": 21.0,
    "sales_ttm": 6466490880.0,
-   "shares": 141751113.54976377,
+   "shares": 141751107.39403155,
    "analyst_range_usd": [
     262.0,
     375.0,
     550.0
    ],
+   "statement_version": 2,
    "quarter_end": "2026-10-31",
    "revenue": 1797581000.0,
    "net_income": 213690000.0,
@@ -2696,34 +3441,76 @@
     "vs200": -33.53,
     "relative_volume": 0.51
    },
-   "price": 262.44000244140625,
-   "bar": "2026-12-29T16:18:00+00:00",
+   "price": 263.04998779296875,
+   "bar": "2026-12-29T16:29:00+00:00",
    "flags": [],
    "target_returns_pct": [
-    -0.17,
-    42.89,
-    109.57
+    -0.4,
+    42.56,
+    109.09
    ],
    "eps_revision_pct": 2.27,
    "method": "analyst range and sales multiple, validate business scenarios",
-   "price_sales": 5.75,
+   "price_sales": 5.77,
    "validation": {
-    "checked": "2026-12-29T16:19:05.234720+00:00",
+    "checked": "2026-12-29T16:29:16.278031+00:00",
     "gaps": [
-     "SEC ValueError",
      "forecast unmatched fiscal year or issuer"
     ],
-    "issuer_snapshot": "2026-12-18",
+    "warnings": [],
+    "issuer_snapshot": "2026-12-29",
+    "issuer": {
+     "cik": 936395,
+     "name": "Ciena",
+     "exchange": "NYSE"
+    },
+    "filing_source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000936395.json",
+    "currency": "USD",
+    "supplement_source": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/ex9912026q4earningspressre.htm",
+    "filing_snapshot": "2026-12-29",
+    "quarter": {
+     "revenue": {
+      "val": 1797581000,
+      "end": "2026-10-31",
+      "accn": "0001628280-26-078279",
+      "source": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/ex9912026q4earningspressre.htm",
+      "within_1pct": true
+     },
+     "net_income": {
+      "val": 213690000,
+      "end": "2026-10-31",
+      "accn": "0001628280-26-078279",
+      "source": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/ex9912026q4earningspressre.htm",
+      "within_1pct": true
+     },
+     "gaap_eps": {
+      "val": 1.47,
+      "end": "2026-10-31",
+      "accn": "0001628280-26-078279",
+      "source": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/ex9912026q4earningspressre.htm"
+     }
+    },
+    "sec_gaps": [],
+    "sec_status": "matched",
     "forecast_source": "https://stockanalysis.com/stocks/cien/forecast/",
-    "quote_batch": "2026-12-29T16:19:03.677401+00:00",
+    "quote_batch": "2026-12-29T16:29:13.343805+00:00",
     "stress": {
      "implied_pe_at_net_margin_pct": {
-      "10": 57.5,
-      "20": 28.75,
-      "30": 19.17
+      "10": 57.7,
+      "20": 28.85,
+      "30": 19.23
      },
-     "provider_fcf_yield_pct": 0.943
+     "provider_fcf_yield_pct": 0.941
     }
+   },
+   "reported_quarter": {
+    "end": "2026-10-31",
+    "currency": "USD",
+    "revenue": 1797581000,
+    "net_income": 213690000,
+    "gaap_eps": 1.47,
+    "source": "SEC",
+    "comparison": "matched"
    }
   },
   "PWR": {
@@ -2732,21 +3519,22 @@
     "Grid construction",
     "backlog, project execution and cash conversion"
    ],
-   "retrieved": "2026-12-29T16:19:04.652367+00:00",
+   "retrieved": "2026-12-29T16:29:15.497313+00:00",
    "gaps": [],
    "name": "Quanta Services, Inc.",
    "report_currency": "USD",
    "freeCashflow": 3141412864.0,
    "operatingMargins": 0.07066,
-   "currentPrice": 668.28,
+   "currentPrice": 669.39,
    "numberOfAnalystOpinions": 31.0,
    "sales_ttm": 37288607744.0,
-   "shares": 150677159.41820794,
+   "shares": 150677153.77881354,
    "analyst_range_usd": [
     420.0,
     785.0,
     900.0
    ],
+   "statement_version": 2,
    "quarter_end": "2026-09-30",
    "revenue": 12014877000.0,
    "net_income": 694859000.0,
@@ -2765,38 +3553,79 @@
     "vs200": 3.85,
     "relative_volume": 0.38
    },
-   "price": 668.280029296875,
-   "bar": "2026-12-29T16:18:00+00:00",
+   "price": 669.3900146484375,
+   "bar": "2026-12-29T16:29:00+00:00",
    "flags": [],
    "target_returns_pct": [
-    -37.15,
-    17.47,
-    34.67
+    -37.26,
+    17.27,
+    34.45
    ],
    "eps_revision_pct": 0.7,
    "method": "analyst range and sales multiple, validate business scenarios",
    "price_sales": 2.7,
    "validation": {
-    "checked": "2026-12-29T16:19:05.234720+00:00",
-    "gaps": [
-     "SEC ValueError"
-    ],
-    "issuer_snapshot": "2026-12-18",
+    "checked": "2026-12-29T16:29:16.278031+00:00",
+    "gaps": [],
+    "warnings": [],
+    "issuer_snapshot": "2026-12-29",
+    "issuer": {
+     "cik": 1050915,
+     "name": "Quanta Services",
+     "exchange": "NYSE"
+    },
+    "filing_source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001050915.json",
+    "currency": "USD",
+    "supplement_source": "https://www.sec.gov/Archives/edgar/data/1050915/000119312526436949/d77812dex991.htm",
+    "filing_snapshot": "2026-12-29",
+    "quarter": {
+     "revenue": {
+      "val": 12014877000,
+      "end": "2026-09-30",
+      "accn": "0001193125-26-436949",
+      "source": "https://www.sec.gov/Archives/edgar/data/1050915/000119312526436949/d77812dex991.htm",
+      "within_1pct": true
+     },
+     "net_income": {
+      "val": 694859000,
+      "end": "2026-09-30",
+      "accn": "0001193125-26-436949",
+      "source": "https://www.sec.gov/Archives/edgar/data/1050915/000119312526436949/d77812dex991.htm",
+      "within_1pct": true
+     },
+     "gaap_eps": {
+      "val": 4.55,
+      "end": "2026-09-30",
+      "accn": "0001193125-26-436949",
+      "source": "https://www.sec.gov/Archives/edgar/data/1050915/000119312526436949/d77812dex991.htm"
+     }
+    },
+    "sec_gaps": [],
+    "sec_status": "matched",
     "forecast_source": "https://stockanalysis.com/stocks/pwr/forecast/",
     "forecast": {
      "fy": "2027",
      "eps": 21.73,
      "within_5pct": true
     },
-    "quote_batch": "2026-12-29T16:19:03.677401+00:00",
+    "quote_batch": "2026-12-29T16:29:13.343805+00:00",
     "stress": {
      "implied_pe_at_net_margin_pct": {
       "10": 27.0,
       "20": 13.5,
       "30": 9.0
      },
-     "provider_fcf_yield_pct": 3.12
+     "provider_fcf_yield_pct": 3.115
     }
+   },
+   "reported_quarter": {
+    "end": "2026-09-30",
+    "currency": "USD",
+    "revenue": 12014877000,
+    "net_income": 694859000,
+    "gaap_eps": 4.55,
+    "source": "SEC",
+    "comparison": "matched"
    }
   },
   "POWL": {
@@ -2805,21 +3634,22 @@
     "Electrical distribution equipment",
     "order conversion, project mix and margins"
    ],
-   "retrieved": "2026-12-29T16:19:04.760258+00:00",
+   "retrieved": "2026-12-29T16:29:15.569674+00:00",
    "gaps": [],
    "name": "Powell Industries, Inc.",
    "report_currency": "USD",
    "freeCashflow": 344341504.0,
    "operatingMargins": 0.21094,
-   "currentPrice": 162.68,
+   "currentPrice": 162.62,
    "numberOfAnalystOpinions": 4.0,
    "sales_ttm": 1256246016.0,
-   "shares": 36458469.436931394,
+   "shares": 36458470.93838396,
    "analyst_range_usd": [
     178.0,
     211.0,
     225.0
    ],
+   "statement_version": 2,
    "quarter_end": "2026-09-30",
    "revenue": 396707000.0,
    "net_income": 81548000.0,
@@ -2838,38 +3668,79 @@
     "vs200": -21.3,
     "relative_volume": 0.25
    },
-   "price": 162.67999267578125,
-   "bar": "2026-12-29T16:16:00+00:00",
+   "price": 162.6199951171875,
+   "bar": "2026-12-29T16:26:00+00:00",
    "flags": [],
    "target_returns_pct": [
-    9.42,
-    29.7,
-    38.31
+    9.46,
+    29.75,
+    38.36
    ],
    "eps_revision_pct": 14.55,
    "method": "analyst range and sales multiple, validate business scenarios",
    "price_sales": 4.72,
    "validation": {
-    "checked": "2026-12-29T16:19:05.234720+00:00",
-    "gaps": [
-     "SEC ValueError"
-    ],
-    "issuer_snapshot": "2026-12-18",
+    "checked": "2026-12-29T16:29:16.278031+00:00",
+    "gaps": [],
+    "warnings": [],
+    "issuer_snapshot": "2026-12-29",
+    "issuer": {
+     "cik": 80420,
+     "name": "powell industries",
+     "exchange": "Nasdaq"
+    },
+    "filing_source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000080420.json",
+    "currency": "USD",
+    "supplement_source": "https://www.sec.gov/Archives/edgar/data/80420/000008042026000139/ex991-powlq4xfy2026earning.htm",
+    "filing_snapshot": "2026-12-29",
+    "quarter": {
+     "revenue": {
+      "val": 396707000,
+      "end": "2026-09-30",
+      "accn": "0000080420-26-000139",
+      "source": "https://www.sec.gov/Archives/edgar/data/80420/000008042026000139/ex991-powlq4xfy2026earning.htm",
+      "within_1pct": true
+     },
+     "net_income": {
+      "val": 81548000,
+      "end": "2026-09-30",
+      "accn": "0000080420-26-000139",
+      "source": "https://www.sec.gov/Archives/edgar/data/80420/000008042026000139/ex991-powlq4xfy2026earning.htm",
+      "within_1pct": true
+     },
+     "gaap_eps": {
+      "val": 2.23,
+      "end": "2026-09-30",
+      "accn": "0000080420-26-000139",
+      "source": "https://www.sec.gov/Archives/edgar/data/80420/000008042026000139/ex991-powlq4xfy2026earning.htm"
+     }
+    },
+    "sec_gaps": [],
+    "sec_status": "matched",
     "forecast_source": "https://stockanalysis.com/stocks/powl/forecast/",
     "forecast": {
      "fy": "2028",
      "eps": 9.7,
      "within_5pct": true
     },
-    "quote_batch": "2026-12-29T16:19:03.677401+00:00",
+    "quote_batch": "2026-12-29T16:29:13.343805+00:00",
     "stress": {
      "implied_pe_at_net_margin_pct": {
       "10": 47.2,
       "20": 23.6,
       "30": 15.73
      },
-     "provider_fcf_yield_pct": 5.806
+     "provider_fcf_yield_pct": 5.808
     }
+   },
+   "reported_quarter": {
+    "end": "2026-09-30",
+    "currency": "USD",
+    "revenue": 396707000,
+    "net_income": 81548000,
+    "gaap_eps": 2.23,
+    "source": "SEC",
+    "comparison": "matched"
    }
   },
   "APH": {
@@ -2878,21 +3749,22 @@
     "High-speed interconnects",
     "organic growth, acquisitions and cash conversion"
    ],
-   "retrieved": "2026-12-29T16:19:04.723628+00:00",
+   "retrieved": "2026-12-29T16:29:15.591010+00:00",
    "gaps": [],
    "name": "Amphenol Corporation",
    "report_currency": "USD",
    "freeCashflow": 4296674816.0,
    "operatingMargins": 0.28728,
-   "currentPrice": 78.33,
+   "currentPrice": 78.4,
    "numberOfAnalystOpinions": 19.0,
    "sales_ttm": 33046900736.0,
-   "shares": 2469261442.2060513,
+   "shares": 2469261270.2040815,
    "analyst_range_usd": [
     85.0,
     109.0,
     170.0
    ],
+   "statement_version": 2,
    "quarter_end": "2026-09-30",
    "revenue": 10229700000.0,
    "net_income": 2034300000.0,
@@ -2911,111 +3783,110 @@
     "vs200": 3.53,
     "relative_volume": 0.46
    },
-   "price": 78.33000183105469,
-   "bar": "2026-12-29T16:18:00+00:00",
+   "price": 78.41000366210938,
+   "bar": "2026-12-29T16:29:00+00:00",
    "flags": [],
    "target_returns_pct": [
-    8.52,
-    39.15,
-    117.03
+    8.4,
+    39.01,
+    116.81
    ],
    "eps_revision_pct": 2.27,
    "method": "analyst range and sales multiple, validate business scenarios",
-   "price_sales": 5.85,
+   "price_sales": 5.86,
    "validation": {
-    "checked": "2026-12-29T16:19:05.234720+00:00",
-    "gaps": [
-     "SEC ValueError"
-    ],
-    "issuer_snapshot": "2026-12-18",
+    "checked": "2026-12-29T16:29:16.278031+00:00",
+    "gaps": [],
+    "warnings": [],
+    "issuer_snapshot": "2026-12-29",
+    "issuer": {
+     "cik": 820313,
+     "name": "Amphenol",
+     "exchange": "NYSE"
+    },
+    "filing_source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000820313.json",
+    "currency": "USD",
+    "supplement_source": "https://www.sec.gov/Archives/edgar/data/820313/000110465926120646/R4.htm",
+    "filing_snapshot": "2026-12-29",
+    "quarter": {
+     "revenue": {
+      "val": 10229700000,
+      "end": "2026-09-30",
+      "accn": "0001104659-26-120646",
+      "source": "https://www.sec.gov/Archives/edgar/data/820313/000110465926120646/R4.htm",
+      "within_1pct": true
+     },
+     "net_income": {
+      "val": 2034300000,
+      "end": "2026-09-30",
+      "accn": "0001104659-26-120646",
+      "source": "https://www.sec.gov/Archives/edgar/data/820313/000110465926120646/R4.htm",
+      "within_1pct": true
+     },
+     "gaap_eps": {
+      "val": 0.79,
+      "end": "2026-09-30",
+      "accn": "0001104659-26-120646",
+      "source": "https://www.sec.gov/Archives/edgar/data/820313/000110465926120646/R4.htm"
+     }
+    },
+    "sec_gaps": [],
+    "sec_status": "matched",
     "forecast_source": "https://stockanalysis.com/stocks/aph/forecast/",
     "forecast": {
      "fy": "2027",
      "eps": 3.69,
      "within_5pct": true
     },
-    "quote_batch": "2026-12-29T16:19:03.677401+00:00",
+    "quote_batch": "2026-12-29T16:29:13.343805+00:00",
     "stress": {
      "implied_pe_at_net_margin_pct": {
-      "10": 58.5,
-      "20": 29.25,
-      "30": 19.5
+      "10": 58.6,
+      "20": 29.3,
+      "30": 19.53
      },
-     "provider_fcf_yield_pct": 2.221
+     "provider_fcf_yield_pct": 2.219
     }
+   },
+   "reported_quarter": {
+    "end": "2026-09-30",
+    "currency": "USD",
+    "revenue": 10229700000,
+    "net_income": 2034300000,
+    "gaap_eps": 0.79,
+    "source": "SEC",
+    "comparison": "matched"
    }
   }
  },
  "gaps": {},
- "validation_notes": "Issuer via https://www.sec.gov/files/company_tickers_exchange.json. SEC quarter close +/-8 days, USD GAAP. Forecast page may share upstream estimates; not independent analyst confirmation. Stress holds price or sales constant; not normalized forecasts or buy levels.",
+ "sec_gaps": {
+  "ANT": [
+   "net_income: mismatch"
+  ]
+ },
+ "validation_notes": "Issuer via https://www.sec.gov/files/company_tickers_exchange.json. SEC quarter close +/-8 days, GAAP in reported currency, dated SEC archives when live tags unavailable. Forecast page may share upstream estimates; not independent analyst confirmation. Stress holds price or sales constant; not normalized forecasts or buy levels.",
  "validation_gaps": {
   "ASML": [
-   "revenue: no comparable filing",
-   "net_income: no comparable filing",
    "forecast currency check needed"
-  ],
-  "CEG": [
-   "revenue: no comparable filing",
-   "net_income: no comparable filing"
   ],
   "DELL": [
    "forecast difference"
   ],
   "MSTR": [
-   "net_income: mismatch",
    "forecast difference"
   ],
   "SPCX": [
    "forecast difference"
   ],
   "ANT": [
-   "revenue: no comparable filing",
-   "net_income: no comparable filing"
-  ],
-  "RLAY": [
-   "revenue: no comparable filing",
-   "net_income: no comparable filing"
-  ],
-  "VRTX": [
-   "SEC ValueError"
-  ],
-  "TMO": [
-   "SEC ValueError"
-  ],
-  "DHR": [
-   "SEC ValueError"
-  ],
-  "BSX": [
-   "SEC ValueError"
-  ],
-  "SYK": [
-   "SEC ValueError"
-  ],
-  "HUM": [
-   "SEC ValueError"
+   "net_income: mismatch"
   ],
   "AVGO": [
-   "SEC ValueError",
    "forecast unmatched fiscal year or issuer"
-  ],
-  "ANET": [
-   "SEC ValueError"
-  ],
-  "VRT": [
-   "SEC ValueError"
   ],
   "CIEN": [
-   "SEC ValueError",
    "forecast unmatched fiscal year or issuer"
-  ],
-  "PWR": [
-   "SEC ValueError"
-  ],
-  "POWL": [
-   "SEC ValueError"
-  ],
-  "APH": [
-   "SEC ValueError"
   ]
  }
 }
