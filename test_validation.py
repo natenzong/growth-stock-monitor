@@ -42,3 +42,34 @@ class Test(unittest.TestCase):
             self.assertTrue(r["quarter"]["revenue"]["within_1pct"])
             self.assertIn("issuer_snapshot",r)
             self.assertFalse(v.backup("2027-02-01"))
+
+    def test_expanded_archive(self):
+        import json
+        from unittest.mock import patch
+        records=json.loads(v.Path(v.__file__).with_name("sec_reference.json").read_text())["supplement"]["records"]
+        with patch.object(v,"read",side_effect=TimeoutError()):
+            for s,d in records.items():
+                r=dict(quarter_end=d["end"],report_currency=d["currency"],net_income=d["net_income"],revenue=d["revenue"])
+                result=v.verify(s,r,[],"2026-12-29")
+                self.assertEqual(result["sec_status"],"matched",s)
+                self.assertIn("forecast TimeoutError",result["gaps"])
+                self.assertIsNone(v.supplement(s,"2026-12-28"))
+                self.assertIsNone(v.supplement(s,"2027-02-01"))
+            r=dict(quarter_end="2026-09-30",report_currency="USD",net_income=0,revenue=16956000000)
+            self.assertIn("net_income: mismatch",v.verify("ANT",r,[],"2026-12-29")["sec_gaps"])
+            r.update(net_income=19118933000,revenue=125427000)
+            self.assertEqual(v.verify("MSTR",r,[],"2026-12-29")["sec_status"],"reconciled")
+            r["net_income"]+=1
+            self.assertEqual(v.verify("MSTR",r,[],"2026-12-29")["sec_status"],"review")
+            r["quarter_end"]="2026-06-30"
+            self.assertFalse(v.verify("RLAY",r,[],"2026-12-29")["quarter"])
+
+    def test_zero_revenue_is_a_quarter(self):
+        import research
+        p=dict(symbol="RLAY",currency="USD",quoteType="EQUITY",longName="Relay Therapeutics")
+        items=[dict(totalRevenue=0,netIncome=-81745000,endDate=1790726400),
+               dict(totalRevenue=350000,netIncome=-83707000,endDate=1782777600)]
+        r=research.parse("RLAY",dict(price=p,financialData=dict(financialCurrency="USD"),
+            incomeStatementHistoryQuarterly=dict(incomeStatementHistory=items)))
+        self.assertEqual(r["revenue"],0)
+        self.assertEqual(r["net_income"],-81745000)

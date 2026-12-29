@@ -30,23 +30,24 @@ def identity(s,rows):
 
 def quarter(doc,r,today):
     end=date.fromisoformat(r["quarter_end"])
+    ccy=r.get("report_currency","USD")
     facts=doc["facts"].get("us-gaap",{})
     def points(tags,unit):
         for tag in tags:
             for x in facts.get(tag,{}).get("units",{}).get(unit,[]):
-                if x.get("form") not in ("10-Q","10-K","10-Q/A","10-K/A","8-K") or x["filed"]>today or not x.get("start"): continue
+                if x.get("form") not in ("10-Q","10-K","10-Q/A","10-K/A","8-K","6-K","20-F","424B4","S-1","S-1/A") or x["filed"]>today or not x.get("start"): continue
                 stop=date.fromisoformat(x["end"])
                 if abs((stop-end).days)<=8 and 77<=(stop-date.fromisoformat(x["start"])).days<=101:
                     yield x
     out={}
     for key,tags,unit in [
-        ("revenue",["Revenues","RevenueFromContractWithCustomerExcludingAssessedTax","SalesRevenueNet"],"USD"),
-        ("net_income",["NetIncomeLoss","ProfitLoss"],"USD"),
-        ("gaap_eps",["EarningsPerShareDiluted"],"USD/shares")]:
-        x=max(points(tags,unit),key=lambda x:x["filed"],default=None)
+        ("revenue",["Revenues","RevenueFromContractWithCustomerExcludingAssessedTax","SalesRevenueNet","OperatingRevenues"],ccy),
+        ("net_income",["NetIncomeLoss","ProfitLoss"],ccy),
+        ("gaap_eps",["EarningsPerShareDiluted"],ccy+"/shares")]:
+        x=max(points(tags,unit),key=lambda x:(-abs((date.fromisoformat(x["end"])-end).days),x["filed"]),default=None)
         if not x: continue
         out[key]={k:x[k] for k in ("val","end","filed","accn")}
-        if key!="gaap_eps" and r.get("report_currency")=="USD" and r.get(key) is not None:
+        if key!="gaap_eps" and r.get("report_currency")==ccy and r.get(key) is not None:
             out[key]["within_1pct"]=math.isclose(x["val"],r[key],rel_tol=.01,abs_tol=1)
     return out
 
@@ -80,34 +81,79 @@ def backup(now):
     if not 0 <= (date.fromisoformat(now[:10])-date.fromisoformat(ref["asof"])).days <= 30: return {}
     return ref
 
+def supplement(s,now):
+    data=json.loads(Path(__file__).with_name("sec_reference.json").read_text()).get("supplement",{})
+    d=data.get("records",{}).get(s)
+    if not d or not 0 <= (date.fromisoformat(now[:10])-date.fromisoformat(data["asof"])).days <= 30:
+        return None
+    cik=d["issuer"][0]
+    folder=d.get("joint_filer",cik)
+    accn=d["accn"].replace("-","")
+    if not d["source"].startswith(f"https://www.sec.gov/Archives/edgar/data/{folder}/{accn}/"):
+        raise ValueError("invalid accession URL")
+    if folder!=cik and (s!="CEG" or not accn.startswith(str(cik).zfill(10))):
+        raise ValueError("unexpected joint filer")
+    return dict(d,observed=data["asof"])
+
+def same_period(end,r):
+    return abs((date.fromisoformat(end)-date.fromisoformat(r["quarter_end"])).days)<=8
+
 def verify(s,r,index,now):
-    v={"checked":now,"gaps":[]}
+    v={"checked":now,"gaps":[],"warnings":[]}
     try:
         ref=backup(now)
+        d=supplement(s,now)
         if not index:
-            index=ref.get("index",[])
-            v["issuer_snapshot"]=ref.get("asof")
+            index=[d["issuer"]] if d else ref.get("index",[])
+            v["issuer_snapshot"]=d["observed"] if d else ref.get("asof")
         issuer=v["issuer"]=identity(s,index)
+        if d and identity(s,[d["issuer"]])["cik"]!=issuer["cik"]:
+            raise ValueError("reference CIK mismatch")
         url=v["filing_source"]="https://data.sec.gov/api/xbrl/companyfacts/CIK%010d.json"%issuer["cik"]
         try: doc=json.loads(read(url))
-        except Exception: doc=None
+        except (OSError,ValueError): doc=None
+        q={}
         if doc is not None:
             if int(doc["cik"])!=int(issuer["cik"]): raise ValueError("wrong CIK")
             q=quarter(doc,r,now[:10])
-        else:
-            q={}
-            if ref and issuer["cik"]==identity(s,ref["index"])["cik"]:
-                v["filing_snapshot"]=ref["asof"]
-                for k,x in ref["quarters"].get(s,{}).items():
-                    if abs((date.fromisoformat(x["end"])-date.fromisoformat(r["quarter_end"])).days)>8: continue
+        ccy=r.get("report_currency")
+        v["currency"]=ccy
+        evidence=d and same_period(d["end"],r) and ccy==d["currency"]
+        if evidence:
+            v["supplement_source"]=d["source"]
+            for k in ("revenue","net_income","gaap_eps"):
+                if k not in q and d[k] is not None:
+                    v["filing_snapshot"]=d["observed"]
+                    q[k]=dict(val=d[k],end=d["end"],accn=d["accn"],source=d["source"])
+        elif ref and ccy=="USD" and s in ref["quarters"] and issuer["cik"]==identity(s,ref["index"])["cik"]:
+            for k,x in ref["quarters"][s].items():
+                if k not in q and x["filed"]<=now[:10] and same_period(x["end"],r):
+                    v["filing_snapshot"]=ref["asof"]
                     q[k]=dict(x)
-                    if k!="gaap_eps" and r.get("report_currency")=="USD" and r.get(k) is not None:
-                        q[k]["within_1pct"]=math.isclose(x["val"],r[k],rel_tol=.01,abs_tol=1)
         v["quarter"]=q
         for k in ("revenue","net_income"):
-            ok=q.get(k,{}).get("within_1pct")
-            if ok is not True: v["gaps"].append(k+(": mismatch" if ok is False else ": no comparable filing"))
-    except Exception as e: v["gaps"].append("SEC "+type(e).__name__)
+            if k not in q:
+                v["gaps"].append(k+": no comparable filing")
+                continue
+            x=q[k]
+            if r.get(k) is None or ccy not in ("USD","EUR"):
+                v["gaps"].append(k+": missing provider value or currency")
+                continue
+            x["within_1pct"]=math.isclose(x["val"],r[k],rel_tol=.01,abs_tol=1)
+            if x["within_1pct"]: continue
+            if s=="MSTR" and evidence and k=="net_income" and x["end"]==d["end"]:
+                common=x["val"]-d["preferred_dividends"]+d["repurchase_contribution"]
+                if common==d["common_income"]==r[k]:
+                    v["common_income_bridge"]={key:d[key] for key in
+                        ("preferred_dividends","repurchase_contribution","common_income","source")}
+                    v["warnings"].append("Provider reports common income; reconciled to GAAP net income")
+                    continue
+            v["gaps"].append(k+": mismatch")
+        if "gaap_eps" not in q: v["warnings"].append("Diluted GAAP EPS unavailable")
+    except Exception as e:
+        v["gaps"].append("SEC "+(str(e)[:90] if isinstance(e,ValueError) else type(e).__name__))
+    v["sec_gaps"]=list(v["gaps"])
+    v["sec_status"]="review" if v["sec_gaps"] else "reconciled" if v.get("common_income_bridge") else "matched"
     try:
         url=v["forecast_source"]="https://stockanalysis.com/stocks/"+s.lower()+"/forecast/"
         e=v["forecast"]=estimate(read(url),s,r)
@@ -127,15 +173,25 @@ def main():
     def check(s):
         r=batch["rows"][s]
         v=r.get("validation",{})
-        if not v or v.get("issuer_snapshot") or v.get("filing_snapshot") or v.get("checked","")<r.get("retrieved","") or v.get("gaps"):
+        if not v.get("sec_status") or v.get("issuer_snapshot") or v.get("filing_snapshot") or v.get("checked","")<r.get("retrieved","") or v.get("gaps"):
             v=verify(s,r,index,now)
         v["quote_batch"]=batch["quote_batch"]
         v["stress"]=stress(r)
         return v
     with ThreadPoolExecutor(max_workers=3) as pool:
         rows=dict(zip(TICKERS,pool.map(check,TICKERS)))
-    for s,v in rows.items(): batch["rows"][s]["validation"]=v
-    batch["validation_notes"]="Issuer via "+INDEX+". SEC quarter close +/-8 days, USD GAAP. Forecast page may share upstream estimates; not independent analyst confirmation. Stress holds price or sales constant; not normalized forecasts or buy levels."
+    for s,v in rows.items():
+        r=batch["rows"][s]
+        r["validation"]=v
+        # Preserve the raw feed separately and use filing facts for the reported quarter.
+        r.pop("reported_quarter",None)
+        q=v.get("quarter",{})
+        if "revenue" in q and "net_income" in q and q["revenue"]["end"]==q["net_income"]["end"]:
+            r["reported_quarter"]=dict(end=q["revenue"]["end"],currency=v["currency"],
+                revenue=q["revenue"]["val"],net_income=q["net_income"]["val"],
+                gaap_eps=q.get("gaap_eps",{}).get("val"),source="SEC",comparison=v["sec_status"])
+    batch["sec_gaps"]={s:v["sec_gaps"] for s,v in rows.items() if v["sec_gaps"]}
+    batch["validation_notes"]="Issuer via "+INDEX+". SEC quarter close +/-8 days, GAAP in reported currency, dated SEC archives when live tags unavailable. Forecast page may share upstream estimates; not independent analyst confirmation. Stress holds price or sales constant; not normalized forecasts or buy levels."
     batch["validation_gaps"]={s:v["gaps"] for s,v in rows.items() if v["gaps"]}
     tmp=path.with_suffix(".checks")
     tmp.write_text(json.dumps(batch,indent=1,allow_nan=False)+"\n")

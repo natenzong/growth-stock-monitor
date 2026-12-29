@@ -69,8 +69,8 @@ def parse(s,x):
         r["analyst_range_usd"]=targets
     for item in x.get("incomeStatementHistoryQuarterly",{}).get("incomeStatementHistory",[]):
         rev=num(raw(item.get("totalRevenue")))
-        if rev and raw(item.get("endDate")):
-            r.update(quarter_end=str(datetime.fromtimestamp(raw(item["endDate"]),UTC).date()),
+        if rev is not None and raw(item.get("endDate")):
+            r.update(statement_version=2,quarter_end=str(datetime.fromtimestamp(raw(item["endDate"]),UTC).date()),
                      revenue=rev,net_income=num(raw(item.get("netIncome"))))
             break
     if not r.get("quarter_end") or r.get("net_income") is None: r["gaps"].append("income statement")
@@ -161,7 +161,7 @@ def main():
     cache=old.get("rows",{}) if old.get("session")==f["session"] else {}
     def get(s):
         prev=cache.get(s,{})
-        if prev and prev.get("retrieved") and not prev.get("gaps") and time.time()-datetime.fromisoformat(prev["retrieved"]).timestamp()<14400:
+        if prev and prev.get("statement_version")==2 and prev.get("retrieved") and not prev.get("gaps") and time.time()-datetime.fromisoformat(prev["retrieved"]).timestamp()<14400:
             return {k:v for k,v in prev.items() if k not in ("price","bar","flags","next_fy_pe","target_returns_pct","screen_gap_pct","price_sales","stages","sensitivity_usd")}
         try: return fetch(s)
         except Exception as e: return dict(symbol=s,gaps=[type(e).__name__])

@@ -467,5 +467,285 @@
     "accn": "0001193125-26-447294"
    }
   }
+ },
+ "supplement": {
+  "asof": "2026-12-29",
+  "source": "SEC EDGAR quarterly statements and exhibits. Amounts in currency units, earnings per diluted share separately. Issuer names abbreviated.",
+  "records": {
+   "VRTX": {
+    "issuer": [
+     875320,
+     "Vertex pharmaceuticals",
+     "VRTX",
+     "Nasdaq"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000291/vrtx-20260930.htm",
+    "accn": "0000875320-26-000291",
+    "end": "2026-09-30",
+    "currency": "USD",
+    "revenue": 3440800000,
+    "net_income": 653600000,
+    "gaap_eps": 2.56
+   },
+   "TMO": {
+    "issuer": [
+     97745,
+     "thermo fisher",
+     "TMO",
+     "NYSE"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000173/q32026earnings8kex99_1.htm",
+    "accn": "0000097745-26-000173",
+    "end": "2026-09-26",
+    "currency": "USD",
+    "revenue": 12137000000,
+    "net_income": 1721000000,
+    "gaap_eps": 4.64
+   },
+   "DHR": {
+    "issuer": [
+     313616,
+     "Danaher",
+     "DHR",
+     "NYSE"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000201/dhr-20261021xex991.htm",
+    "accn": "0000313616-26-000201",
+    "end": "2026-09-25",
+    "currency": "USD",
+    "revenue": 6554000000,
+    "net_income": 1235000000,
+    "gaap_eps": 1.75
+   },
+   "BSX": {
+    "issuer": [
+     885725,
+     "boston scientific",
+     "BSX",
+     "NYSE"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/885725/000088572526000066/earningsrelease_live.htm",
+    "accn": "0000885725-26-000066",
+    "end": "2026-09-30",
+    "currency": "USD",
+    "revenue": 5138000000,
+    "net_income": 582000000,
+    "gaap_eps": 0.4
+   },
+   "SYK": {
+    "issuer": [
+     310764,
+     "Stryker",
+     "SYK",
+     "NYSE"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/310764/000031076426000059/sykex991earningsq32026.htm",
+    "accn": "0000310764-26-000059",
+    "end": "2026-09-30",
+    "currency": "USD",
+    "revenue": 6520000000,
+    "net_income": 753000000,
+    "gaap_eps": 1.96
+   },
+   "HUM": {
+    "issuer": [
+     49071,
+     "Humana",
+     "HUM",
+     "NYSE"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/49071/000004907126000066/R4.htm",
+    "accn": "0000049071-26-000066",
+    "end": "2026-09-30",
+    "currency": "USD",
+    "revenue": 41155000000,
+    "net_income": 162000000,
+    "gaap_eps": 1.33
+   },
+   "AVGO": {
+    "issuer": [
+     1730168,
+     "Broadcom",
+     "AVGO",
+     "Nasdaq"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+    "accn": "0001730168-26-000089",
+    "end": "2026-11-01",
+    "currency": "USD",
+    "revenue": 35442000000,
+    "net_income": 15719000000,
+    "gaap_eps": 3.22
+   },
+   "ANET": {
+    "issuer": [
+     1596532,
+     "Arista Networks",
+     "ANET",
+     "NYSE"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000252/ex991q326-earningsrelease.htm",
+    "accn": "0001596532-26-000252",
+    "end": "2026-09-30",
+    "currency": "USD",
+    "revenue": 3657600000,
+    "net_income": 1560400000,
+    "gaap_eps": 1.22
+   },
+   "VRT": {
+    "issuer": [
+     1674101,
+     "Vertiv",
+     "VRT",
+     "NYSE"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067707/q32026exhibit991vrt10282026.htm",
+    "accn": "0001628280-26-067707",
+    "end": "2026-09-30",
+    "currency": "USD",
+    "revenue": 4312800000,
+    "net_income": 764500000,
+    "gaap_eps": 1.95
+   },
+   "CIEN": {
+    "issuer": [
+     936395,
+     "Ciena",
+     "CIEN",
+     "NYSE"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/ex9912026q4earningspressre.htm",
+    "accn": "0001628280-26-078279",
+    "end": "2026-10-31",
+    "currency": "USD",
+    "revenue": 1797581000,
+    "net_income": 213690000,
+    "gaap_eps": 1.47
+   },
+   "PWR": {
+    "issuer": [
+     1050915,
+     "Quanta Services",
+     "PWR",
+     "NYSE"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1050915/000119312526436949/d77812dex991.htm",
+    "accn": "0001193125-26-436949",
+    "end": "2026-09-30",
+    "currency": "USD",
+    "revenue": 12014877000,
+    "net_income": 694859000,
+    "gaap_eps": 4.55
+   },
+   "POWL": {
+    "issuer": [
+     80420,
+     "powell industries",
+     "POWL",
+     "Nasdaq"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/80420/000008042026000139/ex991-powlq4xfy2026earning.htm",
+    "accn": "0000080420-26-000139",
+    "end": "2026-09-30",
+    "currency": "USD",
+    "revenue": 396707000,
+    "net_income": 81548000,
+    "gaap_eps": 2.23
+   },
+   "APH": {
+    "issuer": [
+     820313,
+     "Amphenol",
+     "APH",
+     "NYSE"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/820313/000110465926120646/R4.htm",
+    "accn": "0001104659-26-120646",
+    "end": "2026-09-30",
+    "currency": "USD",
+    "revenue": 10229700000,
+    "net_income": 2034300000,
+    "gaap_eps": 0.79
+   },
+   "CEG": {
+    "issuer": [
+     1868275,
+     "Constellation Energy Corp",
+     "CEG",
+     "Nasdaq"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1168165/000186827526000116/ceg-20261109991.htm",
+    "accn": "0001868275-26-000116",
+    "end": "2026-09-30",
+    "currency": "USD",
+    "revenue": 9550000000,
+    "net_income": 1835000000,
+    "gaap_eps": 5.19,
+    "joint_filer": 1168165
+   },
+   "ASML": {
+    "issuer": [
+     937966,
+     "ASML HOLDING NV",
+     "ASML",
+     "Nasdaq"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/financial_statementsxusx.htm",
+    "accn": "0001628280-26-065813",
+    "end": "2026-09-27",
+    "currency": "EUR",
+    "revenue": 11662000000,
+    "net_income": 4960400000,
+    "gaap_eps": 12.93
+   },
+   "ANT": {
+    "issuer": [
+     2130357,
+     "Anthropic, PBC",
+     "ANT",
+     "Nasdaq"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+    "accn": "0001628280-26-074944",
+    "end": "2026-09-30",
+    "currency": "USD",
+    "revenue": 16956000000,
+    "net_income": -23291000000,
+    "gaap_eps": null
+   },
+   "MSTR": {
+    "issuer": [
+     1050446,
+     "Strategy Inc",
+     "MSTR",
+     "Nasdaq"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm",
+    "accn": "0001050446-26-000060",
+    "end": "2026-09-30",
+    "currency": "USD",
+    "revenue": 125427000,
+    "net_income": 19532972000,
+    "gaap_eps": 44.75,
+    "preferred_dividends": 419556000,
+    "repurchase_contribution": 5517000,
+    "common_income": 19118933000
+   },
+   "RLAY": {
+    "issuer": [
+     1812364,
+     "Relay Therapeutics, Inc.",
+     "RLAY",
+     "Nasdaq"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526447250/rlay-ex99_1.htm",
+    "accn": "0001193125-26-447250",
+    "end": "2026-09-30",
+    "currency": "USD",
+    "revenue": 0,
+    "net_income": -81745000,
+    "gaap_eps": -0.37
+   }
+  }
  }
 }
