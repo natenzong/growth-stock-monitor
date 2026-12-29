@@ -18,8 +18,15 @@ def q(sym="MU",p=95,close=100):
 
 class Test(unittest.TestCase):
     def test_universe(self):
-        self.assertEqual(len(m.TICKERS),20)
-        self.assertEqual(set(m.TICKERS),set("KLAC ASML ISRG LLY ETN GEV CEG NVDA MU DELL IBM MSTR TSLA SPCX ANT NTRA TTMI BEAM U RLAY".split()))
+        self.assertEqual(len(m.TICKERS),33)
+        self.assertEqual(set(m.TICKERS),set("KLAC ASML ISRG LLY ETN GEV CEG NVDA MU DELL IBM MSTR TSLA SPCX ANT NTRA TTMI BEAM U RLAY VRTX TMO DHR BSX SYK HUM AVGO ANET VRT CIEN PWR POWL APH".split()))
+
+    def test_additional_quotes(self):
+        for s in m.ADDITIONAL_TICKERS:
+            v=q(s,415,415)
+            m.screen(v,None,prev)
+            self.assertEqual(v["calculation_gaps"],[])
+            self.assertEqual("review_entry" in v["flags"],s=="HUM")
 
     def test_new_growth(self):
         for s,limit in (("TTMI",65),("U",48),("BEAM",None),("RLAY",22)):

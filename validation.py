@@ -11,7 +11,10 @@ AGENT="GrowthMonitor/1.0 (https://github.com/natenzong/growth-stock-monitor)"
 NAMES=dict(TTMI="ttm technologies",BEAM="beam therapeutics",U="unity software",RLAY="relay therapeutics",
  NTRA="natera",MU="micron",NVDA="nvidia",IBM="international business machines",KLAC="kla",ANT="anthropic",
  TSLA="tesla",SPCX="space exploration technologies",LLY="lilly",ASML="asml",DELL="dell",
- ISRG="intuitive surgical",ETN="eaton",GEV="ge vernova",CEG="constellation energy",MSTR="strategy")
+ ISRG="intuitive surgical",ETN="eaton",GEV="ge vernova",CEG="constellation energy",MSTR="strategy",
+ VRTX="vertex pharmaceuticals",TMO="thermo fisher",DHR="danaher",BSX="boston scientific",
+ SYK="stryker",HUM="humana",AVGO="broadcom",ANET="arista networks",VRT="vertiv",
+ CIEN="ciena",PWR="quanta services",POWL="powell industries",APH="amphenol")
 
 def read(url):
     time.sleep(.45)
