@@ -55,7 +55,7 @@
    "eps_revision_pct": -0.8,
    "method": "next FY EPS sensitivity, fixed review PE",
    "validation": {
-    "checked": "2026-12-29T20:56:48.081344+00:00",
+    "checked": "2026-12-29T21:06:17.293493+00:00",
     "gaps": [],
     "warnings": [],
     "issuer_snapshot": "2026-12-18",
@@ -179,7 +179,7 @@
    "eps_revision_pct": 0.14,
    "method": "next FY EPS sensitivity, fixed review PE",
    "validation": {
-    "checked": "2026-12-29T20:56:48.081344+00:00",
+    "checked": "2026-12-29T21:06:17.293493+00:00",
     "gaps": [
      "forecast currency check needed"
     ],
@@ -298,7 +298,7 @@
    "eps_revision_pct": -0.37,
    "method": "next FY EPS sensitivity, fixed review PE",
    "validation": {
-    "checked": "2026-12-29T20:56:48.081344+00:00",
+    "checked": "2026-12-29T21:06:17.293493+00:00",
     "gaps": [],
     "warnings": [],
     "issuer_snapshot": "2026-12-18",
@@ -418,7 +418,7 @@
    "eps_revision_pct": 0.06,
    "method": "next FY EPS sensitivity, fixed review PE",
    "validation": {
-    "checked": "2026-12-29T20:56:48.081344+00:00",
+    "checked": "2026-12-29T21:06:17.293493+00:00",
     "gaps": [],
     "warnings": [],
     "issuer_snapshot": "2026-12-18",
@@ -538,7 +538,7 @@
    "eps_revision_pct": -1.1,
    "method": "next FY EPS sensitivity, fixed review PE",
    "validation": {
-    "checked": "2026-12-29T20:56:48.081344+00:00",
+    "checked": "2026-12-29T21:06:17.293493+00:00",
     "gaps": [],
     "warnings": [],
     "issuer_snapshot": "2026-12-18",
@@ -658,7 +658,7 @@
    "eps_revision_pct": 0.05,
    "method": "next FY EPS sensitivity, fixed review PE",
    "validation": {
-    "checked": "2026-12-29T20:56:48.081344+00:00",
+    "checked": "2026-12-29T21:06:17.293493+00:00",
     "gaps": [],
     "warnings": [],
     "issuer_snapshot": "2026-12-18",
@@ -778,7 +778,7 @@
    "eps_revision_pct": -0.0,
    "method": "next FY EPS sensitivity, fixed review PE",
    "validation": {
-    "checked": "2026-12-29T20:56:48.081344+00:00",
+    "checked": "2026-12-29T21:06:17.293493+00:00",
     "gaps": [],
     "warnings": [],
     "issuer_snapshot": "2026-12-29",
@@ -899,7 +899,7 @@
    "eps_revision_pct": -0.25,
    "method": "next FY EPS sensitivity, fixed review PE",
    "validation": {
-    "checked": "2026-12-29T20:56:48.081344+00:00",
+    "checked": "2026-12-29T21:06:17.293493+00:00",
     "gaps": [],
     "warnings": [],
     "issuer_snapshot": "2026-12-18",
@@ -1021,7 +1021,7 @@
    "eps_revision_pct": 1.26,
    "method": "next FY EPS sensitivity, fixed review PE",
    "validation": {
-    "checked": "2026-12-29T20:56:48.081344+00:00",
+    "checked": "2026-12-29T21:06:17.293493+00:00",
     "gaps": [],
     "warnings": [],
     "issuer_snapshot": "2026-12-18",
@@ -1144,7 +1144,7 @@
    "eps_revision_pct": 7.41,
    "method": "next FY EPS sensitivity, fixed review PE",
    "validation": {
-    "checked": "2026-12-29T20:56:48.081344+00:00",
+    "checked": "2026-12-29T21:06:17.293493+00:00",
     "gaps": [
      "forecast difference"
     ],
@@ -1266,7 +1266,7 @@
    "eps_revision_pct": 0.15,
    "method": "next FY EPS sensitivity, fixed review PE",
    "validation": {
-    "checked": "2026-12-29T20:56:48.081344+00:00",
+    "checked": "2026-12-29T21:06:17.293493+00:00",
     "gaps": [],
     "warnings": [],
     "issuer_snapshot": "2026-12-18",
@@ -1386,7 +1386,7 @@
    "eps_revision_pct": 17.55,
    "method": "NAV required",
    "validation": {
-    "checked": "2026-12-29T20:56:48.081344+00:00",
+    "checked": "2026-12-29T21:06:17.293493+00:00",
     "gaps": [
      "forecast difference"
     ],
@@ -1510,7 +1510,7 @@
    "eps_revision_pct": 0.05,
    "method": "analyst range and sales multiple, validate business scenarios",
    "validation": {
-    "checked": "2026-12-29T20:56:48.081344+00:00",
+    "checked": "2026-12-29T21:06:17.293493+00:00",
     "gaps": [],
     "warnings": [],
     "issuer_snapshot": "2026-12-18",
@@ -1626,7 +1626,7 @@
    "eps_revision_pct": -5.96,
    "method": "analyst range and sales multiple, validate business scenarios",
    "validation": {
-    "checked": "2026-12-29T20:56:48.081344+00:00",
+    "checked": "2026-12-29T21:06:17.293493+00:00",
     "gaps": [
      "forecast difference"
     ],
@@ -1743,7 +1743,7 @@
    "eps_revision_pct": -206.66,
    "method": "analyst range and sales multiple, validate business scenarios",
    "validation": {
-    "checked": "2026-12-29T20:56:48.081344+00:00",
+    "checked": "2026-12-29T21:06:17.293493+00:00",
     "gaps": [
      "net_income: mismatch"
     ],
@@ -1857,7 +1857,7 @@
    "eps_revision_pct": -57.01,
    "method": "analyst range and sales multiple, validate business scenarios",
    "validation": {
-    "checked": "2026-12-29T20:56:48.081344+00:00",
+    "checked": "2026-12-29T21:06:17.293493+00:00",
     "gaps": [],
     "warnings": [],
     "issuer_snapshot": "2026-12-18",
@@ -1971,7 +1971,7 @@
    "eps_revision_pct": 0.0,
    "method": "analyst range and sales multiple, validate business scenarios",
    "validation": {
-    "checked": "2026-12-29T20:56:48.081344+00:00",
+    "checked": "2026-12-29T21:06:17.293493+00:00",
     "gaps": [],
     "warnings": [],
     "issuer_snapshot": "2026-12-18",
@@ -2085,7 +2085,7 @@
    "eps_revision_pct": -0.43,
    "method": "clinical milestones and cash runway, risk-adjusted pipeline value",
    "validation": {
-    "checked": "2026-12-29T20:56:48.081344+00:00",
+    "checked": "2026-12-29T21:06:17.293493+00:00",
     "gaps": [],
     "warnings": [],
     "issuer_snapshot": "2026-12-18",
@@ -2195,7 +2195,7 @@
    "eps_revision_pct": -0.85,
    "method": "analyst range and sales multiple, validate business scenarios",
    "validation": {
-    "checked": "2026-12-29T20:56:48.081344+00:00",
+    "checked": "2026-12-29T21:06:17.293493+00:00",
     "gaps": [],
     "warnings": [],
     "issuer_snapshot": "2026-12-18",
@@ -2309,7 +2309,7 @@
    "eps_revision_pct": 1.32,
    "method": "clinical milestones and cash runway, risk-adjusted pipeline value",
    "validation": {
-    "checked": "2026-12-29T20:56:48.081344+00:00",
+    "checked": "2026-12-29T21:06:17.293493+00:00",
     "gaps": [],
     "warnings": [],
     "issuer_snapshot": "2026-12-29",
@@ -2418,7 +2418,7 @@
    "eps_revision_pct": -0.09,
    "method": "analyst range and sales multiple, validate business scenarios",
    "validation": {
-    "checked": "2026-12-29T20:56:48.081344+00:00",
+    "checked": "2026-12-29T21:06:17.293493+00:00",
     "gaps": [],
     "warnings": [],
     "issuer_snapshot": "2026-12-29",
@@ -2533,7 +2533,7 @@
    "eps_revision_pct": 0.0,
    "method": "analyst range and sales multiple, validate business scenarios",
    "validation": {
-    "checked": "2026-12-29T20:56:48.081344+00:00",
+    "checked": "2026-12-29T21:06:17.293493+00:00",
     "gaps": [],
     "warnings": [],
     "issuer_snapshot": "2026-12-29",
@@ -2648,7 +2648,7 @@
    "eps_revision_pct": -0.04,
    "method": "analyst range and sales multiple, validate business scenarios",
    "validation": {
-    "checked": "2026-12-29T20:56:48.081344+00:00",
+    "checked": "2026-12-29T21:06:17.293493+00:00",
     "gaps": [],
     "warnings": [],
     "issuer_snapshot": "2026-12-29",
@@ -2763,7 +2763,7 @@
    "eps_revision_pct": 0.03,
    "method": "analyst range and sales multiple, validate business scenarios",
    "validation": {
-    "checked": "2026-12-29T20:56:48.081344+00:00",
+    "checked": "2026-12-29T21:06:17.293493+00:00",
     "gaps": [],
     "warnings": [],
     "issuer_snapshot": "2026-12-29",
@@ -2878,7 +2878,7 @@
    "eps_revision_pct": -0.1,
    "method": "analyst range and sales multiple, validate business scenarios",
    "validation": {
-    "checked": "2026-12-29T20:56:48.081344+00:00",
+    "checked": "2026-12-29T21:06:17.293493+00:00",
     "gaps": [],
     "warnings": [],
     "issuer_snapshot": "2026-12-29",
@@ -2993,7 +2993,7 @@
    "eps_revision_pct": 10.5,
    "method": "analyst range and sales multiple, validate business scenarios",
    "validation": {
-    "checked": "2026-12-29T20:56:48.081344+00:00",
+    "checked": "2026-12-29T21:06:17.293493+00:00",
     "gaps": [],
     "warnings": [],
     "issuer_snapshot": "2026-12-29",
@@ -3108,7 +3108,7 @@
    "eps_revision_pct": 1.0,
    "method": "analyst range and sales multiple, validate business scenarios",
    "validation": {
-    "checked": "2026-12-29T20:56:48.081344+00:00",
+    "checked": "2026-12-29T21:06:17.293493+00:00",
     "gaps": [
      "forecast unmatched fiscal year or issuer"
     ],
@@ -3220,7 +3220,7 @@
    "eps_revision_pct": 0.48,
    "method": "analyst range and sales multiple, validate business scenarios",
    "validation": {
-    "checked": "2026-12-29T20:56:48.081344+00:00",
+    "checked": "2026-12-29T21:06:17.293493+00:00",
     "gaps": [],
     "warnings": [],
     "issuer_snapshot": "2026-12-29",
@@ -3335,7 +3335,7 @@
    "eps_revision_pct": 0.23,
    "method": "analyst range and sales multiple, validate business scenarios",
    "validation": {
-    "checked": "2026-12-29T20:56:48.081344+00:00",
+    "checked": "2026-12-29T21:06:17.293493+00:00",
     "gaps": [],
     "warnings": [],
     "issuer_snapshot": "2026-12-29",
@@ -3450,7 +3450,7 @@
    "eps_revision_pct": 2.27,
    "method": "analyst range and sales multiple, validate business scenarios",
    "validation": {
-    "checked": "2026-12-29T20:56:48.081344+00:00",
+    "checked": "2026-12-29T21:06:17.293493+00:00",
     "gaps": [
      "forecast unmatched fiscal year or issuer"
     ],
@@ -3562,7 +3562,7 @@
    "eps_revision_pct": 0.7,
    "method": "analyst range and sales multiple, validate business scenarios",
    "validation": {
-    "checked": "2026-12-29T20:56:48.081344+00:00",
+    "checked": "2026-12-29T21:06:17.293493+00:00",
     "gaps": [],
     "warnings": [],
     "issuer_snapshot": "2026-12-29",
@@ -3677,7 +3677,7 @@
    "eps_revision_pct": 14.55,
    "method": "analyst range and sales multiple, validate business scenarios",
    "validation": {
-    "checked": "2026-12-29T20:56:48.081344+00:00",
+    "checked": "2026-12-29T21:06:17.293493+00:00",
     "gaps": [],
     "warnings": [],
     "issuer_snapshot": "2026-12-29",
@@ -3792,7 +3792,7 @@
    "eps_revision_pct": 2.27,
    "method": "analyst range and sales multiple, validate business scenarios",
    "validation": {
-    "checked": "2026-12-29T20:56:48.081344+00:00",
+    "checked": "2026-12-29T21:06:17.293493+00:00",
     "gaps": [],
     "warnings": [],
     "issuer_snapshot": "2026-12-29",
