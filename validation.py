@@ -76,9 +76,10 @@ def estimate(page,s,r):
         base=r["eps"].get("0y")
         if base is None or not math.isclose(first,base,rel_tol=.01):
             raise ValueError("unmatched fiscal year or issuer")
-        extra=dict(current_fy=year[1],current_eps=first,provider_current_eps=base,
-                   provider_end_raw=r["fy_end"],period_inferred=True)
-    return dict(fy=year[2],eps=a,currency=ccy,provider_eps=b,
+        extra=dict(provider_0y_eps=base,provider_end_raw=r["fy_end"],period_conflict=True,
+                   source_next_fy=year[2],source_next_eps=a)
+        a=first
+    return dict(fy=r["fy_end"][:4],eps=a,currency=ccy,provider_eps=b,
                 difference_pct=round(100*(a-b)/abs(b),3) if b else None,
                 within_5pct=abs(a-b)<=max(.01,.05*abs(b)),**extra)
 
@@ -185,8 +186,8 @@ def verify(s,r,index,now):
     try:
         url=v["forecast_source"]="https://stockanalysis.com/stocks/"+s.lower()+"/forecast/"
         e=v["forecast"]=estimate(read(url),s,r)
-        if e.get("period_inferred"):
-            v["warnings"].append("Provider +1y end duplicates current fiscal year. Use current_fy EPS for dated screen; next comparison provisional.")
+        if e.get("period_conflict"):
+            v["warnings"].append("Provider +1y end matches source current FY. Compared by explicit fiscal date; do not relabel +1y as following FY.")
         if not e["within_5pct"]: v["gaps"].append("forecast difference")
     except Exception as e: v["gaps"].append("forecast "+(str(e) if str(e) in ("currency check needed","unmatched fiscal year or issuer") else type(e).__name__))
     return v
@@ -203,9 +204,9 @@ def main():
     def check(s):
         r=batch["rows"][s]
         v=r.get("validation",{})
-        if v.get("schema")!=2 or not v.get("sec_status") or v.get("issuer_snapshot") or v.get("filing_snapshot") or v.get("checked","")<r.get("retrieved","") or v.get("gaps"):
+        if v.get("schema")!=3 or not v.get("sec_status") or v.get("issuer_snapshot") or v.get("filing_snapshot") or v.get("checked","")<r.get("retrieved","") or v.get("gaps"):
             v=verify(s,r,index,now)
-        v["schema"]=2
+        v["schema"]=3
         v["quote_batch"]=batch["quote_batch"]
         v["stress"]=stress(r)
         return v
