@@ -56,7 +56,13 @@ class Test(unittest.TestCase):
                 self.assertIsNone(v.supplement(s,"2026-12-28"))
                 self.assertIsNone(v.supplement(s,"2027-02-01"))
             r=dict(quarter_end="2026-09-30",report_currency="USD",net_income=0,revenue=16956000000)
-            self.assertIn("net_income: mismatch",v.verify("ANT",r,[],"2026-12-29")["sec_gaps"])
+            a=v.verify("ANT",r,[],"2026-12-29")
+            self.assertFalse(a["quarter"]["net_income"]["within_1pct"])
+            self.assertEqual(a["sec_status"],"SEC override")
+            self.assertEqual(a["sec_override"]["filed_value"],-23291000000)
+            self.assertEqual(a["sec_override"]["provider_value"],0)
+            for bad in (dict(r,net_income=1000),dict(r,revenue=0)):
+                self.assertIn("net_income: mismatch",v.verify("ANT",bad,[],"2026-12-29")["sec_gaps"])
             r.update(net_income=19118933000,revenue=125427000)
             self.assertEqual(v.verify("MSTR",r,[],"2026-12-29")["sec_status"],"reconciled")
             r["net_income"]+=1
@@ -73,3 +79,15 @@ class Test(unittest.TestCase):
             incomeStatementHistoryQuarterly=dict(incomeStatementHistory=items)))
         self.assertEqual(r["revenue"],0)
         self.assertEqual(r["net_income"],-81745000)
+
+    def test_currency_and_october_roll(self):
+        p="ASML (ASML) EPS Next Year 57.03 from 41.46 Fiscal Year FY 2026E FY 2027E Financial currency is EUR."
+        r=dict(fy_end="2027-12-31",eps_currency="EUR",eps={"+1y":57.02679})
+        self.assertTrue(v.estimate(p,"ASML",r)["within_5pct"])
+        with self.assertRaises(ValueError): v.estimate(p,"ASML",dict(r,eps_currency="USD"))
+        p="Ciena (CIEN) EPS This Year 12.79 from 6.98 EPS Next Year 18.52 from 12.79 Fiscal Year FY 2027E FY 2028E"
+        r=dict(fy_end="2027-10-31",quarter_end="2026-10-31",eps_currency="USD",eps={"0y":12.79,"+1y":16.23})
+        f=v.estimate(p,"CIEN",r)
+        self.assertTrue(f["period_conflict"])
+        self.assertFalse(f["within_5pct"])
+        self.assertEqual((f["fy"],f["eps"],f["source_next_eps"]),("2027",12.79,18.52))
