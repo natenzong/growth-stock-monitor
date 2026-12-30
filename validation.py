@@ -56,12 +56,31 @@ def estimate(page,s,r):
     symbol=re.search(r"\("+re.escape(s)+r"\)",text[:5000])
     year=re.search(r"Fiscal Year .*?FY (\d{4})E FY (\d{4})E",text)
     eps=re.search(r"EPS Next Year ([-+]?\d[\d,]*\.?\d*) from ",text)
-    if not symbol or not year or not eps or not r.get("fy_end") or year[2]!=r["fy_end"][:4]:
+    if not symbol or not year or not eps or not r.get("fy_end"):
         raise ValueError("unmatched fiscal year or issuer")
-    if r.get("eps_currency")!="USD": raise ValueError("currency check needed")
+    ccy=r.get("eps_currency")
+    explicit=re.search(r"Financial currency is ([A-Z]{3})\b",text)
+    if ccy not in ("USD","EUR") or (explicit and explicit[1]!=ccy) or (ccy!="USD" and not explicit):
+        raise ValueError("currency check needed")
     a=float(eps[1].replace(",",""))
     b=r["eps"]["+1y"]
-    return dict(fy=year[2],eps=a,within_5pct=abs(a-b)<=max(.01,.05*abs(b)))
+    extra={}
+    if year[2]!=r["fy_end"][:4]:
+        # October roll: compare the explicitly dated year, never shift a raw +1y silently.
+        current=re.search(r"EPS This Year ([-+]?\d[\d,]*\.?\d*) from ",text)
+        if not (s in ("AVGO","CIEN") and current and year[1]==r["fy_end"][:4]
+                and r["fy_end"][5:7]=="10" and int(year[2])==int(year[1])+1
+                and 350 <= (date.fromisoformat(r["fy_end"])-date.fromisoformat(r["quarter_end"])).days <= 380):
+            raise ValueError("unmatched fiscal year or issuer")
+        first=float(current[1].replace(",",""))
+        base=r["eps"].get("0y")
+        if base is None or not math.isclose(first,base,rel_tol=.01):
+            raise ValueError("unmatched fiscal year or issuer")
+        extra=dict(current_fy=year[1],current_eps=first,provider_current_eps=base,
+                   provider_end_raw=r["fy_end"],period_inferred=True)
+    return dict(fy=year[2],eps=a,currency=ccy,provider_eps=b,
+                difference_pct=round(100*(a-b)/abs(b),3) if b else None,
+                within_5pct=abs(a-b)<=max(.01,.05*abs(b)),**extra)
 
 def stress(row):
     p=row.get("price")
@@ -141,6 +160,15 @@ def verify(s,r,index,now):
                 continue
             x["within_1pct"]=math.isclose(x["val"],r[k],rel_tol=.01,abs_tol=1)
             if x["within_1pct"]: continue
+            # Only override the specific zero verified against the IPO quarterly table.
+            if (s=="ANT" and k=="net_income" and evidence and ccy=="USD"
+                and issuer["cik"]==2130357 and x["accn"]==d["accn"]=="0001628280-26-074944"
+                and x["end"]==r["quarter_end"]=="2026-09-30" and r[k]==0
+                and x["val"]==d[k]==-23291000000 and q.get("revenue",{}).get("within_1pct")
+                and q["revenue"]["end"]==x["end"] and q["revenue"]["val"]==16956000000):
+                v["sec_override"]=dict(field=k,provider_value=r[k],filed_value=x["val"],source=d["source"])
+                v["warnings"].append("Provider zero conflicts with filing; use SEC reported_quarter only")
+                continue
             if s=="MSTR" and evidence and k=="net_income" and x["end"]==d["end"]:
                 common=x["val"]-d["preferred_dividends"]+d["repurchase_contribution"]
                 if common==d["common_income"]==r[k]:
@@ -153,10 +181,12 @@ def verify(s,r,index,now):
     except Exception as e:
         v["gaps"].append("SEC "+(str(e)[:90] if isinstance(e,ValueError) else type(e).__name__))
     v["sec_gaps"]=list(v["gaps"])
-    v["sec_status"]="review" if v["sec_gaps"] else "reconciled" if v.get("common_income_bridge") else "matched"
+    v["sec_status"]="review" if v["sec_gaps"] else "SEC override" if v.get("sec_override") else "reconciled" if v.get("common_income_bridge") else "matched"
     try:
         url=v["forecast_source"]="https://stockanalysis.com/stocks/"+s.lower()+"/forecast/"
         e=v["forecast"]=estimate(read(url),s,r)
+        if e.get("period_inferred"):
+            v["warnings"].append("Provider +1y end duplicates current fiscal year. Use current_fy EPS for dated screen; next comparison provisional.")
         if not e["within_5pct"]: v["gaps"].append("forecast difference")
     except Exception as e: v["gaps"].append("forecast "+(str(e) if str(e) in ("currency check needed","unmatched fiscal year or issuer") else type(e).__name__))
     return v
@@ -173,8 +203,9 @@ def main():
     def check(s):
         r=batch["rows"][s]
         v=r.get("validation",{})
-        if not v.get("sec_status") or v.get("issuer_snapshot") or v.get("filing_snapshot") or v.get("checked","")<r.get("retrieved","") or v.get("gaps"):
+        if v.get("schema")!=2 or not v.get("sec_status") or v.get("issuer_snapshot") or v.get("filing_snapshot") or v.get("checked","")<r.get("retrieved","") or v.get("gaps"):
             v=verify(s,r,index,now)
+        v["schema"]=2
         v["quote_batch"]=batch["quote_batch"]
         v["stress"]=stress(r)
         return v
