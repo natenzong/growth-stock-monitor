@@ -1,47 +1,47 @@
 {
   "schema": 1,
-  "collected_at": "2026-12-31T11:30:31.689535+00:00",
+  "collected_at": "2026-12-31T12:00:37.359687+00:00",
   "sources": {
     "price": {
       "source": "data/crypto_latest.json",
       "status": "ok",
-      "asof": "2026-12-31T11:29:50.000Z",
-      "btc_usd": 50990,
-      "return_pct_24h": 4.34399
+      "asof": "2026-12-31T11:59:52.000Z",
+      "btc_usd": 51012,
+      "return_pct_24h": 4.89287
     },
     "derivatives": {
       "source": "https://liqwall.com/coins/btc",
       "status": "ok",
-      "asof": "2026-12-31T11:22:00+00:00",
-      "btc_usd": 50904.0,
-      "long_liquidated_usd_24h": 30300000.0,
+      "asof": "2026-12-31T11:52:00+00:00",
+      "btc_usd": 51103.0,
+      "long_liquidated_usd_24h": 30100000.0,
       "short_liquidated_usd_24h": 290000000.0,
       "binance_funding_pct_8h": 0.01,
       "average_funding_pct": 0.0101,
-      "open_interest_usd": 23400000000.0,
-      "oi_change_pct_24h": -0.8
+      "open_interest_usd": 23500000000.0,
+      "oi_change_pct_24h": -0.6
     },
     "spot": {
       "source": "https://fmchart.com/markets/volume-overview/cvd-analytics/bitcoin/",
       "status": "ok",
-      "asof": "2026-12-31T11:25:00+00:00",
-      "taker_buy_btc_24h": 66380.0,
-      "taker_sell_btc_24h": 61550.0,
-      "net_taker_btc_24h": 4837.66
+      "asof": "2026-12-31T11:55:00+00:00",
+      "taker_buy_btc_24h": 66170.0,
+      "taker_sell_btc_24h": 61210.0,
+      "net_taker_btc_24h": 4964.56
     },
     "day": {
       "source": "https://fmchart.com/markets/volume-overview/cvd-analytics/bitcoin/",
       "status": "ok",
-      "asof": "2026-12-31T11:15:00+00:00",
-      "net_taker_btc_utc_day": 1424.42
+      "asof": "2026-12-31T11:45:00+00:00",
+      "net_taker_btc_utc_day": 1432.88
     }
   },
   "errors": [],
   "status": "ok",
   "spot_response_24h": {
     "status": "watch_only",
-    "imbalance_pct": 3.781,
-    "return_pct_per_1000_abs_net_btc": 0.898,
+    "imbalance_pct": 3.897,
+    "return_pct_per_1000_abs_net_btc": 0.986,
     "flow": "net_buy",
     "pattern": "aligned"
   }
