@@ -1,24 +1,24 @@
 {
   "schema": 1,
-  "collected_at": "2026-12-31T08:30:29.693093+00:00",
+  "collected_at": "2026-12-31T09:00:34.212434+00:00",
   "indicators": {
     "whale_balance": {
       "status": "ok",
-      "retrieved": "2026-12-31T02:30:33.014921+00:00",
+      "retrieved": "2026-12-31T09:00:34.212434+00:00",
       "source": "https://charts.bgeometrics.com/files/coin_10k_1k.json",
       "cohort": "addresses holding 1000 to 10000 BTC",
       "unit": "BTC",
       "interpretation": "address balance proxy only; custody and threshold migrations possible",
-      "date": "2026-12-29",
-      "level": 4274683.5408,
-      "change_7d": 124639.5759,
-      "pct_7d": 3.0033,
-      "change_30d": 101524.1688,
-      "pct_30d": 2.4328
+      "date": "2026-12-30",
+      "level": 4281035.8884,
+      "change_7d": 89351.2754,
+      "pct_7d": 2.1316,
+      "change_30d": 99784.2791,
+      "pct_30d": 2.3865
     },
     "mvrv": {
       "status": "ok",
-      "retrieved": "2026-12-31T02:30:33.014921+00:00",
+      "retrieved": "2026-12-31T09:00:34.212434+00:00",
       "source": "https://algoros.ai/bitcoin/mvrv-realized-price/",
       "date": "2026-12-30",
       "ratio": 1.012,
@@ -27,7 +27,7 @@
     },
     "stablecoins": {
       "status": "ok",
-      "retrieved": "2026-12-31T02:30:33.014921+00:00",
+      "retrieved": "2026-12-31T09:00:34.212434+00:00",
       "sources": [
         "https://stablecoins.llama.fi/stablecoincharts/all?stablecoin=1",
         "https://stablecoins.llama.fi/stablecoincharts/all?stablecoin=2"
@@ -60,18 +60,18 @@
     },
     "cme_basis": {
       "status": "ok",
-      "retrieved": "2026-12-31T08:30:29.693093+00:00",
+      "retrieved": "2026-12-31T09:00:34.212434+00:00",
       "sources": [
         "https://query1.finance.yahoo.com/v8/finance/chart/BTCF27.CME?range=5d&interval=1h",
         "https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD?range=5d&interval=5m"
       ],
       "contract": "BTCF27.CME",
       "futures_usd": 51400.0,
-      "spot_usd": 51209.06,
+      "spot_usd": 51202.56,
       "futures_asof": "2026-12-31T08:04:48+00:00",
       "spot_asof": "2026-12-31T08:00:00+00:00",
-      "basis_usd": 190.94,
-      "basis_pct": 0.3729,
+      "basis_usd": 197.44,
+      "basis_pct": 0.3856,
       "method": "raw next-calendar-month premium, not annualized or official settlement"
     }
   },
