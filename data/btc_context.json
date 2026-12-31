@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "collected_at": "2026-12-31T14:30:26.158786+00:00",
+  "collected_at": "2026-12-31T15:00:41.322112+00:00",
   "indicators": {
     "whale_balance": {
       "status": "ok",
-      "retrieved": "2026-12-31T09:00:34.212434+00:00",
+      "retrieved": "2026-12-31T15:00:41.322112+00:00",
       "source": "https://charts.bgeometrics.com/files/coin_10k_1k.json",
       "cohort": "addresses holding 1000 to 10000 BTC",
       "unit": "BTC",
@@ -18,7 +18,7 @@
     },
     "mvrv": {
       "status": "ok",
-      "retrieved": "2026-12-31T09:00:34.212434+00:00",
+      "retrieved": "2026-12-31T15:00:41.322112+00:00",
       "source": "https://algoros.ai/bitcoin/mvrv-realized-price/",
       "date": "2026-12-30",
       "ratio": 1.012,
@@ -27,7 +27,7 @@
     },
     "stablecoins": {
       "status": "ok",
-      "retrieved": "2026-12-31T09:00:34.212434+00:00",
+      "retrieved": "2026-12-31T15:00:41.322112+00:00",
       "sources": [
         "https://stablecoins.llama.fi/stablecoincharts/all?stablecoin=1",
         "https://stablecoins.llama.fi/stablecoincharts/all?stablecoin=2"
@@ -60,7 +60,7 @@
     },
     "cme_basis": {
       "status": "ok",
-      "retrieved": "2026-12-31T14:30:26.158786+00:00",
+      "retrieved": "2026-12-31T15:00:41.322112+00:00",
       "sources": [
         "https://query1.finance.yahoo.com/v8/finance/chart/BTCF27.CME?range=5d&interval=1h",
         "https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD?range=5d&interval=5m"
