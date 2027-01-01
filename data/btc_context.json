@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "collected_at": "2027-01-01T22:30:32.590012+00:00",
+  "collected_at": "2027-01-01T23:00:39.713286+00:00",
   "indicators": {
     "whale_balance": {
       "status": "ok",
@@ -60,7 +60,7 @@
     },
     "cme_basis": {
       "status": "ok",
-      "retrieved": "2027-01-01T22:30:32.590012+00:00",
+      "retrieved": "2027-01-01T23:00:39.713286+00:00",
       "sources": [
         "https://query1.finance.yahoo.com/v8/finance/chart/BTCG27.CME?range=5d&interval=1h",
         "https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD?range=5d&interval=5m"
