@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "collected_at": "2027-01-01T23:00:39.713286+00:00",
+  "collected_at": "2027-01-01T23:30:43.350475+00:00",
   "indicators": {
     "whale_balance": {
       "status": "ok",
@@ -59,23 +59,13 @@
       }
     },
     "cme_basis": {
-      "status": "ok",
-      "retrieved": "2027-01-01T23:00:39.713286+00:00",
-      "sources": [
-        "https://query1.finance.yahoo.com/v8/finance/chart/BTCG27.CME?range=5d&interval=1h",
-        "https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD?range=5d&interval=5m"
-      ],
-      "contract": "BTCG27.CME",
-      "futures_usd": 48005.0,
-      "spot_usd": 47735.25,
-      "futures_asof": "2027-01-01T21:42:13+00:00",
-      "spot_asof": "2027-01-01T21:40:00+00:00",
-      "basis_usd": 269.75,
-      "basis_pct": 0.5651,
-      "method": "raw next-calendar-month premium, not annualized or official settlement"
+      "status": "missing",
+      "error": "stale CME contract"
     }
   },
-  "missing": [],
+  "missing": [
+    "cme_basis"
+  ],
   "recovery": {
     "source": "https://algoros.ai/bitcoin/mvrv-realized-price/",
     "status": "ok",
@@ -144,5 +134,5 @@
     "next_days": 1,
     "gap_pct": -0.0061
   },
-  "status": "ok"
+  "status": "partial"
 }
