@@ -1,45 +1,45 @@
 {
   "schema": 1,
-  "collected_at": "2027-01-01T12:32:40.651234+00:00",
+  "collected_at": "2027-01-01T13:00:39.082032+00:00",
   "sources": {
     "price": {
       "source": "data/crypto_latest.json",
       "status": "ok",
-      "asof": "2027-01-01T12:31:55.000Z",
-      "btc_usd": 49414,
-      "return_pct_24h": -2.91754
+      "asof": "2027-01-01T12:59:50.000Z",
+      "btc_usd": 49324,
+      "return_pct_24h": -3.18259
     },
     "derivatives": {
       "source": "https://liqwall.com/coins/btc",
       "status": "ok",
-      "asof": "2027-01-01T12:32:00+00:00",
-      "btc_usd": 49450.0,
-      "long_liquidated_usd_24h": 81900000.0,
-      "short_liquidated_usd_24h": 10700000.0,
-      "binance_funding_pct_8h": -0.0002,
-      "average_funding_pct": -0.0004,
+      "asof": "2027-01-01T12:52:00+00:00",
+      "btc_usd": 49403.0,
+      "long_liquidated_usd_24h": 82400000.0,
+      "short_liquidated_usd_24h": 10500000.0,
+      "binance_funding_pct_8h": 0.0004,
+      "average_funding_pct": 0.0003,
       "open_interest_usd": 22600000000.0,
-      "oi_change_pct_24h": -0.7
+      "oi_change_pct_24h": -0.6
     },
     "spot": {
       "source": "https://fmchart.com/markets/volume-overview/cvd-analytics/bitcoin/",
       "status": "ok",
-      "asof": "2027-01-01T12:30:00+00:00",
-      "taker_buy_btc_24h": 42680.0,
-      "taker_sell_btc_24h": 42950.0,
-      "net_taker_btc_24h": -263.53
+      "asof": "2027-01-01T12:55:00+00:00",
+      "taker_buy_btc_24h": 42570.0,
+      "taker_sell_btc_24h": 42910.0,
+      "net_taker_btc_24h": -332.57
     },
     "day": {
       "source": "https://fmchart.com/markets/volume-overview/cvd-analytics/bitcoin/",
       "status": "ok",
-      "asof": "2027-01-01T12:30:00+00:00",
-      "net_taker_btc_utc_day": 677.02
+      "asof": "2027-01-01T12:45:00+00:00",
+      "net_taker_btc_utc_day": 701.58
     }
   },
   "errors": [],
   "status": "ok",
   "spot_response_24h": {
     "status": "near_balance",
-    "imbalance_pct": -0.308
+    "imbalance_pct": -0.389
   }
 }
