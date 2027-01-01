@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "collected_at": "2027-01-01T09:00:34.969000+00:00",
+  "collected_at": "2027-01-01T09:30:30.152476+00:00",
   "indicators": {
     "whale_balance": {
       "status": "ok",
-      "retrieved": "2027-01-01T03:30:28.715632+00:00",
+      "retrieved": "2027-01-01T09:30:30.152476+00:00",
       "source": "https://charts.bgeometrics.com/files/coin_10k_1k.json",
       "cohort": "addresses holding 1000 to 10000 BTC",
       "unit": "BTC",
       "interpretation": "address balance proxy only; custody and threshold migrations possible",
-      "date": "2026-12-30",
-      "level": 4281035.8884,
-      "change_7d": 89351.2754,
-      "pct_7d": 2.1316,
-      "change_30d": 99784.2791,
-      "pct_30d": 2.3865
+      "date": "2026-12-31",
+      "level": 4279153.5664,
+      "change_7d": 72652.842,
+      "pct_7d": 1.7272,
+      "change_30d": 104562.3923,
+      "pct_30d": 2.5047
     },
     "mvrv": {
       "status": "ok",
@@ -27,7 +27,7 @@
     },
     "stablecoins": {
       "status": "ok",
-      "retrieved": "2027-01-01T03:30:28.715632+00:00",
+      "retrieved": "2027-01-01T09:30:30.152476+00:00",
       "sources": [
         "https://stablecoins.llama.fi/stablecoincharts/all?stablecoin=1",
         "https://stablecoins.llama.fi/stablecoincharts/all?stablecoin=2"
