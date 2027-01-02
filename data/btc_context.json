@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "collected_at": "2027-01-02T03:30:28.464916+00:00",
+  "collected_at": "2027-01-02T04:00:38.647418+00:00",
   "indicators": {
     "whale_balance": {
       "status": "ok",
-      "retrieved": "2027-01-01T22:00:36.447757+00:00",
+      "retrieved": "2027-01-02T04:00:38.647418+00:00",
       "source": "https://charts.bgeometrics.com/files/coin_10k_1k.json",
       "cohort": "addresses holding 1000 to 10000 BTC",
       "unit": "BTC",
@@ -27,35 +27,35 @@
     },
     "stablecoins": {
       "status": "ok",
-      "retrieved": "2027-01-01T22:00:36.447757+00:00",
+      "retrieved": "2027-01-02T04:00:38.647418+00:00",
       "sources": [
         "https://stablecoins.llama.fi/stablecoincharts/all?stablecoin=1",
         "https://stablecoins.llama.fi/stablecoincharts/all?stablecoin=2"
       ],
       "unit": "circulating tokens, combined at par, not market value",
       "combined": {
-        "date": "2027-01-01",
-        "level": 238124871247.28,
-        "change_7d": -731810311.72,
-        "pct_7d": -0.3064,
-        "change_30d": -4078807091.72,
-        "pct_30d": -1.684
+        "date": "2027-01-02",
+        "level": 237999866540.36,
+        "change_7d": -764998338.64,
+        "pct_7d": -0.3204,
+        "change_30d": -3853097571.64,
+        "pct_30d": -1.5932
       },
       "USDT": {
-        "date": "2027-01-01",
-        "level": 169276728570.07,
-        "change_7d": -374685575.93,
-        "pct_7d": -0.2209,
-        "change_30d": -4097295851.93,
-        "pct_30d": -2.3633
+        "date": "2027-01-02",
+        "level": 169256628568.12,
+        "change_7d": -254793577.88,
+        "pct_7d": -0.1503,
+        "change_30d": -3989310730.88,
+        "pct_30d": -2.3027
       },
       "USDC": {
-        "date": "2027-01-01",
-        "level": 68848142677.21,
-        "change_7d": -357124735.79,
-        "pct_7d": -0.516,
-        "change_30d": 18488760.21,
-        "pct_30d": 0.0269
+        "date": "2027-01-02",
+        "level": 68743237972.24,
+        "change_7d": -510204760.76,
+        "pct_7d": -0.7367,
+        "change_30d": 136213159.24,
+        "pct_30d": 0.1985
       }
     },
     "cme_basis": {
