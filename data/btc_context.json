@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "collected_at": "2027-01-01T23:30:43.350475+00:00",
+  "collected_at": "2027-01-02T00:00:43.003954+00:00",
   "indicators": {
     "whale_balance": {
       "status": "ok",
@@ -18,7 +18,7 @@
     },
     "mvrv": {
       "status": "ok",
-      "retrieved": "2027-01-01T20:30:45.803591+00:00",
+      "retrieved": "2027-01-02T00:00:43.003954+00:00",
       "source": "https://algoros.ai/bitcoin/mvrv-realized-price/",
       "date": "2026-12-31",
       "ratio": 1.0,
@@ -64,13 +64,14 @@
     }
   },
   "missing": [
-    "cme_basis"
+    "cme_basis",
+    "recovery"
   ],
   "recovery": {
     "source": "https://algoros.ai/bitcoin/mvrv-realized-price/",
-    "status": "ok",
-    "stage": 0,
-    "streak": 0,
+    "status": "partial",
+    "stage": null,
+    "streak": null,
     "history": [
       {
         "date": "2026-12-23",
@@ -128,11 +129,7 @@
       }
     ],
     "review_only": true,
-    "asof": "2026-12-31",
-    "verified_days": 0,
-    "lower_bound": false,
-    "next_days": 1,
-    "gap_pct": -0.0061
+    "reason": "awaiting latest completed UTC date"
   },
   "status": "partial"
 }
