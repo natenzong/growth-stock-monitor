@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "collected_at": "2027-01-02T14:00:31.925822+00:00",
+  "collected_at": "2027-01-02T14:30:28.304138+00:00",
   "indicators": {
     "whale_balance": {
       "status": "ok",
@@ -18,7 +18,7 @@
     },
     "mvrv": {
       "status": "ok",
-      "retrieved": "2027-01-02T08:00:39.778091+00:00",
+      "retrieved": "2027-01-02T14:30:28.304138+00:00",
       "source": "https://algoros.ai/bitcoin/mvrv-realized-price/",
       "date": "2027-01-01",
       "ratio": 0.96,
