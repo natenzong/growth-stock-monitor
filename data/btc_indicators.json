@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "collected_at": "2027-01-02T08:59:11.542210+00:00",
+  "collected_at": "2027-01-02T09:00:35.735903+00:00",
   "sources": {
     "price": {
       "source": "data/crypto_latest.json",
       "status": "ok",
-      "asof": "2027-01-02T08:58:57.000Z",
-      "btc_usd": 46900,
-      "return_pct_24h": -4.99541
+      "asof": "2027-01-02T08:59:53.000Z",
+      "btc_usd": 46898,
+      "return_pct_24h": -4.96411
     },
     "derivatives": {
       "source": "https://liqwall.com/coins/btc",
@@ -41,7 +41,7 @@
   "spot_response_24h": {
     "status": "watch_only",
     "imbalance_pct": -5.224,
-    "return_pct_per_1000_abs_net_btc": -1.073,
+    "return_pct_per_1000_abs_net_btc": -1.066,
     "flow": "net_sell",
     "pattern": "aligned"
   }
